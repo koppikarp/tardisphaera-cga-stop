@@ -16,7 +16,7 @@ This directory provides drop-in, validated 4-stop (`TAA`, `TAG`, `TGA`, `CGA`) g
 | `GCA_046635845.1_pgap_vs_4stop_changelog.tsv` | Gene-by-gene diff between official NCBI PGAP Table 11 and this 4-stop re-annotation (299 modified loci) |
 | `tardisphaera_genetic_code_table.txt` | Formal NCBI `wprintgc.cgi` / ASN.1 `Genetic-code-table` specification for the proposed 4-stop *Tardisphaera* archaeal genetic code |
 | `reannotation_summary.json` | Machine-readable summary statistics, split fusion table, and rescued pseudogene catalog |
-| `wetlab_lcms_targets.tsv` | 18 strictly non-tryptic (non-K/R C-terminal, ≥6 aa) LC–MS/MS diagnostic peptide targets + aRF1 R112 Glu-C/trypsin masses |
+| `wetlab_lcms_targets.tsv` | 18 prioritized LC–MS/MS loci (17 strictly non-tryptic, non-K/R C-terminal ≥6-aa `CGA` targets plus `aRF1` `R112` Glu-C/trypsin masses) |
 
 ## Summary of Repaired NCBI PGAP Table-11 Errors
 

@@ -628,8 +628,9 @@ for gx0, gx1, gnm, stp, scol in [(2.35, 4.35, "rpl7ae", "CGA", C_TERRA), (5.20, 
         axD.add_patch(FancyBboxPatch((gx1 + 0.06, y_r1 - 0.24), 0.72, 0.48, boxstyle="round,pad=0.02", fc=scol, ec="none", zorder=5))
         axD.text(gx1 + 0.42, y_r1, stp, ha="center", va="center", family="monospace", fontsize=5.7, fontweight="bold", color="white", zorder=6)
 
-axD.annotate("", xy=(7.35, 2.25), xytext=(4.35, 2.25), arrowprops=dict(arrowstyle="->", color=C_TERRA, ls="--", lw=1.0))
-axD.text(5.85, 2.00, "+249 bp readthrough (Table 11)", ha="center", va="top", fontsize=5.8, color=C_TERRA, style="italic")
+axD.annotate("", xy=(7.35, 2.34), xytext=(4.35, 2.34), arrowprops=dict(arrowstyle="->", color=C_TERRA, ls="--", lw=1.0), zorder=5)
+axD.text(5.85, 2.08, "+249 bp readthrough (Table 11)", ha="center", va="top", fontsize=5.7, color=C_TERRA, style="italic",
+         bbox=dict(fc=C_CARD, ec="none", pad=1.0), zorder=7)
 
 y_r2 = 1.05
 axD.text(0.35, y_r2, "MP-3918T", ha="left", va="center", fontsize=6.1, fontweight="bold", color=C_PETROL)
