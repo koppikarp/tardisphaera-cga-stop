@@ -4,21 +4,21 @@
 % Clean Nature / Cell-inspired Scientific Article Layout (XeLaTeX / Tectonic)
 % Unified Helvetica typography — no mid-sentence font switching or bold clutter
 % ============================================================================
-\usepackage[letterpaper,left=0.84in,right=0.84in,top=0.78in,bottom=0.78in,headheight=19pt]{geometry}
+\usepackage[letterpaper,left=0.82in,right=0.82in,top=0.74in,bottom=0.74in,headheight=19pt]{geometry}
 \usepackage{fontspec}
 \usepackage{amsmath,amssymb}
 \usepackage{graphicx}
 \usepackage{booktabs}
 \usepackage{array}
 \usepackage{tabularx}
-\usepackage[table]{xcolor}
+\usepackage{xcolor}
 \usepackage{caption}
 \usepackage{titlesec}
 \usepackage{fancyhdr}
 \usepackage{lastpage}
 \usepackage{enumitem}
 \usepackage{microtype}
-\usepackage[hidelinks,colorlinks=true,linkcolor=NavyAccent,citecolor=NavyAccent,urlcolor=NavyAccent]{hyperref}
+\usepackage[hidelinks]{hyperref}
 \urlstyle{same}
 
 % Typography: Single cohesive Helvetica family matching all 5 vector figures
@@ -32,58 +32,50 @@
 \setmonofont{Menlo}[Scale=0.82]
 
 % Clean journal reading rhythm
-\linespread{1.19}
+\linespread{1.17}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{5.5pt}
+\setlength{\parskip}{5.0pt}
 \setlength{\emergencystretch}{3em}
 
-% Restrained editorial palette synchronized with Figures 1–5
-\definecolor{CrimsonAccent}{HTML}{B84A39}
-\definecolor{NavyAccent}{HTML}{264653}
-\definecolor{SlateDark}{HTML}{1C252C}
-\definecolor{SlateBody}{HTML}{222A30}
-\definecolor{SlateMuted}{HTML}{5A6872}
-\definecolor{RowAlt}{HTML}{F4F7F8}
-\definecolor{RuleGray}{HTML}{D5DCE2}
-\definecolor{HighlightTint}{HTML}{FAF3F1}
+% Strictly monochrome typography — color reserved exclusively for figures
+\definecolor{RuleGray}{HTML}{BDBDBD}
+\color{black}
 
-\color{SlateBody}
-
-% Section & Subsection headings (clean journal hierarchy)
+% Section & Subsection headings (clean black hierarchy, larger subtitles)
 \titleformat{\section}
-  {\large\bfseries\color{SlateDark}}
+  {\fontsize{12.5}{15.5}\selectfont\bfseries\color{black}}
   {\thesection.}{0.5em}{}
   [\vspace{-3pt}\textcolor{RuleGray}{\rule{\textwidth}{0.5pt}}]
-\titlespacing*{\section}{0pt}{16pt}{7pt}
+\titlespacing*{\section}{0pt}{14pt}{6pt}
 
 \titleformat{\subsection}
-  {\normalsize\bfseries\color{NavyAccent}}
+  {\fontsize{11.2}{14}\selectfont\bfseries\color{black}}
   {\thesubsection}{0.55em}{}
-\titlespacing*{\subsection}{0pt}{12pt}{4pt}
+\titlespacing*{\subsection}{0pt}{11pt}{4pt}
 
-% Figure & Table captions (standard journal style, same body font)
+% Figure & Table captions (standard journal style, pure black body font)
 \captionsetup{
-  font={small,sf},
-  labelfont={bf,color=SlateDark},
+  font={small,sf,color=black},
+  labelfont={bf,color=black},
   labelsep=period,
   skip=7pt,
   justification=raggedright,
   singlelinecheck=false
 }
 
-% Running headers & footers
+% Running headers & footers (pure black)
 \pagestyle{fancy}
 \fancyhf{}
 \renewcommand{\headrulewidth}{0.4pt}
 \renewcommand{\headrule}{\hbox to\headwidth{\color{RuleGray}\leaders\hrule height \headrulewidth\hfill}}
-\fancyhead[L]{\footnotesize\color{SlateMuted}Koppikar (2026) \textbar\ CGA-to-Stop Reassignment and aRF1 Remodeling in \textit{Tardisphaera}}
-\fancyhead[R]{\footnotesize\color{SlateMuted}Preprint}
-\fancyfoot[C]{\footnotesize\color{SlateMuted}\thepage\ / \pageref{LastPage}}
+\fancyhead[L]{\footnotesize\color{black}Koppikar (2026) \textbar\ CGA-to-Stop Reassignment and aRF1 Remodeling in \textit{Tardisphaera}}
+\fancyhead[R]{\footnotesize\color{black}Preprint}
+\fancyfoot[C]{\footnotesize\color{black}\thepage\ / \pageref{LastPage}}
 
 \fancypagestyle{firstpage}{
   \fancyhf{}
   \renewcommand{\headrulewidth}{0pt}
-  \fancyfoot[C]{\footnotesize\color{SlateMuted}\thepage\ / \pageref{LastPage}}
+  \fancyfoot[C]{\footnotesize\color{black}\thepage\ / \pageref{LastPage}}
 }
 
 % Semantic helpers — strictly following Nature/Cell conventions:
@@ -101,15 +93,15 @@
 % ============================================================================
 % TITLE BLOCK
 % ============================================================================
-\noindent{\footnotesize\bfseries\color{CrimsonAccent} PREPRINT \quad\textbar\quad GENOMICS AND GENETIC CODE EVOLUTION \quad\textbar\quad NOVEMBER 22, 2026}\\[5pt]
-{\Large\bfseries\color{SlateDark}\raggedright
+\noindent{\footnotesize\bfseries\color{black} PREPRINT \quad\textbar\quad GENOMICS AND GENETIC CODE EVOLUTION \quad\textbar\quad NOVEMBER 22, 2026}\\[5pt]
+{\fontsize{15.5}{19}\selectfont\bfseries\color{black}\raggedright
 Reassignment of the Arginine Codon CGA to a Translation Stop Coupled to Concerted aRF1 Remodeling and Conserved Internal R123 Selection in Cultured Thermoacidophilic Archaea (\textit{Tardisphaera})\par}
 \vspace{5pt}
 
-\noindent{\normalsize\color{SlateDark}
+\noindent{\normalsize\color{black}
 Pratik Koppikar\textsuperscript{1,*}\\[2pt]
-{\small\color{SlateMuted}
-\textsuperscript{1}University of Cambridge, Cambridge, United Kingdom \quad\textbar\quad \textsuperscript{*}Correspondence: \href{mailto:psk34@cam.ac.uk}{psk34@cam.ac.uk} \quad\textbar\quad ORCID: \href{https://orcid.org/0000-0001-5089-5584}{0000-0001-5089-5584}\\
+{\small\color{black}
+\textsuperscript{1}University of Cambridge, Cambridge, United Kingdom \;\textbar\; \textsuperscript{*}Correspondence: \href{mailto:psk34@cam.ac.uk}{psk34@cam.ac.uk} \;\textbar\; ORCID: \href{https://orcid.org/0000-0001-5089-5584}{0000-0001-5089-5584}\\
 Code and 4-Stop Re-annotations: \url{https://github.com/koppikarp/tardisphaera-cga-stop}\par
 }}
 \vspace{2pt}
@@ -119,7 +111,7 @@ Code and 4-Stop Re-annotations: \url{https://github.com/koppikarp/tardisphaera-c
 % ============================================================================
 % ABSTRACT (Clean, accessible Nature/Cell overview — fits cleanly on Page 1)
 % ============================================================================
-\noindent{\normalsize\bfseries\color{SlateDark} Abstract}
+\noindent{\fontsize{11.2}{14}\selectfont\bfseries\color{black} Abstract}
 \vspace{2pt}
 
 The 64-codon genetic code is one of biology's most tightly conserved molecular architectures. Whereas reassigning a stop codon to encode an amino acid has occurred repeatedly across bacteria, archaea, and eukaryotes, the reverse transition—converting an amino-acid-encoding sense codon into a translation termination signal—is extraordinarily rare because it risks truncating hundreds of essential proteins across the proteome. Until 2026, sense-to-stop reassignments were documented exclusively within reduced eukaryotic organellar genomes. Although recent metagenomic screens have begun to uncover prokaryotic candidates, both the structural mechanism by which archaeal release factors evolve novel stop specificity and an axenic pure-culture system for experimental validation have remained absent.
@@ -129,7 +121,7 @@ Here, through an alignment-based scan of 2,339 high-quality prokaryotic genomes 
 Mechanistically, every f\_\_UBA168 genome exhibits concerted remodeling across all three stop-recognition loops of single-copy archaeal release factor 1 (aRF1)—a direct structural homolog of human eRF1—forming a combinatorial triple-loop architecture unique across 463 archaeal families and mapping directly across the conserved position-1 decoding interface adjacent to the clinical SRI-41315 readthrough drug pocket. Rather than deleting its cognate tRNA, \spname{Tardisphaera} retains an attenuated tRNA-Arg(UCG) carrying a G37-to-A37 anticodon-loop substitution alongside intense purifying selection maintaining a single conserved internal CGA codon inside aRF1 itself (at residue R123) across saturated synonymous divergence. Kinetic competition between self-terminating aRF1 and weakened tRNA-Arg(UCG) at this sole internal CGA supports a testable negative-feedback clamp analogous to bacterial RF2 autoregulation. Finally, because standard Table-11 annotation corrupts roughly 20\% of loci in both cultured type strains—fusing adjacent enzymes and falsely pseudogenizing essential genes and carbohydrate-active enzymes—we release validated four-stop genome re-annotations, a formal NCBI genetic-code specification, and 18 prioritized LC--MS/MS proteomics targets ready for immediate experimental confirmation in pure culture.
 
 \vspace{4pt}
-\noindent{\small\color{SlateMuted}\textit{Keywords:} alternative genetic code; sense-to-stop reassignment; CGA stop codon; \spname{Tardisphaera}; f\_\_UBA168; archaeal release factor 1 (aRF1); translational autoregulation; \spname{Thermoproteota}}
+\noindent{\small\color{black}\textit{Keywords:} alternative genetic code; sense-to-stop reassignment; CGA stop codon; \spname{Tardisphaera}; f\_\_UBA168; archaeal release factor 1 (aRF1); translational autoregulation; \spname{Thermoproteota}}
 
 % ============================================================================
 % 1. INTRODUCTION (Broad, engaging narrative flow)
@@ -158,7 +150,7 @@ Here, through an independent alignment-based scan of 2,339 high-quality GTDB R23
 % ============================================================================
 \section{Results}
 
-\subsection{Prokaryome-wide scan pinpoints \textit{Tardisphaera} (f\_\_UBA168) as an extreme sense-to-stop outlier}
+\subsection{Prokaryome-wide scan identifies \textit{Tardisphaera} (f\_\_UBA168) as a CGA sense-to-stop outlier}
 
 To identify non-standard coding behaviors without trusting standard-code gene predictions, we aligned raw genomic DNA from 2,339 high-quality GTDB R232 genomes (completeness $\ge 85\%$, contamination $\le 5\%$)—covering 1,820 unique bacterial orders (1,843 bacterial genomes) and 494 unique archaeal families (496 archaeal genomes)—directly against 576,073 reviewed UniProtKB/Swiss-Prot proteins via frameshift-aware DIAMOND blastx. For every genome and all 61 sense codons, we quantified exact C-terminal stop enrichment by comparing each sense codon's frequency immediately at the conserved C-terminus of aligned homologs against its high-confidence internal coding frequency.
 
@@ -177,19 +169,17 @@ The phylogenetic boundary between the two families is strictly binary (Figure~\r
 \resizebox{\textwidth}{!}{%
 \scriptsize
 \setlength{\tabcolsep}{4.5pt}
-\rowcolors{2}{RowAlt}{white}
+\renewcommand{\arraystretch}{1.18}
 \begin{tabular}{@{}l l c r r r l c c@{}}
 \toprule
-\rowcolor{white}
 \textbf{Clade / Representative Genome} & \textbf{BioProject} & \textbf{GC\%} & \textbf{Int.\ CGA (\%Arg)} & \textbf{C-term CGA} & \textbf{Enrich.} & \textbf{aRF1 GTS / NIKS / YxC} & \textbf{R123} & \textbf{tRNA37} \\
 \midrule
-\rowcolor{HighlightTint}
 \spname{T.\ miroshnichenkoae} MP-3918\typeT\ (GCA\_050886295.1) & PRJNA931120 & 53.6 & 0.112\%$^{\dagger}$ & 16.0\% (46/288) & 6,737$\times$ & GRGTEFVS / TANNIKSR / YRCDSRFY & CGA & A37 \\
-\rowcolor{HighlightTint}
 \spname{T.\ saccharovorans} AK-3817\typeT\ (GCA\_046635845.1) & PRJNA931120 & 51.9 & 0.080\% & 18.0\% (50/278) & 3,424$\times$ & GRGTEFVS / TANNIKSR / YRCDSRFY & CGA & A37 \\
 f\_\_UBA168 (GCA\_049966815.1) & PRJNA1227992 & 54.6 & 0.112\% & 33.5\% (74/221) & 4,727$\times$ & GRGTEFVS / TAGNIKSR / YRCDSRFY & CGA & G37 (74 nt) \\
 f\_\_UBA168 (GCA\_046534355.1) & PRJNA1019763 & 54.9 & 0.428\% & 30.7\% (82/267) & 326$\times$ & GRGTEFVS / TANNIKSR / YRCDSRFY & CGA & n.d. \\
 f\_\_UBA168 (9 additional MAGs) & 5 BioProjects & 46.4--53.4 & 0.020--0.140\% & 11.6--16.4\% & 978--4,080$\times$ & GRGTEFVS / TANNIKSR / YRCDSRFY & CGA (9/9) & A37 (8/8) \\
+\midrule
 Sister f\_\_Marsarchaeaceae ($n=19$, 4 genera) & 5 BioProjects & 43.8--52.0 & 4.10--10.57\% & bg ($\le 1\times$) & 0$\times$ & GRGTELIS / TASNIKSK / YRCDS/ARFV & 0/19 CGA & G37 (15/15) \\
 \bottomrule
 \end{tabular}%
@@ -203,7 +193,7 @@ Sister f\_\_Marsarchaeaceae ($n=19$, 4 genera) & 5 BioProjects & 43.8--52.0 & 4.
   \label{fig:discovery}
 \end{figure}
 
-\subsection{Whole-chromosome ORF restoration, poly-T terminators, and operon-boundary proof}
+\subsection{Whole-chromosome ORF restoration, poly-T terminators, and operon-boundary evidence}
 
 Four orthogonal genomic signatures on the closed circular chromosome of \spname{T. miroshnichenkoae} (CP117708.1, 1,429,880 bp) and MAG GCA\_049966815.1 establish that CGA operates as a bona fide, context-independent stop codon \textit{in vivo} (Figure~\ref{fig:proof}).
 
@@ -222,7 +212,7 @@ Fourth, operon boundaries reveal direct translational coupling and orthologous s
   \label{fig:proof}
 \end{figure}
 
-\subsection{Concerted triple-loop remodeling of aRF1 and 3D structural pocket mechanism}
+\subsection{Concerted triple-loop remodeling of aRF1 across the conserved decoding pocket}
 
 In Archaea and Eukarya, a single omnipotent class-1 release factor (aRF1/eRF1) decodes all three stop codons through three juxtaposed loops in its N-terminal domain: the TASNIKS loop (which recognizes codon position 1, U1), the GTS loop (which conformationally senses positions 2 and 3), and the YxCxxxF loop (which forms the floor of the position-2/3 pocket) (Saito et al., 2010; Kobayashi et al., 2012; Matheisl et al., 2015). Unless noted otherwise, aRF1 residue indices below follow canonical \spname{Aeropyrum pernix} 3AGK numbering (GTS 29--36, TASNIKS 58--65, YxCxxxF 122--129; in \spname{T. miroshnichenkoae} PQ610\_04475, these correspond to residues 13--20, 42--49, and 111--118, with F34 = F18, N60 = N44, R123 = R112, Y129 = Y118, and catalytic GGQ = 169--171).
 
@@ -230,7 +220,7 @@ Comparing aRF1 across all 32 o\_\_Marsarchaeales genomes reveals concerted remod
 
 Mapping these substitutions onto both the 2.10\,\AA\ apo crystal structure of \spname{Aeropyrum pernix} aRF1 (PDB: 3AGK; Saito et al., 2010) and the 3.65\,\AA\ cryo-EM structure of human eRF1 (ETF1) bound to a UGA stop codon inside the 80S ribosome (PDB: 3JAI; Brown et al., 2015) demonstrates that the three loops operate as a single physically coupled decoding module (Figure~\ref{fig:mechanism}B). Remarkably, \spname{T. miroshnichenkoae} aRF1 shares 48.1\% Domain-1 sequence identity with human eRF1 (62/129 residues, including a nearly identical TASNIKS[K/R] loop), and all three loops superpose to 0.30--1.88\,\AA\ C$\alpha$ between apo 3AGK and UGA-bound human eRF1. In 3AGK, GTS L34 packs directly against YxCxxxF (L34--R123: 3.52\,\AA; L34--F128: 3.83\,\AA; L34--I129: 6.09\,\AA). In UGA-bound human eRF1 (3JAI), the homologous positions align one-to-one: human M34 and I35 (\spname{Tardisphaera} L34 to F, I35 to V) pack directly at 3.12--3.66\,\AA\ against L126, C127, and F131 (M34--L126: 3.12\,\AA; I35--C127: 3.12\,\AA; M34--F131: 3.30\,\AA; I35--L126: 3.33\,\AA; M34--C127: 3.66\,\AA, while C127 directly contacts codon G2 at 3.25\,\AA, A3 at 3.31\,\AA, and flipped 18S rRNA A1825 at 2.57\,\AA). Likewise, human H132 (V129 to Y) hydrogen-bonds Y96 (2.52\,\AA) and packs against L126 (3.32\,\AA) and S36 (3.42\,\AA), while human S60 (S to N/G) forms the turn backbone spanning T58 (S60 N--T58 O: 2.70\,\AA) and I62 (S60 C--I62 N: 3.46\,\AA) and packs via its side chain against L72 CD1 (3.78\,\AA), positioning S60 to N/G to modulate backbone flexibility and local helix packing of the T58--N61--I62--K63 U1 hydrogen-bond cage (K63 NZ--U1 O4: 2.66\,\AA; I62 N--U1 O2: 2.70\,\AA; N61 ND2--U1 O4$'$: 2.63\,\AA). Moreover, in the 2.50\,\AA\ cryo-EM structure of human eRF1 bound to the clinical premature-stop readthrough molecular glue SRI-41315 (PDB: 8SCB; Coelho et al., 2024), the drug wedges into the immediately adjacent GTS--YxCxxxF back-pocket (L37/I38/L124/Y125 at 3.07--3.52\,\AA\ and R47 at 2.94\,\AA; 6.84\,\AA\ from L126 and 7.73\,\AA\ from I35), confirming that this conserved inter-loop interface acts as an allosterically tunable specificity control point across both archaeal aRF1 and human eRF1.
 
-\subsection{Resolution of the tRNA-Arg repertoire: tRNA-Arg(GCG) and G37 \texorpdfstring{$\rightarrow$}{->} A37 tRNA-Arg(UCG)}
+\subsection{Retention of tRNA-Arg(GCG) and G37 \texorpdfstring{$\rightarrow$}{->} A37 attenuation of tRNA-Arg(UCG)}
 
 Unlike \spname{Polyangiaceae} myxobacteria (Xu, 2026) and Asgard JAMOTR01 (Melnykov, 2026a), which deleted their cognate tRNAs outright, \spname{Tardisphaera} follows a distinct tRNA evolutionary trajectory (Figure~\ref{fig:mechanism}D). First, decoding of the synonymous arginine codons CGU and CGC remains fully intact: although ARAGORN misannotates tRNA-Arg(GCG) as tRNA-Ser(AGA) on CP117708.1, both official NCBI PGAP (tRNAscan-SE 2.0.12, locus PQ610\_04495, CP117708.1: 841,359--841,448) and \textit{k}-mer homology search (matching intronic tRNA-Arg(gcg) in GCA\_049967155.1) confirm an intact tRNA-Arg(GCG).
 
@@ -243,7 +233,7 @@ Second, tRNA-Arg(UCG)—the cognate decoder of CGA—is retained in an attenuate
   \label{fig:mechanism}
 \end{figure}
 
-\subsection{Extreme purifying selection on a sole internal CGA inside single-copy aRF1 (R123) and inferred negative feedback}
+\subsection{Purifying selection on a sole internal CGA inside single-copy aRF1 (R123) and negative-feedback model}
 
 Why does f\_\_UBA168 retain a weakened tRNA-Arg(UCG) while purging CGA from 99.9\% of its internal proteome? Three quantitative observations establish that aRF1 itself is the sole conserved target of internal CGA selection across the entire f\_\_UBA168 pangenome (Figure~\ref{fig:autoreg}).
 
@@ -267,15 +257,15 @@ It is important to distinguish what is directly demonstrated by these genomes fr
 % ============================================================================
 \section{Discussion}
 
-\subsection{Evolutionary context across newly discovered sense-to-stop lineages}
+\subsection{Evolutionary context across prokaryotic sense-to-stop lineages}
 
 Placing \spname{Tardisphaera} (f\_\_UBA168) alongside the other prokaryotic sense-to-stop candidates reported in 2026 reveals multiple independent evolutionary routes across both prokaryotic domains. In Asgard archaea JAMOTR01 (Melnykov, 2026a, 2026b), proposed reassignment of CGA to stop is coupled to CGG-to-tryptophan recoding and outright deletion of tRNA-Arg(UCG), and all known representatives remain uncultivated MAGs. In \spname{Conexivisphaera} (class \spname{Nitrososphaeria}; Dhillon, 2026), independent inspection of \spname{C. calida} (GCA\_013340765.1) in our 463-family archaeal aRF1 screen confirms wild-type GRGTELIS, TASNIKSD, and YRCDDHFH loops—contrasting sharply with \spname{Tardisphaera}'s triple-loop remodeling—while intriguingly \spname{C. calida} also carries CGA at R123 (among 45/432 standard-code archaeal families where CGA is a normal sense codon). Comparing \spname{C. calida} against \spname{T. miroshnichenkoae} directly tests whether \spname{Conexivisphaera} represents an early ribosome-stalling intermediate prior to active release-factor capture. Finally, across bacteria (Xu, 2026; Dhillon, 2026), RF2 convergently evolved SPF to SPY/SKY plus L201F/M/V across three phyla to expand position-2 recognition from purine (UGA/UAA) to pyrimidine (UUA). In an analogous structural shift on a completely distinct protein fold, \spname{Tardisphaera} aRF1 remodeled TASNIKS (S60 to N/G), GTS (L34 to F), and YxCxxxF (V129 to Y) to expand position-1 recognition of an archaeal/eukaryotic-type release factor from U1 (UGA) to C1 (CGA).
 
-\subsection{How kinetic clamping prevents off-target termination toxicity}
+\subsection{Kinetic clamping and suppression of off-target termination toxicity}
 
 A central biophysical challenge in expanding a release factor's specificity from U1 to U1/C1 is avoiding lethal premature termination at near-cognate CGN or CNN sense codons if intracellular [aRF1] rises too high. Retaining an attenuated tRNA-Arg(UCG) (G37 to A37) while maintaining a single conserved CGA sensor inside aRF1 itself offers a parsimonious evolutionary solution: negative feedback automatically clamps [aRF1] within the narrow kinetic window where C-terminal CGA stops terminate reliably without triggering promiscuous internal termination. Consistent with active evolutionary tuning of this set point, GCA\_049966815.1—the sole f\_\_UBA168 genome carrying the second-step mutation TANNIKSR to TAGNIKSR (N60 to G) paired with a 3-nt shorter 74-nt tRNA-Arg(UCG)—doubles its CGA stop usage (33.5\% versus 11.6\%--18.0\%) while strictly preserving R123 CGA.
 
-\subsection{Why this matters: archaeal-to-human eRF1 conservation and broader significance}
+\subsection{Archaeal-to-human eRF1 conservation and broader evolutionary significance}
 
 Beyond documenting a novel archaeal genetic code, \spname{Tardisphaera} offers a window into translation termination machinery that is evolutionarily and structurally much closer to humans than bacterial sense-to-stop systems. Bacteria partition stop recognition across two release factors (RF1 and RF2) built on a fold unrelated to eukaryotic release factor 1 (eRF1); mutations that expand bacterial RF2 specificity to UUA therefore have no direct residue-level counterpart in the human cytosolic ribosome. Archaea and eukaryotes, by contrast, share the same single omnipotent aRF1/eRF1 architecture. \spname{T. miroshnichenkoae} aRF1 retains 48.1\% Domain-1 sequence identity with human eRF1 (ETF1) and a nearly identical TASNIKS[K/R] U1-binding loop, allowing every remodeling site identified here to map onto ribosome-bound human eRF1 (PDB: 3JAI and 8SCB) with sub-Ångström-to-1.88\,\AA\ backbone agreement.
 
@@ -283,7 +273,7 @@ This close homology makes \spname{Tardisphaera} a natural evolutionary mutagenes
 
 More broadly, this work underscores two lessons for evolutionary genomics. First, reassigning a sense codon to a stop does not require genome reduction or total deletion of the cognate tRNA: free-living, metabolically versatile archaea can stabilize a four-stop code by pairing release-factor remodeling with tRNA attenuation and a putative internal stop-codon homeostatic clamp. Second, automated prokaryotic annotation pipelines (PGAP, Prodigal, and CheckM) assume standard stop tables by default and can silently corrupt roughly one-fifth of all genes—fusing conserved metabolic subunits and falsely pseudogenizing essential translation factors and ecological marker enzymes—even in finished, closed chromosomes from pure isolates. Because \spname{T. miroshnichenkoae} and \spname{T. saccharovorans} grow axenically in culture, this clade now provides an immediately accessible system to test both archaeal sense-to-stop termination and release-factor autoregulation directly at the bench.
 
-\subsection{Community four-stop genome re-annotation and decisive wet-lab tests}
+\subsection{Four-stop genome re-annotation and experimental validation targets}
 
 Auditing the official GenBank/NCBI PGAP Table-11 annotations of \spname{T. miroshnichenkoae} MP-3918\typeT\ (GCA\_\allowbreak 050886295.1, chr.\ CP117708.1) and \spname{T. saccharovorans} AK-3817\typeT\ (GCA\_\allowbreak 046635845.1) reveals pervasive proteome-wide corruption: 19.0\% (259/1,361) and 20.2\% (279/1,382) of official coding sequences read through one or more in-frame CGA stops, while 76.2\% (16/21) and 79.2\% (19/24) of PGAP's ``missing C-terminus'' pseudogenes terminate cleanly at an unrecognized downstream CGA. Rather than leaving re-annotation as a future recommendation, we generated and release complete, zero-error community re-annotations (GFF3, FAA, FFN, gene-by-gene PGAP changelogs, and a formal NCBI ASN.1/\allowbreak wprintgc genetic-code specification) for both pure-culture type strains (Table~\ref{tab:reannot}).
 
