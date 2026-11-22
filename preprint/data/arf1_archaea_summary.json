@@ -1,0 +1,511 @@
+{
+  "n_archaea_checked": 496,
+  "n_arf1_found": 463,
+  "n_gts_found": 215,
+  "n_nik_found": 452,
+  "n_yxc_found": 432,
+  "gts_pos34_counts": {
+    "L": 211,
+    "M": 3,
+    "F": 1
+  },
+  "tasniks_pos58_counts": {
+    "A": 55,
+    "S": 206,
+    "Q": 31,
+    "T": 63,
+    "G": 16,
+    "R": 7,
+    "D": 14,
+    "E": 31,
+    "L": 2,
+    "M": 11,
+    "V": 12,
+    "N": 2,
+    "K": 2
+  },
+  "yxc_pos129_counts": {
+    "Y": 74,
+    "F": 46,
+    "V": 121,
+    "H": 71,
+    "K": 10,
+    "E": 17,
+    "L": 37,
+    "I": 25,
+    "Q": 11,
+    "A": 2,
+    "N": 4,
+    "D": 5,
+    "W": 3,
+    "R": 2,
+    "T": 1,
+    "M": 3
+  },
+  "r123_codon_counts": {
+    "CAC": 33,
+    "CAT": 11,
+    "AGG": 96,
+    "TGG": 32,
+    "AGA": 85,
+    "AAA": 4,
+    "CGG": 26,
+    "CGC": 56,
+    "CGA": 45,
+    "GGC": 1,
+    "CGT": 23,
+    "ATG": 2,
+    "CAA": 3,
+    "GGA": 1,
+    "ATT": 1,
+    "CTA": 1,
+    "TAT": 2,
+    "AGT": 1,
+    "GGT": 1,
+    "GTT": 1,
+    "ATC": 3,
+    "CTC": 1,
+    "AAG": 1,
+    "ATA": 1,
+    "GTA": 1
+  },
+  "l34_f_genomes": [
+    [
+      "GCA_050886295.1",
+      "GRGTEFVS",
+      "TANNIKSR",
+      "d__Archaea;p__Thermoproteota;c__Thermoprotei_A;o__Marsarchaeales;f__UBA168;g__UBA168;s__UBA168 sp050886295"
+    ]
+  ],
+  "s58_ng_genomes": [
+    [
+      "GCA_038881635.1",
+      "IAGNIKLK",
+      "d__Archaea;p__Thermoproteota;c__Thermoprotei_A;o__Sulfolobales;f__AG1;g__WYEN01;s__WYEN01 sp038881635"
+    ],
+    [
+      "GCA_025061095.1",
+      "QAGNIKDR",
+      "d__Archaea;p__Thermoproteota;c__Methanomethylicia;o__Culexarchaeales;f__B10-G16;g__Culexmicrobium_B;s__Culexmicrobium_B thermophilum"
+    ],
+    [
+      "GCA_038881595.1",
+      "QAGNIKSK",
+      "d__Archaea;p__Micrarchaeota;c__Micrarchaeia;o__CABMEP01;f__CABMEP01;g__DTQF01;s__DTQF01 sp038881595"
+    ],
+    [
+      "GCA_963704435.1",
+      "QSGNIKSK",
+      "d__Archaea;p__Micrarchaeota;c__Micrarchaeia;o__Micrarchaeales;f__CABMGC01;g__CABMGC01;s__CABMGC01 sp963704435"
+    ],
+    [
+      "GCA_002011125.2",
+      "QANNIKSA",
+      "d__Archaea;p__Hydrothermarchaeota;c__Hydrothermarchaeia;o__Hydrothermarchaeales;f__Hydrothermarchaeaceae;g__Hydrothermarchaeum;s__Hydrothermarchaeum profundi"
+    ],
+    [
+      "GCA_038890615.1",
+      "QAGNIKSK",
+      "d__Archaea;p__Micrarchaeota;c__Micrarchaeia;o__Anstonellales;f__J096;g__JAWAFI01;s__JAWAFI01 sp038890615"
+    ],
+    [
+      "GCA_027046625.1",
+      "KAGNIKSK",
+      "d__Archaea;p__Iainarchaeota;c__Iainarchaeia;o__JAADDC01;f__JAADDC01;g__WANZ01;s__WANZ01 sp015521515"
+    ],
+    [
+      "GCA_964551375.1",
+      "QSGNIKSP",
+      "d__Archaea;p__Iainarchaeota;c__Iainarchaeia;o__Iainarchaeales;f__JAAZKV01;g__JAAZKV01;s__JAAZKV01 sp964551375"
+    ],
+    [
+      "GCA_038870455.1",
+      "QAGNIKSK",
+      "d__Archaea;p__Micrarchaeota;c__Micrarchaeia;o__Burarchaeales;f__JACRGF01;g__JAWAFC01;s__JAWAFC01 sp038870455"
+    ],
+    [
+      "GCA_037917685.1",
+      "QAGNIKDK",
+      "d__Archaea;p__Korarchaeota;c__Korarchaeia;o__Korarchaeales;f__JAOZGB01;g__JAOZGB01;s__JAOZGB01 sp037917685"
+    ],
+    [
+      "GCA_029258925.1",
+      "TAGNIKSK",
+      "d__Archaea;p__Thermoproteota;c__Thermoprotei_A;o__EX4484-217-1;f__JAPDJV01;g__JAPDJV01;s__JAPDJV01 sp029258925"
+    ],
+    [
+      "GCA_043808785.1",
+      "QSGNIKSP",
+      "d__Archaea;p__Iainarchaeota;c__Iainarchaeia;o__Iainarchaeales;f__JAZDEL01;g__JAZDEL01;s__JAZDEL01 sp043808785"
+    ],
+    [
+      "GCA_000019605.1",
+      "QAGNIKDK",
+      "d__Archaea;p__Korarchaeota;c__Korarchaeia;o__Korarchaeales;f__Korarchaeaceae;g__Korarchaeum;s__Korarchaeum cryptofilum"
+    ],
+    [
+      "GCA_046539325.1",
+      "EAGNIKSK",
+      "d__Archaea;p__Aenigmatarchaeota;c__Aenigmatarchaeia;o__PWEA01;f__PWEA01;g__PWEA01;s__PWEA01 sp046539325"
+    ],
+    [
+      "GCA_026414265.1",
+      "QAGNIKSK",
+      "d__Archaea;p__Micrarchaeota;c__Micrarchaeia;o__Anstonellales;f__SKW190;g__SKW190;s__SKW190 sp026414265"
+    ],
+    [
+      "GCA_030739585.1",
+      "TAGNIKSK",
+      "d__Archaea;p__Thermoproteota;c__Bathyarchaeia;o__TCS64;f__TCS64;g__GCA-2726865;s__GCA-2726865 sp030739585"
+    ],
+    [
+      "GCA_050886295.1",
+      "TANNIKSR",
+      "d__Archaea;p__Thermoproteota;c__Thermoprotei_A;o__Marsarchaeales;f__UBA168;g__UBA168;s__UBA168 sp050886295"
+    ],
+    [
+      "GCA_021798195.1",
+      "QAGNIKSR",
+      "d__Archaea;p__Thermoplasmatota;c__Thermoplasmata;o__Lutacidiplasmatales;f__UBA184;g__JAJZYH01;s__JAJZYH01 sp021798195"
+    ]
+  ],
+  "r123_cga_genomes": [
+    [
+      "GCA_003649205.1",
+      "GRGTELIS",
+      "TATNIKDR",
+      "YRCDSRFY",
+      "d__Archaea;p__Thermoproteota;c__Thermoprotei;o__Thermoproteales;f__B15-G16;g__B15-G16;s__B15-G16 sp003649205"
+    ],
+    [
+      "GCA_965367815.1",
+      "GRGTELIT",
+      "TATNIKDR",
+      "YRCDSRFH",
+      "d__Archaea;p__Thermoproteota;c__Thermoprotei;o__Thermofilales;f__B15-G2;g__B15-G2;s__B15-G2 sp965367815"
+    ],
+    [
+      "GCA_903915225.1",
+      "",
+      "TAENIKSA",
+      "YRCDKAFV",
+      "d__Archaea;p__Nanobdellota;c__Nanobdellia;o__Woesearchaeales;f__B29-G15;g__B29-G15;s__B29-G15 sp903915225"
+    ],
+    [
+      "GCA_964517845.1",
+      "GRGTELVT",
+      "QASNIKDR",
+      "YRCDSRFH",
+      "d__Archaea;p__Thermoproteota;c__Thermoprotei;o__QMSL01;f__B3-G16;g__CAZFCQ01;s__CAZFCQ01 sp964517845"
+    ],
+    [
+      "GCA_964519225.1",
+      "",
+      "TAMNIKSA",
+      "YRCDKQFI",
+      "d__Archaea;p__Nanobdellota;c__Nanobdellia;o__Woesearchaeales;f__B54-G15;g__B54-G15;s__B54-G15 sp964519225"
+    ],
+    [
+      "GCA_964385185.1",
+      "",
+      "TATNIKSA",
+      "YRCDKDFK",
+      "d__Archaea;p__Nanobdellota;c__Nanobdellia;o__Woesearchaeales;f__CALCXY01;g__CALCXY01;s__CALCXY01 sp964385185"
+    ],
+    [
+      "GCA_964535955.1",
+      "",
+      "TASNIKSS",
+      "YRCDKTFV",
+      "d__Archaea;p__Nanobdellota;c__Nanobdellia;o__Woesearchaeales;f__CAXGTL01;g__CAXGTL01;s__CAXGTL01 sp964535955"
+    ],
+    [
+      "GCA_964591855.1",
+      "",
+      "TAQNIKSK",
+      "YRCDQSFV",
+      "d__Archaea;p__Nanobdellota;c__Nanobdellia;o__CAZCWL01;f__CAZQAZ01;g__CAZQAZ01;s__CAZQAZ01 sp964591855"
+    ],
+    [
+      "GCA_964633445.1",
+      "GSGTELIS",
+      "TAENIKSK",
+      "YRCNHKFH",
+      "d__Archaea;p__Undinarchaeota;c__CAZWFW01;o__CAZWFW01;f__CAZWFW01;g__CAZWFW01;s__CAZWFW01 sp964633445"
+    ],
+    [
+      "GCA_965612785.1",
+      "GRGTELIS",
+      "TAANIKSK",
+      "YRCDSRFH",
+      "d__Archaea;p__Thermoproteota;c__Bathyarchaeia;o__TCS64;f__CBFDTC01;g__CBFDTC01;s__CBFDTC01 sp965612785"
+    ],
+    [
+      "GCA_027007025.1",
+      "",
+      "TASNIKSK",
+      "YRCDSYFV",
+      "d__Archaea;p__Nanobdellota;c__Nanobdellia;o__CSSed11-243R1;f__CSSed11-243R1;g__WALP01;s__WALP01 sp015522785"
+    ],
+    [
+      "GCA_000270325.1",
+      "GRGTELVT",
+      "TAANIKSK",
+      "YRCDSRFH",
+      "d__Archaea;p__Thermoproteota;c__Nitrososphaeria_A;o__Caldarchaeales;f__Caldarchaeaceae;g__Caldarchaeum;s__Caldarchaeum subterraneum_A"
+    ],
+    [
+      "GCA_013340765.1",
+      "GRGTELIS",
+      "TASNIKSD",
+      "YRCDDHFH",
+      "d__Archaea;p__Thermoproteota;c__Nitrososphaeria;o__Conexivisphaerales;f__Conexivisphaeraceae;g__Conexivisphaera;s__Conexivisphaera calida"
+    ],
+    [
+      "GCA_024707015.1",
+      "GRGTELIS",
+      "QASNIKDR",
+      "YRCDSKFY",
+      "d__Archaea;p__Thermoproteota;c__Methanomethylicia;o__Culexarchaeales;f__Culexarchaeaceae;g__Culexarchaeum;s__Culexarchaeum yellowstonense"
+    ],
+    [
+      "GCA_048938295.1",
+      "",
+      "TATNIKSK",
+      "YRCAAEFW",
+      "d__Archaea;p__Asgardarchaeota;c__Hermodarchaeia;o__Hermodarchaeales;f__Hermodarchaeaceae;g__Hermodarchaeum;s__Hermodarchaeum sp048938295"
+    ],
+    [
+      "GCA_027046625.1",
+      "GSGTQLIS",
+      "KAGNIKSK",
+      "YRCDSTFY",
+      "d__Archaea;p__Iainarchaeota;c__Iainarchaeia;o__JAADDC01;f__JAADDC01;g__WANZ01;s__WANZ01 sp015521515"
+    ],
+    [
+      "GCA_029775855.1",
+      "GRGTELIS",
+      "TASNIKSD",
+      "YRCDDHFH",
+      "d__Archaea;p__Thermoproteota;c__Nitrososphaeria;o__Nitrososphaerales;f__JAAOZN01;g__JAAOZN01;s__JAAOZN01 sp029775855"
+    ],
+    [
+      "GCA_038870455.1",
+      "GSGTELIS",
+      "QAGNIKSK",
+      "YRCDSAFV",
+      "d__Archaea;p__Micrarchaeota;c__Micrarchaeia;o__Burarchaeales;f__JACRGF01;g__JAWAFC01;s__JAWAFC01 sp038870455"
+    ],
+    [
+      "GCA_017610385.1",
+      "",
+      "EAENIKSK",
+      "YRCDKTFV",
+      "d__Archaea;p__Nanohalarchaeota;c__Nanosalinia;o__Nanosalinales;f__JAFCCC01;g__JAFCCC01;s__JAFCCC01 sp017610385"
+    ],
+    [
+      "GCA_016935985.1",
+      "",
+      "TATNIKST",
+      "YRCDKTFI",
+      "d__Archaea;p__Nanobdellota;c__Nanobdellia;o__Woesearchaeales;f__JAFGPW01;g__JAFGPW01;s__JAFGPW01 sp016935985"
+    ],
+    [
+      "GCA_964364045.1",
+      "",
+      "TAANIKST",
+      "YRCDKEFL",
+      "d__Archaea;p__Nanobdellota;c__Nanobdellia;o__Woesearchaeales;f__JAGLXL01;g__CAYIKL01;s__CAYIKL01 sp964364045"
+    ],
+    [
+      "GCA_022848865.1",
+      "GRGTELIS",
+      "QSSNIKSK",
+      "YRCDSEFF",
+      "d__Archaea;p__Thermoplasmatota;c__Thermoplasmata;o__RBG-16-68-12;f__JAGMCJ01;g__JAGMCJ01;s__JAGMCJ01 sp022848865"
+    ],
+    [
+      "GCA_023264635.1",
+      "",
+      "TAENIKST",
+      "YRCDKDFK",
+      "d__Archaea;p__Nanobdellota;c__Nanobdellia;o__Woesearchaeales;f__JAGVYF01;g__JACQSS01;s__JACQSS01 sp023264635"
+    ],
+    [
+      "GCA_018302225.1",
+      "",
+      "TAQNIKSA",
+      "YRCDQTFV",
+      "d__Archaea;p__Nanobdellota;c__Nanobdellia;o__SCGC-AAA011-G17;f__JAGVZY01;g__JAGVZY01;s__JAGVZY01 sp018302225"
+    ],
+    [
+      "GCA_002813105.2",
+      "GRGTELVT",
+      "QAANIKSK",
+      "YRCGSEFV",
+      "d__Archaea;p__Halobacteriota;c__UBA148;o__UBA148;f__JAJOKI01;g__JAJOKI01;s__JAJOKI01 sp002813105"
+    ],
+    [
+      "GCA_028693395.1",
+      "",
+      "TATNIKSA",
+      "YRCDKDFK",
+      "d__Archaea;p__Nanobdellota;c__Nanobdellia;o__Woesearchaeales;f__JAQUVJ01;g__JAQUVJ01;s__JAQUVJ01 sp028693395"
+    ],
+    [
+      "GCA_964416905.1",
+      "",
+      "TATNIKSK",
+      "YRCDKEFV",
+      "d__Archaea;p__Nanobdellota;c__Nanobdellia;o__Woesearchaeales;f__JASKKU01;g__JASKKU01;s__JASKKU01 sp964416905"
+    ],
+    [
+      "GCA_041657955.1",
+      "",
+      "QSSNIKSQ",
+      "YRCDSKFY",
+      "d__Archaea;p__Thermoplasmatota;c__JASEFT01;o__JBBABA01;f__JBBABA01;g__JBBABA01;s__JBBABA01 sp041657955"
+    ],
+    [
+      "GCA_043818175.1",
+      "GRGTELVS",
+      "TATNIKSK",
+      "YRCDKEFI",
+      "d__Archaea;p__Nanobdellota;c__Nanobdellia;o__Woesearchaeales;f__JBDRGA01;g__JBDRGA01;s__JBDRGA01 sp043818175"
+    ],
+    [
+      "GCA_964437705.1",
+      "GRGTELIS",
+      "TAENIKSD",
+      "YRCDDHFH",
+      "d__Archaea;p__Thermoproteota;c__Nitrososphaeria;o__Geothermarchaeales;f__JDFR-13;g__CAYTHX01;s__CAYTHX01 sp964437705"
+    ],
+    [
+      "GCA_963704625.1",
+      "",
+      "QASNIKSK",
+      "YRCDSTFN",
+      "d__Archaea;p__Halobacteriota;c__Bog-38;o__Methanoflorentales;f__Methanoflorentaceae;g__DASPRZ01;s__DASPRZ01 sp963704625"
+    ],
+    [
+      "GCA_000007185.1",
+      "GQGTELIT",
+      "QASNIKSK",
+      "YRCDSKFY",
+      "d__Archaea;p__JAADCQ01;c__Methanopyri;o__Methanopyrales;f__Methanopyraceae;g__Methanopyrus;s__Methanopyrus kandleri"
+    ],
+    [
+      "GCA_002214165.1",
+      "GSGTELIS",
+      "QASNIKSK",
+      "YRCDSTFL",
+      "d__Archaea;p__Micrarchaeota;c__Micrarchaeia;o__Micrarchaeales;f__Micrarchaeaceae;g__Mancarchaeum;s__Mancarchaeum acidiphilum"
+    ],
+    [
+      "GCA_036733165.1",
+      "",
+      "TATNIKSK",
+      "YRCDQEFV",
+      "d__Archaea;p__Methanobacteriota_B;c__Thermococci;o__Methanofastidiosales;f__NM3;g__JAFGGT01;s__JAFGGT01 sp036733165"
+    ],
+    [
+      "GCA_003601775.1",
+      "GRGTELIS",
+      "TASNIKSK",
+      "YRCDQRFI",
+      "d__Archaea;p__Thermoproteota;c__Bathyarchaeia;o__TCS64;f__PIYN01;g__PIYN01;s__PIYN01 sp003601775"
+    ],
+    [
+      "GCA_964603065.1",
+      "",
+      "TASNIKDK",
+      "YRCDQTFV",
+      "d__Archaea;p__Nanobdellota;c__Nanobdellia;o__SCGC-AAA011-G17;f__PNOQ01;g__JABIBT01;s__JABIBT01 sp964603065"
+    ],
+    [
+      "GCA_000246735.1",
+      "GFGTELVT",
+      "QAANIKSK",
+      "YRCDSVFE",
+      "d__Archaea;p__Thermoplasmatota;c__Poseidoniia;o__Poseidoniales;f__Poseidoniaceae;g__MGIIa-L1;s__MGIIa-L1 sp000246735"
+    ],
+    [
+      "GCA_964480955.1",
+      "GRGTELIS",
+      "TASNIKSR",
+      "YRCDSRFH",
+      "d__Archaea;p__Thermoproteota;c__Bathyarchaeia;o__40CM-2-53-6;f__RBG-13-38-9;g__CAYZRW01;s__CAYZRW01 sp964480955"
+    ],
+    [
+      "GCA_000402515.1",
+      "",
+      "TARNIKSK",
+      "YRCDQTFV",
+      "d__Archaea;p__Nanobdellota;c__Nanobdellia;o__SCGC-AAA011-G17;f__SCGC-AAA011-G17;g__SCGC-AAA011-G17;s__SCGC-AAA011-G17 sp000402515"
+    ],
+    [
+      "GCA_018992565.1",
+      "",
+      "TAVNIKST",
+      "YRCDQEFV",
+      "d__Archaea;p__Methanobacteriota_B;c__Thermococci;o__Methanofastidiosales;f__SZ-28-30;g__SZ-28-30;s__SZ-28-30 sp018992565"
+    ],
+    [
+      "GCA_964585295.1",
+      "GMGTELVT",
+      "QAANIKSK",
+      "YRCDSTFE",
+      "d__Archaea;p__Thermoplasmatota;c__Poseidoniia;o__Poseidoniales;f__Thalassarchaeaceae;g__CAUZSY01;s__CAUZSY01 sp964585295"
+    ],
+    [
+      "GCA_050886295.1",
+      "GRGTEFVS",
+      "TANNIKSR",
+      "YRCDSRFY",
+      "d__Archaea;p__Thermoproteota;c__Thermoprotei_A;o__Marsarchaeales;f__UBA168;g__UBA168;s__UBA168 sp050886295"
+    ],
+    [
+      "GCA_013329045.1",
+      "",
+      "TATNIKSA",
+      "YRCDKEFQ",
+      "d__Archaea;p__Nanobdellota;c__Nanobdellia;o__Woesearchaeales;f__UBA9989;g__UBA9989;s__UBA9989 sp9989u"
+    ],
+    [
+      "GCA_964475625.1",
+      "",
+      "QSSNIKSK",
+      "YRCDSKFY",
+      "d__Archaea;p__Thermoplasmatota;c__Thermoplasmata;o__WALJ01;f__WALJ01;g__JALTFR01;s__JALTFR01 sp964475625"
+    ],
+    [
+      "GCA_029887785.1",
+      "GRGTELIS",
+      "TAANIKDR",
+      "YRCDSRFH",
+      "d__Archaea;p__Thermoproteota;c__Methanomethylicia;o__Nezhaarchaeales;f__WYZ-LMO8;g__WYZ-LMO8;s__WYZ-LMO8 sp029887785"
+    ]
+  ],
+  "dists_3agk": {
+    "L34_F128_min": 3.83,
+    "L34_F128_CA": 6.11,
+    "L34_R123_min": 3.52,
+    "L34_R123_CA": 7.91,
+    "L34_I129_min": 6.09,
+    "L34_I129_CA": 9.02,
+    "L34_S58_min": 14.09,
+    "L34_S58_CA": 15.87,
+    "S58_R123_min": 11.61,
+    "S58_R123_CA": 13.38,
+    "R123_F128_min": 6.86,
+    "R123_I129_min": 4.16
+  },
+  "n_gts_all_found": 418,
+  "gts_all_pos34_counts": {
+    "L": 400,
+    "F": 11,
+    "M": 6,
+    "C": 1
+  },
+  "combinatorial_triple_loop_unique": 1
+}

@@ -1,0 +1,1487 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="429.346531pt" height="319.808508pt" viewBox="0 0 429.346531 319.808508" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-22T11:45:20.992057</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 319.808508 
+L 429.346531 319.808508 
+L 429.346531 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 34.740875 134.952273 
+L 190.445252 134.952273 
+L 190.445252 15.825 
+L 34.740875 15.825 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 41.818347 134.952273 
+L 62.039695 134.952273 
+L 62.039695 35.679545 
+L 41.818347 35.679545 
+z
+" clip-path="url(#pb6f1acb66b)" style="fill: #264653; stroke: #1c252c; stroke-width: 0.45; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 82.261042 134.952273 
+L 102.48239 134.952273 
+L 102.48239 132.222273 
+L 82.261042 132.222273 
+z
+" clip-path="url(#pb6f1acb66b)" style="fill: #b84a39; stroke: #1c252c; stroke-width: 0.45; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 122.703738 134.952273 
+L 142.925085 134.952273 
+L 142.925085 133.463182 
+L 122.703738 133.463182 
+z
+" clip-path="url(#pb6f1acb66b)" style="fill: #264653; stroke: #1c252c; stroke-width: 0.45; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 163.146433 134.952273 
+L 183.367781 134.952273 
+L 183.367781 134.704091 
+L 163.146433 134.704091 
+z
+" clip-path="url(#pb6f1acb66b)" style="fill: #264653; stroke: #1c252c; stroke-width: 0.45; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="mc37d3eeac2" d="M 0 0 
+L 0 2.8 
+" style="stroke: #000000; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#mc37d3eeac2" x="51.929021" y="134.952273" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 7.2px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="51.929021" y="146.652273" transform="rotate(-0 51.929021 146.652273)">L34</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#mc37d3eeac2" x="92.371716" y="134.952273" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 7.2px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="92.371716" y="146.652273" transform="rotate(-0 92.371716 146.652273)">F34</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#mc37d3eeac2" x="132.814412" y="134.952273" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 7.2px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="132.814412" y="146.652273" transform="rotate(-0 132.814412 146.652273)">M34</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mc37d3eeac2" x="173.257107" y="134.952273" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 7.2px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="173.257107" y="146.652273" transform="rotate(-0 173.257107 146.652273)">C34</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_5">
+      <defs>
+       <path id="m7efab56b59" d="M 0 0 
+L -2.8 0 
+" style="stroke: #000000; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#m7efab56b59" x="34.740875" y="134.952273" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 7px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="28.440875" y="137.577273" transform="rotate(-0 28.440875 137.577273)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m7efab56b59" x="34.740875" y="110.134091" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 7px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="28.440875" y="112.759091" transform="rotate(-0 28.440875 112.759091)">100</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m7efab56b59" x="34.740875" y="85.315909" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 7px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="28.440875" y="87.940909" transform="rotate(-0 28.440875 87.940909)">200</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m7efab56b59" x="34.740875" y="60.497727" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 7px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="28.440875" y="63.122727" transform="rotate(-0 28.440875 63.122727)">300</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m7efab56b59" x="34.740875" y="35.679545" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 7px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="28.440875" y="38.304545" transform="rotate(-0 28.440875 38.304545)">400</text>
+     </g>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 7.6px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="11.212032" y="75.388636" transform="rotate(-90 11.212032 75.388636)">Archaeal families (n = 418)</text>
+    </g>
+   </g>
+   <g id="patch_7">
+    <path d="M 34.740875 134.952273 
+L 34.740875 15.825 
+" style="fill: none; stroke: #5e6c75; stroke-width: 0.65; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 34.740875 134.952273 
+L 190.445252 134.952273 
+" style="fill: none; stroke: #5e6c75; stroke-width: 0.65; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1c252c" x="51.929021" y="32.538622" transform="rotate(-0 51.929021 32.538622)">400</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #b84a39" x="92.371716" y="129.081349" transform="rotate(-0 92.371716 129.081349)">11</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1c252c" x="132.814412" y="130.322259" transform="rotate(-0 132.814412 130.322259)">6</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1c252c" x="173.257107" y="131.563168" transform="rotate(-0 173.257107 131.563168)">1</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 123.138335 84.431991 
+Q 114.516464 108.801391 94.706086 125.112597 
+" style="fill: none; stroke: #b84a39; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 97.40881 124.493499 
+L 94.706086 125.112597 
+L 95.832442 122.578959 
+" style="fill: none; stroke: #b84a39; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #b84a39" transform="translate(100.731742 67.334996)">F34: 1/215 GxGTx</text>
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #b84a39" transform="translate(100.987007 73.22318)">F34+N/G60: 1/463</text>
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #b84a39" transform="translate(101.082429 79.111364)">(f__UBA168 only)</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c252c" x="3.6" y="12.162273" transform="rotate(-0 3.6 12.162273)">A</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="112.593064" y="9.825" transform="rotate(-0 112.593064 9.825)">GTS loop position 34</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_10">
+    <path d="M 236.186448 101.683803 
+L 423.73105 101.683803 
+Q 424.213998 101.683803 424.213998 101.247971 
+L 424.213998 89.04469 
+Q 424.213998 88.608858 423.73105 88.608858 
+L 236.186448 88.608858 
+Q 235.703501 88.608858 235.703501 89.04469 
+L 235.703501 101.247971 
+Q 235.703501 101.683803 236.186448 101.683803 
+z
+" clip-path="url(#p48e8307e1b)" style="fill: #faf0ed"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 236.186448 117.954845 
+L 423.73105 117.954845 
+Q 424.213998 117.954845 424.213998 117.519013 
+L 424.213998 105.315732 
+Q 424.213998 104.8799 423.73105 104.8799 
+L 236.186448 104.8799 
+Q 235.703501 104.8799 235.703501 105.315732 
+L 235.703501 117.519013 
+Q 235.703501 117.954845 236.186448 117.954845 
+z
+" clip-path="url(#p48e8307e1b)" style="fill: #f4f1f6"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 236.99136 34.420477 
+L 423.73105 34.420477 
+" clip-path="url(#p48e8307e1b)" style="fill: none; stroke: #d6dde3; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 324.485345 99.359368 
+L 328.187942 99.359368 
+Q 328.509907 99.359368 328.509907 99.068814 
+L 328.509907 91.223847 
+Q 328.509907 90.933293 328.187942 90.933293 
+L 324.485345 90.933293 
+Q 324.16338 90.933293 324.16338 91.223847 
+L 324.16338 99.068814 
+Q 324.16338 99.359368 324.485345 99.359368 
+z
+" clip-path="url(#p48e8307e1b)" style="fill: #b84a39"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 328.831872 99.359368 
+L 332.534469 99.359368 
+Q 332.856434 99.359368 332.856434 99.068814 
+L 332.856434 91.223847 
+Q 332.856434 90.933293 332.534469 90.933293 
+L 328.831872 90.933293 
+Q 328.509907 90.933293 328.509907 91.223847 
+L 328.509907 99.068814 
+Q 328.509907 99.359368 328.831872 99.359368 
+z
+" clip-path="url(#p48e8307e1b)" style="fill: #b84a39"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 353.30121 99.359368 
+L 357.003808 99.359368 
+Q 357.325773 99.359368 357.325773 99.068814 
+L 357.325773 91.223847 
+Q 357.325773 90.933293 357.003808 90.933293 
+L 353.30121 90.933293 
+Q 352.979245 90.933293 352.979245 91.223847 
+L 352.979245 99.068814 
+Q 352.979245 99.359368 353.30121 99.359368 
+z
+" clip-path="url(#p48e8307e1b)" style="fill: #b84a39"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 375.033847 99.359368 
+L 378.736444 99.359368 
+Q 379.058409 99.359368 379.058409 99.068814 
+L 379.058409 91.223847 
+Q 379.058409 90.933293 378.736444 90.933293 
+L 375.033847 90.933293 
+Q 374.711882 90.933293 374.711882 91.223847 
+L 374.711882 99.068814 
+Q 374.711882 99.359368 375.033847 99.359368 
+z
+" clip-path="url(#p48e8307e1b)" style="fill: #b84a39"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 390.810131 99.359368 
+L 394.512728 99.359368 
+Q 394.834693 99.359368 394.834693 99.068814 
+L 394.834693 91.223847 
+Q 394.834693 90.933293 394.512728 90.933293 
+L 390.810131 90.933293 
+Q 390.488166 90.933293 390.488166 91.223847 
+L 390.488166 99.068814 
+Q 390.488166 99.359368 390.810131 99.359368 
+z
+" clip-path="url(#p48e8307e1b)" style="fill: #b84a39"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 416.889295 99.359368 
+L 420.591892 99.359368 
+Q 420.913857 99.359368 420.913857 99.068814 
+L 420.913857 91.223847 
+Q 420.913857 90.933293 420.591892 90.933293 
+L 416.889295 90.933293 
+Q 416.56733 90.933293 416.56733 91.223847 
+L 416.56733 99.068814 
+Q 416.56733 99.359368 416.889295 99.359368 
+z
+" clip-path="url(#p48e8307e1b)" style="fill: #5c8d89"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 324.485345 115.63041 
+L 328.187942 115.63041 
+Q 328.509907 115.63041 328.509907 115.339856 
+L 328.509907 107.494889 
+Q 328.509907 107.204335 328.187942 107.204335 
+L 324.485345 107.204335 
+Q 324.16338 107.204335 324.16338 107.494889 
+L 324.16338 115.339856 
+Q 324.16338 115.63041 324.485345 115.63041 
+z
+" clip-path="url(#p48e8307e1b)" style="fill: #b84a39"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 328.831872 115.63041 
+L 332.534469 115.63041 
+Q 332.856434 115.63041 332.856434 115.339856 
+L 332.856434 107.494889 
+Q 332.856434 107.204335 332.534469 107.204335 
+L 328.831872 107.204335 
+Q 328.509907 107.204335 328.509907 107.494889 
+L 328.509907 115.339856 
+Q 328.509907 115.63041 328.831872 115.63041 
+z
+" clip-path="url(#p48e8307e1b)" style="fill: #b84a39"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 353.30121 115.63041 
+L 357.003808 115.63041 
+Q 357.325773 115.63041 357.325773 115.339856 
+L 357.325773 107.494889 
+Q 357.325773 107.204335 357.003808 107.204335 
+L 353.30121 107.204335 
+Q 352.979245 107.204335 352.979245 107.494889 
+L 352.979245 115.339856 
+Q 352.979245 115.63041 353.30121 115.63041 
+z
+" clip-path="url(#p48e8307e1b)" style="fill: #6d597a"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 375.033847 115.63041 
+L 378.736444 115.63041 
+Q 379.058409 115.63041 379.058409 115.339856 
+L 379.058409 107.494889 
+Q 379.058409 107.204335 378.736444 107.204335 
+L 375.033847 107.204335 
+Q 374.711882 107.204335 374.711882 107.494889 
+L 374.711882 115.339856 
+Q 374.711882 115.63041 375.033847 115.63041 
+z
+" clip-path="url(#p48e8307e1b)" style="fill: #6d597a"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 390.810131 115.63041 
+L 394.512728 115.63041 
+Q 394.834693 115.63041 394.834693 115.339856 
+L 394.834693 107.494889 
+Q 394.834693 107.204335 394.512728 107.204335 
+L 390.810131 107.204335 
+Q 390.488166 107.204335 390.488166 107.494889 
+L 390.488166 115.339856 
+Q 390.488166 115.63041 390.810131 115.63041 
+z
+" clip-path="url(#p48e8307e1b)" style="fill: #b84a39"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 416.889295 115.63041 
+L 420.591892 115.63041 
+Q 420.913857 115.63041 420.913857 115.339856 
+L 420.913857 107.494889 
+Q 420.913857 107.204335 420.591892 107.204335 
+L 416.889295 107.204335 
+Q 416.56733 107.204335 416.56733 107.494889 
+L 416.56733 115.339856 
+Q 416.56733 115.63041 416.889295 115.63041 
+z
+" clip-path="url(#p48e8307e1b)" style="fill: #5c8d89"/>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c252c" x="223.983975" y="12.162273" transform="rotate(-0 223.983975 12.162273)">B</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c252c" x="236.99136" y="28.173559" transform="rotate(-0 236.99136 28.173559)">Lineage / PDB</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #b84a39" x="319.897344" y="28.173559" transform="rotate(-0 319.897344 28.173559)">GTS</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #264653" x="361.752791" y="28.173559" transform="rotate(-0 361.752791 28.173559)">TASNIKS</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5c8d89" x="403.608239" y="28.173559" transform="rotate(-0 403.608239 28.173559)">YxCxxxF</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 6.3px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5e6c75" x="237.313325" y="48.052907" transform="rotate(-0 237.313325 48.052907)">Human eRF1 (3JAI)</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="304.604007" y="47.995704" transform="rotate(-0 304.604007 47.995704)">G</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="308.950534" y="47.995704" transform="rotate(-0 308.950534 47.995704)">N</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="313.297061" y="47.995704" transform="rotate(-0 313.297061 47.995704)">G</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="317.643589" y="47.995704" transform="rotate(-0 317.643589 47.995704)">T</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="321.990116" y="47.995704" transform="rotate(-0 321.990116 47.995704)">S</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="326.336643" y="47.995704" transform="rotate(-0 326.336643 47.995704)">M</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="330.68317" y="47.995704" transform="rotate(-0 330.68317 47.995704)">I</text>
+   </g>
+   <g id="text_31">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="335.029698" y="47.995704" transform="rotate(-0 335.029698 47.995704)">S</text>
+   </g>
+   <g id="text_32">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="346.459455" y="47.995704" transform="rotate(-0 346.459455 47.995704)">T</text>
+   </g>
+   <g id="text_33">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="350.805982" y="47.995704" transform="rotate(-0 350.805982 47.995704)">A</text>
+   </g>
+   <g id="text_34">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="355.152509" y="47.995704" transform="rotate(-0 355.152509 47.995704)">S</text>
+   </g>
+   <g id="text_35">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="359.499036" y="47.995704" transform="rotate(-0 359.499036 47.995704)">N</text>
+   </g>
+   <g id="text_36">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="363.845564" y="47.995704" transform="rotate(-0 363.845564 47.995704)">I</text>
+   </g>
+   <g id="text_37">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="368.192091" y="47.995704" transform="rotate(-0 368.192091 47.995704)">K</text>
+   </g>
+   <g id="text_38">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="372.538618" y="47.995704" transform="rotate(-0 372.538618 47.995704)">S</text>
+   </g>
+   <g id="text_39">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="376.885145" y="47.995704" transform="rotate(-0 376.885145 47.995704)">R</text>
+   </g>
+   <g id="text_40">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="388.314902" y="47.995704" transform="rotate(-0 388.314902 47.995704)">Y</text>
+   </g>
+   <g id="text_41">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="392.66143" y="47.995704" transform="rotate(-0 392.66143 47.995704)">L</text>
+   </g>
+   <g id="text_42">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="397.007957" y="47.995704" transform="rotate(-0 397.007957 47.995704)">C</text>
+   </g>
+   <g id="text_43">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="401.354484" y="47.995704" transform="rotate(-0 401.354484 47.995704)">D</text>
+   </g>
+   <g id="text_44">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="405.701011" y="47.995704" transform="rotate(-0 405.701011 47.995704)">N</text>
+   </g>
+   <g id="text_45">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="410.047539" y="47.995704" transform="rotate(-0 410.047539 47.995704)">K</text>
+   </g>
+   <g id="text_46">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="414.394066" y="47.995704" transform="rotate(-0 414.394066 47.995704)">F</text>
+   </g>
+   <g id="text_47">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="418.740593" y="47.995704" transform="rotate(-0 418.740593 47.995704)">H</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 6.3px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5e6c75" x="237.313325" y="64.310168" transform="rotate(-0 237.313325 64.310168)">A. pernix (3AGK)</text>
+   </g>
+   <g id="text_49">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="304.604007" y="64.266746" transform="rotate(-0 304.604007 64.266746)">A</text>
+   </g>
+   <g id="text_50">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="308.950534" y="64.266746" transform="rotate(-0 308.950534 64.266746)">P</text>
+   </g>
+   <g id="text_51">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="313.297061" y="64.266746" transform="rotate(-0 313.297061 64.266746)">A</text>
+   </g>
+   <g id="text_52">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="317.643589" y="64.266746" transform="rotate(-0 317.643589 64.266746)">T</text>
+   </g>
+   <g id="text_53">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="321.990116" y="64.266746" transform="rotate(-0 321.990116 64.266746)">V</text>
+   </g>
+   <g id="text_54">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="326.336643" y="64.266746" transform="rotate(-0 326.336643 64.266746)">L</text>
+   </g>
+   <g id="text_55">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="330.68317" y="64.266746" transform="rotate(-0 330.68317 64.266746)">L</text>
+   </g>
+   <g id="text_56">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="335.029698" y="64.266746" transform="rotate(-0 335.029698 64.266746)">S</text>
+   </g>
+   <g id="text_57">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="346.459455" y="64.266746" transform="rotate(-0 346.459455 64.266746)">I</text>
+   </g>
+   <g id="text_58">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="350.805982" y="64.266746" transform="rotate(-0 350.805982 64.266746)">T</text>
+   </g>
+   <g id="text_59">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="355.152509" y="64.266746" transform="rotate(-0 355.152509 64.266746)">D</text>
+   </g>
+   <g id="text_60">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="359.499036" y="64.266746" transform="rotate(-0 359.499036 64.266746)">N</text>
+   </g>
+   <g id="text_61">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="363.845564" y="64.266746" transform="rotate(-0 363.845564 64.266746)">I</text>
+   </g>
+   <g id="text_62">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="368.192091" y="64.266746" transform="rotate(-0 368.192091 64.266746)">K</text>
+   </g>
+   <g id="text_63">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="372.538618" y="64.266746" transform="rotate(-0 372.538618 64.266746)">L</text>
+   </g>
+   <g id="text_64">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="376.885145" y="64.266746" transform="rotate(-0 376.885145 64.266746)">K</text>
+   </g>
+   <g id="text_65">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="388.314902" y="64.266746" transform="rotate(-0 388.314902 64.266746)">Y</text>
+   </g>
+   <g id="text_66">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="392.66143" y="64.266746" transform="rotate(-0 392.66143 64.266746)">R</text>
+   </g>
+   <g id="text_67">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="397.007957" y="64.266746" transform="rotate(-0 397.007957 64.266746)">T</text>
+   </g>
+   <g id="text_68">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="401.354484" y="64.266746" transform="rotate(-0 401.354484 64.266746)">D</text>
+   </g>
+   <g id="text_69">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="405.701011" y="64.266746" transform="rotate(-0 405.701011 64.266746)">K</text>
+   </g>
+   <g id="text_70">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="410.047539" y="64.266746" transform="rotate(-0 410.047539 64.266746)">R</text>
+   </g>
+   <g id="text_71">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="414.394066" y="64.266746" transform="rotate(-0 414.394066 64.266746)">F</text>
+   </g>
+   <g id="text_72">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #5e6c75" x="418.740593" y="64.266746" transform="rotate(-0 418.740593 64.266746)">I</text>
+   </g>
+   <g id="text_73">
+    <text style="font-size: 6.3px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #264653" x="237.313325" y="80.702534" transform="rotate(-0 237.313325 80.702534)">f__Marsarchaeaceae</text>
+   </g>
+   <g id="text_74">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="304.604007" y="80.537788" transform="rotate(-0 304.604007 80.537788)">G</text>
+   </g>
+   <g id="text_75">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="308.950534" y="80.537788" transform="rotate(-0 308.950534 80.537788)">R</text>
+   </g>
+   <g id="text_76">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="313.297061" y="80.537788" transform="rotate(-0 313.297061 80.537788)">G</text>
+   </g>
+   <g id="text_77">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="317.643589" y="80.537788" transform="rotate(-0 317.643589 80.537788)">T</text>
+   </g>
+   <g id="text_78">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="321.990116" y="80.537788" transform="rotate(-0 321.990116 80.537788)">E</text>
+   </g>
+   <g id="text_79">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="326.336643" y="80.537788" transform="rotate(-0 326.336643 80.537788)">L</text>
+   </g>
+   <g id="text_80">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="330.68317" y="80.537788" transform="rotate(-0 330.68317 80.537788)">I</text>
+   </g>
+   <g id="text_81">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="335.029698" y="80.537788" transform="rotate(-0 335.029698 80.537788)">S</text>
+   </g>
+   <g id="text_82">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="346.459455" y="80.537788" transform="rotate(-0 346.459455 80.537788)">T</text>
+   </g>
+   <g id="text_83">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="350.805982" y="80.537788" transform="rotate(-0 350.805982 80.537788)">A</text>
+   </g>
+   <g id="text_84">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="355.152509" y="80.537788" transform="rotate(-0 355.152509 80.537788)">S</text>
+   </g>
+   <g id="text_85">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="359.499036" y="80.537788" transform="rotate(-0 359.499036 80.537788)">N</text>
+   </g>
+   <g id="text_86">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="363.845564" y="80.537788" transform="rotate(-0 363.845564 80.537788)">I</text>
+   </g>
+   <g id="text_87">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="368.192091" y="80.537788" transform="rotate(-0 368.192091 80.537788)">K</text>
+   </g>
+   <g id="text_88">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="372.538618" y="80.537788" transform="rotate(-0 372.538618 80.537788)">S</text>
+   </g>
+   <g id="text_89">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="376.885145" y="80.537788" transform="rotate(-0 376.885145 80.537788)">K</text>
+   </g>
+   <g id="text_90">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="388.314902" y="80.537788" transform="rotate(-0 388.314902 80.537788)">Y</text>
+   </g>
+   <g id="text_91">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="392.66143" y="80.537788" transform="rotate(-0 392.66143 80.537788)">R</text>
+   </g>
+   <g id="text_92">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="397.007957" y="80.537788" transform="rotate(-0 397.007957 80.537788)">C</text>
+   </g>
+   <g id="text_93">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="401.354484" y="80.537788" transform="rotate(-0 401.354484 80.537788)">D</text>
+   </g>
+   <g id="text_94">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="405.701011" y="80.537788" transform="rotate(-0 405.701011 80.537788)">S</text>
+   </g>
+   <g id="text_95">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="410.047539" y="80.537788" transform="rotate(-0 410.047539 80.537788)">K</text>
+   </g>
+   <g id="text_96">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="414.394066" y="80.537788" transform="rotate(-0 414.394066 80.537788)">F</text>
+   </g>
+   <g id="text_97">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="418.740593" y="80.537788" transform="rotate(-0 418.740593 80.537788)">V</text>
+   </g>
+   <g id="text_98">
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #b84a39" x="237.313325" y="96.873416" transform="rotate(-0 237.313325 96.873416)">f__UBA168 (12/13)</text>
+   </g>
+   <g id="text_99">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #b84a39" x="304.604007" y="96.80883" transform="rotate(-0 304.604007 96.80883)">G</text>
+   </g>
+   <g id="text_100">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #b84a39" x="308.950534" y="96.80883" transform="rotate(-0 308.950534 96.80883)">R</text>
+   </g>
+   <g id="text_101">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #b84a39" x="313.297061" y="96.80883" transform="rotate(-0 313.297061 96.80883)">G</text>
+   </g>
+   <g id="text_102">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #b84a39" x="317.643589" y="96.80883" transform="rotate(-0 317.643589 96.80883)">T</text>
+   </g>
+   <g id="text_103">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #b84a39" x="321.990116" y="96.80883" transform="rotate(-0 321.990116 96.80883)">E</text>
+   </g>
+   <g id="text_104">
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #ffffff" x="326.336643" y="96.834807" transform="rotate(-0 326.336643 96.834807)">F</text>
+   </g>
+   <g id="text_105">
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #ffffff" x="330.68317" y="96.834807" transform="rotate(-0 330.68317 96.834807)">V</text>
+   </g>
+   <g id="text_106">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #b84a39" x="335.029698" y="96.80883" transform="rotate(-0 335.029698 96.80883)">S</text>
+   </g>
+   <g id="text_107">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #b84a39" x="346.459455" y="96.80883" transform="rotate(-0 346.459455 96.80883)">T</text>
+   </g>
+   <g id="text_108">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #b84a39" x="350.805982" y="96.80883" transform="rotate(-0 350.805982 96.80883)">A</text>
+   </g>
+   <g id="text_109">
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #ffffff" x="355.152509" y="96.834807" transform="rotate(-0 355.152509 96.834807)">N</text>
+   </g>
+   <g id="text_110">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #b84a39" x="359.499036" y="96.80883" transform="rotate(-0 359.499036 96.80883)">N</text>
+   </g>
+   <g id="text_111">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #b84a39" x="363.845564" y="96.80883" transform="rotate(-0 363.845564 96.80883)">I</text>
+   </g>
+   <g id="text_112">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #b84a39" x="368.192091" y="96.80883" transform="rotate(-0 368.192091 96.80883)">K</text>
+   </g>
+   <g id="text_113">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #b84a39" x="372.538618" y="96.80883" transform="rotate(-0 372.538618 96.80883)">S</text>
+   </g>
+   <g id="text_114">
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #ffffff" x="376.885145" y="96.834807" transform="rotate(-0 376.885145 96.834807)">R</text>
+   </g>
+   <g id="text_115">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #b84a39" x="388.314902" y="96.80883" transform="rotate(-0 388.314902 96.80883)">Y</text>
+   </g>
+   <g id="text_116">
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #ffffff" x="392.66143" y="96.834807" transform="rotate(-0 392.66143 96.834807)">R</text>
+   </g>
+   <g id="text_117">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #b84a39" x="397.007957" y="96.80883" transform="rotate(-0 397.007957 96.80883)">C</text>
+   </g>
+   <g id="text_118">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #b84a39" x="401.354484" y="96.80883" transform="rotate(-0 401.354484 96.80883)">D</text>
+   </g>
+   <g id="text_119">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #b84a39" x="405.701011" y="96.80883" transform="rotate(-0 405.701011 96.80883)">S</text>
+   </g>
+   <g id="text_120">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #b84a39" x="410.047539" y="96.80883" transform="rotate(-0 410.047539 96.80883)">R</text>
+   </g>
+   <g id="text_121">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #b84a39" x="414.394066" y="96.80883" transform="rotate(-0 414.394066 96.80883)">F</text>
+   </g>
+   <g id="text_122">
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #ffffff" x="418.740593" y="96.834807" transform="rotate(-0 418.740593 96.834807)">Y</text>
+   </g>
+   <g id="text_123">
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #6d597a" x="237.313325" y="113.244619" transform="rotate(-0 237.313325 113.244619)">GCA_049966815</text>
+   </g>
+   <g id="text_124">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #6d597a" x="304.604007" y="113.079873" transform="rotate(-0 304.604007 113.079873)">G</text>
+   </g>
+   <g id="text_125">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #6d597a" x="308.950534" y="113.079873" transform="rotate(-0 308.950534 113.079873)">R</text>
+   </g>
+   <g id="text_126">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #6d597a" x="313.297061" y="113.079873" transform="rotate(-0 313.297061 113.079873)">G</text>
+   </g>
+   <g id="text_127">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #6d597a" x="317.643589" y="113.079873" transform="rotate(-0 317.643589 113.079873)">T</text>
+   </g>
+   <g id="text_128">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #6d597a" x="321.990116" y="113.079873" transform="rotate(-0 321.990116 113.079873)">E</text>
+   </g>
+   <g id="text_129">
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #ffffff" x="326.336643" y="113.105849" transform="rotate(-0 326.336643 113.105849)">F</text>
+   </g>
+   <g id="text_130">
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #ffffff" x="330.68317" y="113.105849" transform="rotate(-0 330.68317 113.105849)">V</text>
+   </g>
+   <g id="text_131">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #6d597a" x="335.029698" y="113.079873" transform="rotate(-0 335.029698 113.079873)">S</text>
+   </g>
+   <g id="text_132">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #6d597a" x="346.459455" y="113.079873" transform="rotate(-0 346.459455 113.079873)">T</text>
+   </g>
+   <g id="text_133">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #6d597a" x="350.805982" y="113.079873" transform="rotate(-0 350.805982 113.079873)">A</text>
+   </g>
+   <g id="text_134">
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #ffffff" x="355.152509" y="113.105849" transform="rotate(-0 355.152509 113.105849)">G</text>
+   </g>
+   <g id="text_135">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #6d597a" x="359.499036" y="113.079873" transform="rotate(-0 359.499036 113.079873)">N</text>
+   </g>
+   <g id="text_136">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #6d597a" x="363.845564" y="113.079873" transform="rotate(-0 363.845564 113.079873)">I</text>
+   </g>
+   <g id="text_137">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #6d597a" x="368.192091" y="113.079873" transform="rotate(-0 368.192091 113.079873)">K</text>
+   </g>
+   <g id="text_138">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #6d597a" x="372.538618" y="113.079873" transform="rotate(-0 372.538618 113.079873)">S</text>
+   </g>
+   <g id="text_139">
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #ffffff" x="376.885145" y="113.105849" transform="rotate(-0 376.885145 113.105849)">R</text>
+   </g>
+   <g id="text_140">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #6d597a" x="388.314902" y="113.079873" transform="rotate(-0 388.314902 113.079873)">Y</text>
+   </g>
+   <g id="text_141">
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #ffffff" x="392.66143" y="113.105849" transform="rotate(-0 392.66143 113.105849)">R</text>
+   </g>
+   <g id="text_142">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #6d597a" x="397.007957" y="113.079873" transform="rotate(-0 397.007957 113.079873)">C</text>
+   </g>
+   <g id="text_143">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #6d597a" x="401.354484" y="113.079873" transform="rotate(-0 401.354484 113.079873)">D</text>
+   </g>
+   <g id="text_144">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #6d597a" x="405.701011" y="113.079873" transform="rotate(-0 405.701011 113.079873)">S</text>
+   </g>
+   <g id="text_145">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #6d597a" x="410.047539" y="113.079873" transform="rotate(-0 410.047539 113.079873)">R</text>
+   </g>
+   <g id="text_146">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #6d597a" x="414.394066" y="113.079873" transform="rotate(-0 414.394066 113.079873)">F</text>
+   </g>
+   <g id="text_147">
+    <text style="font-weight: 700; font-size: 6.5px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #ffffff" x="418.740593" y="113.105849" transform="rotate(-0 418.740593 113.105849)">Y</text>
+   </g>
+   <g id="text_148">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #b84a39" x="328.509907" y="126.962029" transform="rotate(-0 328.509907 126.962029)">L34/I35</text>
+   </g>
+   <g id="text_149">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #264653" x="355.152509" y="126.962029" transform="rotate(-0 355.152509 126.962029)">S60</text>
+   </g>
+   <g id="text_150">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #b84a39" x="392.66143" y="126.962029" transform="rotate(-0 392.66143 126.962029)">R123*</text>
+   </g>
+   <g id="text_151">
+    <text style="font-weight: 700; font-size: 6px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5c8d89" x="418.740593" y="126.962029" transform="rotate(-0 418.740593 126.962029)">V129</text>
+   </g>
+   <g id="text_152">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="330.361205" y="11.825" transform="rotate(-0 330.361205 11.825)">aRF1 decoding-loop alignment</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_24">
+    <path d="M 34.740875 304.113 
+L 190.445252 304.113 
+L 190.445252 184.985727 
+L 34.740875 184.985727 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 41.818347 304.113 
+L 49.578146 304.113 
+L 49.578146 206.467694 
+L 41.818347 206.467694 
+z
+" clip-path="url(#pe6e963d44c)" style="fill: #264653; stroke: #1c252c; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 55.197311 304.113 
+L 62.957109 304.113 
+L 62.957109 274.250601 
+L 55.197311 274.250601 
+z
+" clip-path="url(#pe6e963d44c)" style="fill: #264653; stroke: #1c252c; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 68.576274 304.113 
+L 76.336073 304.113 
+L 76.336073 278.042651 
+L 68.576274 278.042651 
+z
+" clip-path="url(#pe6e963d44c)" style="fill: #264653; stroke: #1c252c; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 81.955237 304.113 
+L 89.715036 304.113 
+L 89.715036 289.418804 
+L 81.955237 289.418804 
+z
+" clip-path="url(#pe6e963d44c)" style="fill: #264653; stroke: #1c252c; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 95.334201 304.113 
+L 103.094 304.113 
+L 103.094 289.418804 
+L 95.334201 289.418804 
+z
+" clip-path="url(#pe6e963d44c)" style="fill: #264653; stroke: #1c252c; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 108.713164 304.113 
+L 116.472963 304.113 
+L 116.472963 296.528899 
+L 108.713164 296.528899 
+z
+" clip-path="url(#pe6e963d44c)" style="fill: #6d597a; stroke: #1c252c; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 122.092128 304.113 
+L 129.851927 304.113 
+L 129.851927 297.476911 
+L 122.092128 297.476911 
+z
+" clip-path="url(#pe6e963d44c)" style="fill: #264653; stroke: #1c252c; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_32">
+    <path d="M 135.471091 304.113 
+L 143.23089 304.113 
+L 143.23089 298.424924 
+L 135.471091 298.424924 
+z
+" clip-path="url(#pe6e963d44c)" style="fill: #264653; stroke: #1c252c; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_33">
+    <path d="M 148.850055 304.113 
+L 156.609854 304.113 
+L 156.609854 298.89893 
+L 148.850055 298.89893 
+z
+" clip-path="url(#pe6e963d44c)" style="fill: #264653; stroke: #1c252c; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_34">
+    <path d="M 162.229018 304.113 
+L 169.988817 304.113 
+L 169.988817 300.794956 
+L 162.229018 300.794956 
+z
+" clip-path="url(#pe6e963d44c)" style="fill: #264653; stroke: #1c252c; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_35">
+    <path d="M 175.607982 304.113 
+L 183.367781 304.113 
+L 183.367781 303.164987 
+L 175.607982 303.164987 
+z
+" clip-path="url(#pe6e963d44c)" style="fill: #b84a39; stroke: #1c252c; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_5">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#mc37d3eeac2" x="45.698246" y="304.113" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_153">
+      <text style="font-size: 6.3px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="45.698246" y="315.138" transform="rotate(-0 45.698246 315.138)">S60</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#mc37d3eeac2" x="59.07721" y="304.113" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_154">
+      <text style="font-size: 6.3px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="59.07721" y="315.138" transform="rotate(-0 59.07721 315.138)">T60</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#mc37d3eeac2" x="72.456173" y="304.113" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_155">
+      <text style="font-size: 6.3px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="72.456173" y="315.138" transform="rotate(-0 72.456173 315.138)">A60</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#mc37d3eeac2" x="85.835137" y="304.113" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_156">
+      <text style="font-size: 6.3px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="85.835137" y="315.138" transform="rotate(-0 85.835137 315.138)">Q60</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#mc37d3eeac2" x="99.2141" y="304.113" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_157">
+      <text style="font-size: 6.3px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="99.2141" y="315.138" transform="rotate(-0 99.2141 315.138)">E60</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#mc37d3eeac2" x="112.593064" y="304.113" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_158">
+      <text style="font-size: 6.3px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="112.593064" y="315.138" transform="rotate(-0 112.593064 315.138)">G60</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#mc37d3eeac2" x="125.972027" y="304.113" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_159">
+      <text style="font-size: 6.3px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="125.972027" y="315.138" transform="rotate(-0 125.972027 315.138)">D60</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#mc37d3eeac2" x="139.350991" y="304.113" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_160">
+      <text style="font-size: 6.3px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="139.350991" y="315.138" transform="rotate(-0 139.350991 315.138)">V60</text>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#mc37d3eeac2" x="152.729954" y="304.113" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_161">
+      <text style="font-size: 6.3px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="152.729954" y="315.138" transform="rotate(-0 152.729954 315.138)">M60</text>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#mc37d3eeac2" x="166.108918" y="304.113" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_162">
+      <text style="font-size: 6.3px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="166.108918" y="315.138" transform="rotate(-0 166.108918 315.138)">R60</text>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#mc37d3eeac2" x="179.487881" y="304.113" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_163">
+      <text style="font-size: 6.3px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="179.487881" y="315.138" transform="rotate(-0 179.487881 315.138)">N60</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_6">
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#m7efab56b59" x="34.740875" y="304.113" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_164">
+      <text style="font-size: 7px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="28.440875" y="306.738" transform="rotate(-0 28.440875 306.738)">0</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_23">
+      <g>
+       <use xlink:href="#m7efab56b59" x="34.740875" y="280.412683" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_165">
+      <text style="font-size: 7px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="28.440875" y="283.037683" transform="rotate(-0 28.440875 283.037683)">50</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m7efab56b59" x="34.740875" y="256.712366" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_166">
+      <text style="font-size: 7px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="28.440875" y="259.337366" transform="rotate(-0 28.440875 259.337366)">100</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_25">
+      <g>
+       <use xlink:href="#m7efab56b59" x="34.740875" y="233.012049" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_167">
+      <text style="font-size: 7px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="28.440875" y="235.637049" transform="rotate(-0 28.440875 235.637049)">150</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#m7efab56b59" x="34.740875" y="209.311733" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_168">
+      <text style="font-size: 7px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="28.440875" y="211.936733" transform="rotate(-0 28.440875 211.936733)">200</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_27">
+      <g>
+       <use xlink:href="#m7efab56b59" x="34.740875" y="185.611416" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_169">
+      <text style="font-size: 7px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="28.440875" y="188.236416" transform="rotate(-0 28.440875 188.236416)">250</text>
+     </g>
+    </g>
+    <g id="text_170">
+     <text style="font-size: 7.6px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="11.212032" y="244.549364" transform="rotate(-90 11.212032 244.549364)">Archaeal families (n = 452)</text>
+    </g>
+   </g>
+   <g id="patch_36">
+    <path d="M 34.740875 304.113 
+L 34.740875 184.985727 
+" style="fill: none; stroke: #5e6c75; stroke-width: 0.65; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_37">
+    <path d="M 34.740875 304.113 
+L 190.445252 304.113 
+" style="fill: none; stroke: #5e6c75; stroke-width: 0.65; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_171">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1c252c" x="45.698246" y="203.518154" transform="rotate(-0 45.698246 203.518154)">206</text>
+   </g>
+   <g id="text_172">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1c252c" x="59.07721" y="271.30106" transform="rotate(-0 59.07721 271.30106)">63</text>
+   </g>
+   <g id="text_173">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1c252c" x="72.456173" y="275.09311" transform="rotate(-0 72.456173 275.09311)">55</text>
+   </g>
+   <g id="text_174">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1c252c" x="85.835137" y="286.469263" transform="rotate(-0 85.835137 286.469263)">31</text>
+   </g>
+   <g id="text_175">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1c252c" x="99.2141" y="286.469263" transform="rotate(-0 99.2141 286.469263)">31</text>
+   </g>
+   <g id="text_176">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #6d597a" x="112.593064" y="293.579358" transform="rotate(-0 112.593064 293.579358)">16</text>
+   </g>
+   <g id="text_177">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1c252c" x="125.972027" y="294.52737" transform="rotate(-0 125.972027 294.52737)">14</text>
+   </g>
+   <g id="text_178">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1c252c" x="139.350991" y="295.475383" transform="rotate(-0 139.350991 295.475383)">12</text>
+   </g>
+   <g id="text_179">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1c252c" x="152.729954" y="295.949389" transform="rotate(-0 152.729954 295.949389)">11</text>
+   </g>
+   <g id="text_180">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1c252c" x="166.108918" y="297.845415" transform="rotate(-0 166.108918 297.845415)">7</text>
+   </g>
+   <g id="text_181">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #b84a39" x="179.487881" y="300.215446" transform="rotate(-0 179.487881 300.215446)">2</text>
+   </g>
+   <g id="patch_38">
+    <path d="M 166.359966 264.256725 
+Q 172.536913 278.99537 178.324926 292.80599 
+" style="fill: none; stroke: #b84a39; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 178.521906 289.86096 
+L 178.324926 292.80599 
+L 176.08709 290.881388 
+" style="fill: none; stroke: #b84a39; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_182">
+    <text style="font-weight: 700; font-size: 6.6px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #b84a39" x="163.433125" y="259.082398" transform="rotate(-0 163.433125 259.082398)">N60 (2/452)</text>
+   </g>
+   <g id="patch_39">
+    <path d="M 121.663169 250.101427 
+Q 117.355644 268.548709 113.264212 286.070556 
+" style="fill: none; stroke: #6d597a; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 115.092795 283.868673 
+L 113.264212 286.070556 
+L 112.599856 283.286561 
+" style="fill: none; stroke: #6d597a; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="text_183">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #6d597a" x="123.296235" y="244.862208" transform="rotate(-0 123.296235 244.862208)">G60 (16/452)</text>
+   </g>
+   <g id="text_184">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c252c" x="3.6" y="181.323" transform="rotate(-0 3.6 181.323)">C</text>
+   </g>
+   <g id="text_185">
+    <text style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="112.593064" y="178.985727" transform="rotate(-0 112.593064 178.985727)">TASNIKS position 60</text>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_40">
+    <path d="M 236.186448 244.258809 
+L 423.73105 244.258809 
+Q 424.053015 244.258809 424.053015 243.968255 
+L 424.053015 233.508299 
+Q 424.053015 233.217745 423.73105 233.217745 
+L 236.186448 233.217745 
+Q 235.864483 233.217745 235.864483 233.508299 
+L 235.864483 243.968255 
+Q 235.864483 244.258809 236.186448 244.258809 
+z
+" clip-path="url(#p65c4efcbb0)" style="fill: #faf0ed"/>
+   </g>
+   <g id="patch_41">
+    <path d="M 236.186448 258.205417 
+L 423.73105 258.205417 
+Q 424.053015 258.205417 424.053015 257.914863 
+L 424.053015 247.454907 
+Q 424.053015 247.164353 423.73105 247.164353 
+L 236.186448 247.164353 
+Q 235.864483 247.164353 235.864483 247.454907 
+L 235.864483 257.914863 
+Q 235.864483 258.205417 236.186448 258.205417 
+z
+" clip-path="url(#p65c4efcbb0)" style="fill: #f4f1f6"/>
+   </g>
+   <g id="patch_42">
+    <path d="M 369.537905 260.09402 
+L 390.027756 260.09402 
+Q 390.349721 260.09402 390.349721 259.803466 
+L 390.349721 204.30759 
+Q 390.349721 204.017035 390.027756 204.017035 
+L 369.537905 204.017035 
+Q 369.21594 204.017035 369.21594 204.30759 
+L 369.21594 259.803466 
+Q 369.21594 260.09402 369.537905 260.09402 
+L 369.537905 260.09402 
+z
+" clip-path="url(#p65c4efcbb0)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #5c8d89; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_43">
+    <path d="M 390.443091 260.09402 
+L 396.811558 260.09402 
+Q 397.133523 260.09402 397.133523 259.803466 
+L 397.133523 204.30759 
+Q 397.133523 204.017035 396.811558 204.017035 
+L 390.443091 204.017035 
+Q 390.121126 204.017035 390.121126 204.30759 
+L 390.121126 259.803466 
+Q 390.121126 260.09402 390.443091 260.09402 
+L 390.443091 260.09402 
+z
+" clip-path="url(#p65c4efcbb0)" style="fill: none; stroke: #b84a39; stroke-width: 1.05; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_44">
+    <path d="M 274.017333 286.389186 
+L 367.387178 286.389186 
+L 367.387178 280.868654 
+L 274.017333 280.868654 
+z
+" clip-path="url(#p65c4efcbb0)" style="fill: #264653; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_45">
+    <path d="M 274.017333 298.011359 
+L 282.505501 298.011359 
+L 282.505501 292.490827 
+L 274.017333 292.490827 
+z
+" clip-path="url(#p65c4efcbb0)" style="fill: #264653; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_46">
+    <path d="M 282.505501 298.011359 
+L 367.387178 298.011359 
+L 367.387178 292.490827 
+L 282.505501 292.490827 
+z
+" clip-path="url(#p65c4efcbb0)" style="fill: #b84a39; stroke: #ffffff; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_47">
+    <path d="M 391.051605 243.096592 
+L 396.203044 243.096592 
+Q 396.525009 243.096592 396.525009 242.806038 
+L 396.525009 234.670517 
+Q 396.525009 234.379962 396.203044 234.379962 
+L 391.051605 234.379962 
+Q 390.72964 234.379962 390.72964 234.670517 
+L 390.72964 242.806038 
+Q 390.72964 243.096592 391.051605 243.096592 
+z
+" clip-path="url(#p65c4efcbb0)" style="fill: #b84a39"/>
+   </g>
+   <g id="text_186">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1c252c" x="223.983975" y="181.323" transform="rotate(-0 223.983975 181.323)">D</text>
+   </g>
+   <g id="text_187">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5e6c75" x="310.238394" y="195.881514" transform="rotate(-0 310.238394 195.881514)">D-loop (11–25)</text>
+   </g>
+   <g id="text_188">
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5e6c75" x="382.680515" y="195.881514" transform="rotate(-0 382.680515 195.881514)">Anticodon loop (31–40)</text>
+   </g>
+   <g id="text_189">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #264653" x="237.313325" y="212.643304" transform="rotate(-0 237.313325 212.643304)">Sister ECH-B-1</text>
+   </g>
+   <g id="text_190">
+    <text style="font-size: 5.9px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #264653" x="287.700845" y="212.377679" transform="rotate(-0 287.700845 212.377679)">CCCAGCCTGGATAGG</text>
+   </g>
+   <g id="text_191">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="352.093842" y="212.585492" transform="rotate(-0 352.093842 212.585492)">C</text>
+   </g>
+   <g id="text_192">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="359.016089" y="212.585492" transform="rotate(-0 359.016089 212.585492)">C</text>
+   </g>
+   <g id="text_193">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="365.938336" y="212.585492" transform="rotate(-0 365.938336 212.585492)">T</text>
+   </g>
+   <g id="text_194">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="372.860583" y="212.585492" transform="rotate(-0 372.860583 212.585492)">T</text>
+   </g>
+   <g id="text_195">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="379.78283" y="212.585492" transform="rotate(-0 379.78283 212.585492)">C</text>
+   </g>
+   <g id="text_196">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="386.705077" y="212.585492" transform="rotate(-0 386.705077 212.585492)">G</text>
+   </g>
+   <g id="text_197">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="393.627325" y="212.585492" transform="rotate(-0 393.627325 212.585492)">G</text>
+   </g>
+   <g id="text_198">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="400.549572" y="212.585492" transform="rotate(-0 400.549572 212.585492)">A</text>
+   </g>
+   <g id="text_199">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="407.471819" y="212.585492" transform="rotate(-0 407.471819 212.585492)">G</text>
+   </g>
+   <g id="text_200">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="414.394066" y="212.585492" transform="rotate(-0 414.394066 212.585492)">C</text>
+   </g>
+   <g id="text_201">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #264653" x="237.313325" y="226.589912" transform="rotate(-0 237.313325 226.589912)">Sister BE-D</text>
+   </g>
+   <g id="text_202">
+    <text style="font-size: 5.9px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #264653" x="287.700845" y="226.324287" transform="rotate(-0 287.700845 226.324287)">CTCAGCATGGACAGA</text>
+   </g>
+   <g id="text_203">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="352.093842" y="226.532099" transform="rotate(-0 352.093842 226.532099)">C</text>
+   </g>
+   <g id="text_204">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="359.016089" y="226.532099" transform="rotate(-0 359.016089 226.532099)">C</text>
+   </g>
+   <g id="text_205">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="365.938336" y="226.532099" transform="rotate(-0 365.938336 226.532099)">T</text>
+   </g>
+   <g id="text_206">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="372.860583" y="226.532099" transform="rotate(-0 372.860583 226.532099)">T</text>
+   </g>
+   <g id="text_207">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="379.78283" y="226.532099" transform="rotate(-0 379.78283 226.532099)">C</text>
+   </g>
+   <g id="text_208">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="386.705077" y="226.532099" transform="rotate(-0 386.705077 226.532099)">G</text>
+   </g>
+   <g id="text_209">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="393.627325" y="226.532099" transform="rotate(-0 393.627325 226.532099)">G</text>
+   </g>
+   <g id="text_210">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="400.549572" y="226.532099" transform="rotate(-0 400.549572 226.532099)">A</text>
+   </g>
+   <g id="text_211">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="407.471819" y="226.532099" transform="rotate(-0 407.471819 226.532099)">G</text>
+   </g>
+   <g id="text_212">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #264653" x="414.394066" y="226.532099" transform="rotate(-0 414.394066 226.532099)">C</text>
+   </g>
+   <g id="text_213">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #b84a39" x="237.313325" y="240.536519" transform="rotate(-0 237.313325 240.536519)">MP-3918T</text>
+   </g>
+   <g id="text_214">
+    <text style="font-size: 5.9px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #b84a39" x="287.700845" y="240.270894" transform="rotate(-0 287.700845 240.270894)">CCCATTATGGATTAG</text>
+   </g>
+   <g id="text_215">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #b84a39" x="352.093842" y="240.478707" transform="rotate(-0 352.093842 240.478707)">C</text>
+   </g>
+   <g id="text_216">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #b84a39" x="359.016089" y="240.478707" transform="rotate(-0 359.016089 240.478707)">C</text>
+   </g>
+   <g id="text_217">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #b84a39" x="365.938336" y="240.478707" transform="rotate(-0 365.938336 240.478707)">T</text>
+   </g>
+   <g id="text_218">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #b84a39" x="372.860583" y="240.478707" transform="rotate(-0 372.860583 240.478707)">T</text>
+   </g>
+   <g id="text_219">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #b84a39" x="379.78283" y="240.478707" transform="rotate(-0 379.78283 240.478707)">C</text>
+   </g>
+   <g id="text_220">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #b84a39" x="386.705077" y="240.478707" transform="rotate(-0 386.705077 240.478707)">G</text>
+   </g>
+   <g id="text_221">
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #ffffff" x="393.627325" y="240.504683" transform="rotate(-0 393.627325 240.504683)">A</text>
+   </g>
+   <g id="text_222">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #b84a39" x="400.549572" y="240.478707" transform="rotate(-0 400.549572 240.478707)">A</text>
+   </g>
+   <g id="text_223">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #b84a39" x="407.471819" y="240.478707" transform="rotate(-0 407.471819 240.478707)">G</text>
+   </g>
+   <g id="text_224">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #b84a39" x="414.394066" y="240.478707" transform="rotate(-0 414.394066 240.478707)">C</text>
+   </g>
+   <g id="text_225">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #6d597a" x="237.313325" y="254.483127" transform="rotate(-0 237.313325 254.483127)">049966815</text>
+   </g>
+   <g id="text_226">
+    <text style="font-size: 5.9px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: start; fill: #6d597a" x="287.700845" y="254.217502" transform="rotate(-0 287.700845 254.217502)">CCTAACACGGGATGG</text>
+   </g>
+   <g id="text_227">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #6d597a" x="352.093842" y="254.425314" transform="rotate(-0 352.093842 254.425314)">C</text>
+   </g>
+   <g id="text_228">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #6d597a" x="359.016089" y="254.425314" transform="rotate(-0 359.016089 254.425314)">C</text>
+   </g>
+   <g id="text_229">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #6d597a" x="365.938336" y="254.425314" transform="rotate(-0 365.938336 254.425314)">T</text>
+   </g>
+   <g id="text_230">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #6d597a" x="372.860583" y="254.425314" transform="rotate(-0 372.860583 254.425314)">T</text>
+   </g>
+   <g id="text_231">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #6d597a" x="379.78283" y="254.425314" transform="rotate(-0 379.78283 254.425314)">C</text>
+   </g>
+   <g id="text_232">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #6d597a" x="386.705077" y="254.425314" transform="rotate(-0 386.705077 254.425314)">G</text>
+   </g>
+   <g id="text_233">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #6d597a" x="393.627325" y="254.425314" transform="rotate(-0 393.627325 254.425314)">G</text>
+   </g>
+   <g id="text_234">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #6d597a" x="400.549572" y="254.425314" transform="rotate(-0 400.549572 254.425314)">A</text>
+   </g>
+   <g id="text_235">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #6d597a" x="407.471819" y="254.425314" transform="rotate(-0 407.471819 254.425314)">G</text>
+   </g>
+   <g id="text_236">
+    <text style="font-weight: 700; font-size: 6.7px; font-family: 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Computer Modern Typewriter', 'Andale Mono', 'Nimbus Mono L', 'Courier New', 'Courier', 'Fixed', 'Terminal', monospace; text-anchor: middle; fill: #6d597a" x="414.394066" y="254.425314" transform="rotate(-0 414.394066 254.425314)">C</text>
+   </g>
+   <g id="text_237">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5c8d89" x="379.78283" y="269.247612" transform="rotate(-0 379.78283 269.247612)">UCG</text>
+   </g>
+   <g id="text_238">
+    <text style="font-weight: 700; font-size: 6.2px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #b84a39" x="393.627325" y="269.247612" transform="rotate(-0 393.627325 269.247612)">37</text>
+   </g>
+   <g id="text_239">
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #264653" x="237.313325" y="285.601443" transform="rotate(-0 237.313325 285.601443)">Sister</text>
+   </g>
+   <g id="text_240">
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #264653" x="371.411741" y="285.601443" transform="rotate(-0 371.411741 285.601443)">15/15 G37</text>
+   </g>
+   <g id="text_241">
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #b84a39" x="237.313325" y="297.223616" transform="rotate(-0 237.313325 297.223616)">f__UBA168</text>
+   </g>
+   <g id="text_242">
+    <text style="font-weight: 700; font-size: 6.3px; font-family: 'Helvetica', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #b84a39" x="371.411741" y="297.223616" transform="rotate(-0 371.411741 297.223616)">10/11 A37</text>
+   </g>
+   <g id="text_243">
+    <!-- tRNA-Arg(UCG) attenuation (G37 $\rightarrow$ A37) -->
+    <g transform="translate(248.772205 180.985727)">
+     <text>
+      <tspan x="0" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'">t</tspan>
+      <tspan x="2.762924" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'">R</tspan>
+      <tspan x="8.754669" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'">N</tspan>
+      <tspan x="14.746414" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'">A</tspan>
+      <tspan x="20.738159" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'">-</tspan>
+      <tspan x="23.501083" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'">A</tspan>
+      <tspan x="29.492828" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'">r</tspan>
+      <tspan x="32.721649" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'">g</tspan>
+      <tspan x="37.789719" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'">(</tspan>
+      <tspan x="40.552643" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'">U</tspan>
+      <tspan x="46.544388" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'">C</tspan>
+      <tspan x="52.536133" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'">G</tspan>
+      <tspan x="58.989716" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'">)</tspan>
+      <tspan x="61.75264" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'"> </tspan>
+      <tspan x="64.057785" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'">a</tspan>
+      <tspan x="68.672119" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'">t</tspan>
+      <tspan x="71.435043" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'">t</tspan>
+      <tspan x="74.197968" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'">e</tspan>
+      <tspan x="78.812302" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'">n</tspan>
+      <tspan x="83.880371" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'">u</tspan>
+      <tspan x="88.948441" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'">a</tspan>
+      <tspan x="93.562775" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'">t</tspan>
+      <tspan x="96.325699" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'">i</tspan>
+      <tspan x="98.630844" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'">o</tspan>
+      <tspan x="103.698914" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'">n</tspan>
+      <tspan x="108.766983" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'"> </tspan>
+      <tspan x="111.072128" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'">(</tspan>
+      <tspan x="113.835052" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'">G</tspan>
+      <tspan x="120.288635" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'">3</tspan>
+      <tspan x="124.902969" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'">7</tspan>
+      <tspan x="129.517303" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'"> </tspan>
+      <tspan x="142.825447" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'"> </tspan>
+      <tspan x="145.130593" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'">A</tspan>
+      <tspan x="151.122338" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'">3</tspan>
+      <tspan x="155.736672" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'">7</tspan>
+      <tspan x="160.351006" y="-0.875" style="font-weight: 700; font-size: 8.3px; font-family: 'Helvetica'">)</tspan>
+      <tspan x="133.482449" y="-0.875" style="font-size: 8.3px; font-family: 'STIXGeneral'">→</tspan>
+     </text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pb6f1acb66b">
+   <rect x="34.740875" y="15.825" width="155.704377" height="119.127273"/>
+  </clipPath>
+  <clipPath id="p48e8307e1b">
+   <rect x="235.381536" y="15.825" width="189.95934" height="119.127273"/>
+  </clipPath>
+  <clipPath id="pe6e963d44c">
+   <rect x="34.740875" y="184.985727" width="155.704377" height="119.127273"/>
+  </clipPath>
+  <clipPath id="p65c4efcbb0">
+   <rect x="235.381536" y="184.985727" width="189.95934" height="119.127273"/>
+  </clipPath>
+ </defs>
+</svg>

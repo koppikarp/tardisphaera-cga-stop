@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this preprint, four-stop genome re-annotations, genetic code specification, or scripts, please cite this work."
+type: dataset
+title: "Reassignment of the Arginine Codon CGA to a Translation Stop Coupled to Concerted aRF1 Remodeling and Conserved Internal R123 Selection in Cultured Thermoacidophilic Archaea (Tardisphaera)"
+authors:
+  - family-names: Koppikar
+    given-names: Pratik
+    affiliation: "University of Cambridge"
+    email: "psk34@cam.ac.uk"
+    orcid: "https://orcid.org/0000-0001-5089-5584"
+date-released: "2026-11-22"
+version: "1.0.0"
+repository-code: "https://github.com/koppikarp/tardisphaera-cga-stop"
+license: "MIT"
+keywords:
+  - alternative genetic code
+  - sense-to-stop reassignment
+  - CGA stop codon
+  - Tardisphaera
+  - f__UBA168
+  - archaeal release factor 1
+  - aRF1
+  - translational autoregulation
+  - Thermoproteota

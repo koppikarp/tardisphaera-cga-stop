@@ -1,0 +1,115 @@
+================================================================================
+PROPOSED NCBI GENETIC CODE TABLE SPECIFICATION
+================================================================================
+
+Proposed Name:     The Tardisphaera (Marsarchaeales f__UBA168) Archaeal Code
+Proposed ID:       Pending NCBI assignment (next available integer; variant of Table 11)
+Taxonomic Scope:   Archaea; Thermoproteota; Thermoproteia (class Tardisphaeria);
+                   Marsarchaeales (order Tardisphaerales); family f__UBA168
+                   (family Tardisphaeraceae; GTDB R232), including cultured genus
+                   Tardisphaera:
+                     - Tardisphaera miroshnichenkoae MP-3918T (GCA_050886295.1; CP117708.1)
+                     - Tardisphaera saccharovorans AK-3817T   (GCA_046635845.1; JAQQXN01)
+                   and 11 environmental MAGs in f__UBA168 (13/13 high-quality genomes).
+                   (Note: CGA -> Stop has also been independently proposed in
+                   two uncultivated Asgard archaeal MAGs of Njordarchaeales
+                   JAMOTR01, Melnykov 2026 PNAS 10.1073/pnas.2610659123, though
+                   with a distinct aRF1 remodeling architecture.)
+
+Summary of Change from Standard Archaeal Code (NCBI transl_table=11):
+  - Codon CGA (Arg -> Ter/*): Reassigned from Arginine (R) to translation
+    termination (*), yielding a four-stop archaeal code (TAA, TAG, TGA, CGA).
+  - All other 63 codons retain standard Table 11 assignments.
+  - Alternative initiation codons follow standard Table 11 archaeal usage
+    (ATG, GTG, TTG primary; full Table 11 start set listed below).
+
+--------------------------------------------------------------------------------
+1. NCBI wprintgc.cgi 64-Codon Representation
+--------------------------------------------------------------------------------
+    AAs  = FFLLSSSSYY**CC*WLLLLPPPPHHQQRR*RIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG
+  Starts = ---M---------------M------------MMMM---------------M------------
+  Base1  = TTTTTTTTTTTTTTTTCCCCCCCCCCCCCCCCAAAAAAAAAAAAAAAAGGGGGGGGGGGGGGGG
+  Base2  = TTTTCCCCAAAAGGGGTTTTCCCCAAAAGGGGTTTTCCCCAAAAGGGGTTTTCCCCAAAAGGGG
+  Base3  = TCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAG
+
+  (Strict archaeal start subset [ATG, GTG, TTG only]:
+  Starts = ---M-------------------------------M---------------M------------)
+
+--------------------------------------------------------------------------------
+2. NCBI ASN.1 Genetic-code-table Entry (prt.prt / gc.prt format)
+--------------------------------------------------------------------------------
+{
+  name "Tardisphaera Archaeal" ,
+  name "Tardisphaera (Marsarchaeales f__UBA168) 4-Stop Archaeal Code" ,
+  id <PENDING> ,
+  ncbieaa  "FFLLSSSSYY**CC*WLLLLPPPPHHQQRR*RIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG",
+  sncbieaa "---M---------------M------------MMMM---------------M------------"
+  -- Base1  TTTTTTTTTTTTTTTTCCCCCCCCCCCCCCCCAAAAAAAAAAAAAAAAGGGGGGGGGGGGGGGG
+  -- Base2  TTTTCCCCAAAAGGGGTTTTCCCCAAAAGGGGTTTTCCCCAAAAGGGGTTTTCCCCAAAAGGGG
+  -- Base3  TCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAGTCAG
+}
+
+--------------------------------------------------------------------------------
+3. Mandatory Locus-Specific Exception (/transl_except)
+--------------------------------------------------------------------------------
+Every f__UBA168 genome (13/13) retains a single conserved internal CGA codon
+inside the single-copy peptide chain release factor gene aRF1 at the invariant
+Arg123 (3AGK numbering; Arg112 in MP-3918T PQ610_04475; L126 in human eRF1)
+position of the conserved Y-[CGA]-CDS motif (391-401 aa protein; 0/19 sister
+f__Marsarchaeaceae genomes use CGA at this site, Fisher exact P = 2.9e-9).
+
+Under this 4-stop code, aRF1 MUST be annotated with an explicit INSDC
+/transl_except qualifier decoding that single internal CGA as Arg:
+  - Tardisphaera miroshnichenkoae MP-3918T (CP117708.1, locus PQ610_04475, +):
+      /transl_except=(pos:838655..838657,aa:Arg)
+  - Tardisphaera saccharovorans AK-3817T (JAQQXN010000002.1, locus PRZ02_04800, +):
+      /transl_except=(pos:261837..261839,aa:Arg)
+
+--------------------------------------------------------------------------------
+4. Key Supporting Evidence
+--------------------------------------------------------------------------------
+  1. Genome-wide internal CGA collapse: Across all 13 high-quality f__UBA168
+     (Tardisphaeraceae) genomes (7 GTDB species, 7 BioProjects), internal aligned
+     CGA collapses ~100-fold to 0.020%-0.140% of Arginine codons in 12/13 genomes
+     (0.428% in MAG GCA_046534355.1) vs. 4.10%-10.57% (median 7.52%) in all 19
+     sister f__Marsarchaeaceae genomes (7 GTDB species; two-sided Mann-Whitney
+     U = 0, P = 2.4e-6; 1/88,147 strict >=40%-id internal codons on CP117708.1,
+     that sole internal CGA being aRF1 R123 itself).
+  2. Precise terminal stop enrichment: CGA terminates 11.6%-33.5% of conserved
+     Swiss-Prot homolog C-termini across all 13 f__UBA168 genomes (326x to
+     6,737x enrichment; #2 stop codon across complete proteomes of both type
+     strains: 269/1,388 [19.4%] in MP-3918T and 290/1,398 [20.7%] complete
+     CDSs in AK-3817T), followed by canonical archaeal poly-T terminators
+     (TTTT within +30 nt: 23.9% vs. 6.3% internal sense background, Fisher
+     P = 8.3e-4) and overlapping CGATG stop-start junctions (e.g., trpB-trpA).
+  3. Concerted molecular machinery remodeling (13/13 genomes vs. 0/19 sister,
+     Fisher P = 2.9e-9; 7/7 vs. 0/7 GTDB species, Fisher P = 5.8e-4):
+     - Single-copy aRF1 Domain 1 triple-loop remodeling (3AGK / human eRF1
+       numbering):
+       (a) GTS loop (3AGK 29-36; PQ610_04475 13-20): GRGTELIS -> GRGTEFVS
+           (L34->F, I35->V; F34 is 1/215 canonical GxGTx motifs and 11/418
+           anchored archaeal GTS loops);
+       (b) TASNIKS loop (58-65): TASNIKSK -> TANNIKSR (12/13; S60->N, K65->R)
+           or TAGNIKSR (S60->G in GCA_049966815.1, 33.5% CGA stops);
+       (c) YxCxxxF loop (122-129): YRCDSKFV/YRCDARFV -> YRCDSRFY (V129->Y).
+       The paired F34 + N60/G60 triple-loop architecture is strictly unique
+       across all 463 archaeal families screened (1/463).
+     - Single-copy tRNA-Arg(UCG) G37->A37 substitution immediately 3' of the
+       anticodon (10/11 detected f__UBA168 vs. 0/15 detected sister genomes,
+       two-sided Fisher P = 2.1e-6; 4/5 vs. 0/6 species, P = 0.015; the 11th
+       genome, GCA_049966815.1, carries a 3-nt shorter 74-nt G37 copy).
+  4. Quantitative proteome repair: Re-annotating official NCBI PGAP Table-11
+     annotations of both pure-culture type strains repairs 275/1,385 (19.9%)
+     and 299/1,411 (21.2%) loci with 0 internal stop errors, cuts Swiss-Prot
+     C-terminal >15 aa overshoot errors by ~50% (11.5%->6.2% and 10.2%->4.8%),
+     splits 17 chimeric fusions (e.g., SufB/SufD, cobyric acid synthase/CobS,
+     transketolase N/C subunits, phosphomevalonate dehydratase large/small
+     subunits, tandem lactate racemases, diaminopimelate decarboxylase/ArsA),
+     and rescues 35 falsely pseudogenized "missing C-terminus" genes (76.2%
+     [16/21] and 79.2% [19/24], including essential pth2, trpS, eIF-5A, dph2,
+     rfcS, gcvH, ubiX, GH116, GH53, xylose isomerase).
+  5. Direct experimental tractability: Both type strains are deposited pure
+     cultures (VKM B-3629T = CGMCC 1.18048T and VKM B-3679T = CGMCC 1.18047T;
+     Prokofeva et al., mSystems 2025) ready for LC-MS/MS proteomics confirmation
+     of CGA C-termini and aRF1 R112 (3AGK R123).
+================================================================================

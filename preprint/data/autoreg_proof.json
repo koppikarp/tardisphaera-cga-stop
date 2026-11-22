@@ -1,0 +1,202 @@
+{
+  "syn_div": {
+    "GCA_002507085.1": {
+      "syn_pct": 24.4,
+      "syn_diff": 57,
+      "syn_tot": 234,
+      "p4d_pct": 29.2,
+      "p4d_diff": 33,
+      "p4d_tot": 113,
+      "d4d_jc": 0.37,
+      "arg_pct": 17.6,
+      "arg_diff": 3,
+      "arg_tot": 17
+    },
+    "GCA_011055275.1": {
+      "syn_pct": 21.4,
+      "syn_diff": 50,
+      "syn_tot": 234,
+      "p4d_pct": 26.4,
+      "p4d_diff": 29,
+      "p4d_tot": 110,
+      "d4d_jc": 0.325,
+      "arg_pct": 17.6,
+      "arg_diff": 3,
+      "arg_tot": 17
+    },
+    "GCA_023256315.1": {
+      "syn_pct": 28.1,
+      "syn_diff": 66,
+      "syn_tot": 235,
+      "p4d_pct": 31.2,
+      "p4d_diff": 34,
+      "p4d_tot": 109,
+      "d4d_jc": 0.403,
+      "arg_pct": 23.5,
+      "arg_diff": 4,
+      "arg_tot": 17
+    },
+    "GCA_030756815.1": {
+      "syn_pct": 27.2,
+      "syn_diff": 64,
+      "syn_tot": 235,
+      "p4d_pct": 29.4,
+      "p4d_diff": 32,
+      "p4d_tot": 109,
+      "d4d_jc": 0.372,
+      "arg_pct": 23.5,
+      "arg_diff": 4,
+      "arg_tot": 17
+    },
+    "GCA_046534355.1": {
+      "syn_pct": 47.7,
+      "syn_diff": 104,
+      "syn_tot": 218,
+      "p4d_pct": 61.5,
+      "p4d_diff": 59,
+      "p4d_tot": 96,
+      "d4d_jc": 1.284,
+      "arg_pct": 50.0,
+      "arg_diff": 8,
+      "arg_tot": 16
+    },
+    "GCA_046635845.1": {
+      "syn_pct": 27.2,
+      "syn_diff": 64,
+      "syn_tot": 235,
+      "p4d_pct": 29.4,
+      "p4d_diff": 32,
+      "p4d_tot": 109,
+      "d4d_jc": 0.372,
+      "arg_pct": 23.5,
+      "arg_diff": 4,
+      "arg_tot": 17
+    },
+    "GCA_049966315.1": {
+      "syn_pct": 43.0,
+      "syn_diff": 99,
+      "syn_tot": 230,
+      "p4d_pct": 47.7,
+      "p4d_diff": 52,
+      "p4d_tot": 109,
+      "d4d_jc": 0.758,
+      "arg_pct": 40.0,
+      "arg_diff": 6,
+      "arg_tot": 15
+    },
+    "GCA_049966675.1": {
+      "syn_pct": 42.6,
+      "syn_diff": 98,
+      "syn_tot": 230,
+      "p4d_pct": 47.7,
+      "p4d_diff": 52,
+      "p4d_tot": 109,
+      "d4d_jc": 0.758,
+      "arg_pct": 40.0,
+      "arg_diff": 6,
+      "arg_tot": 15
+    },
+    "GCA_049966815.1": {
+      "syn_pct": 50.2,
+      "syn_diff": 109,
+      "syn_tot": 217,
+      "p4d_pct": 70.9,
+      "p4d_diff": 73,
+      "p4d_tot": 103,
+      "d4d_jc": 2.175,
+      "arg_pct": 52.9,
+      "arg_diff": 9,
+      "arg_tot": 17
+    },
+    "GCA_049967155.1": {
+      "syn_pct": 58.2,
+      "syn_diff": 128,
+      "syn_tot": 220,
+      "p4d_pct": 68.4,
+      "p4d_diff": 67,
+      "p4d_tot": 98,
+      "d4d_jc": 1.819,
+      "arg_pct": 56.2,
+      "arg_diff": 9,
+      "arg_tot": 16
+    },
+    "GCA_049967575.1": {
+      "syn_pct": 58.6,
+      "syn_diff": 129,
+      "syn_tot": 220,
+      "p4d_pct": 69.4,
+      "p4d_diff": 68,
+      "p4d_tot": 98,
+      "d4d_jc": 1.944,
+      "arg_pct": 56.2,
+      "arg_diff": 9,
+      "arg_tot": 16
+    },
+    "GCA_049976325.1": {
+      "syn_pct": 43.0,
+      "syn_diff": 99,
+      "syn_tot": 230,
+      "p4d_pct": 47.7,
+      "p4d_diff": 52,
+      "p4d_tot": 109,
+      "d4d_jc": 0.758,
+      "arg_pct": 40.0,
+      "arg_diff": 6,
+      "arg_tot": 15
+    },
+    "GCA_050886295.1": {
+      "syn_pct": 0.0,
+      "syn_diff": 0,
+      "syn_tot": 239,
+      "p4d_pct": 0.0,
+      "p4d_diff": 0,
+      "p4d_tot": 115,
+      "d4d_jc": -0.0,
+      "arg_pct": 0.0,
+      "arg_diff": 0,
+      "arg_tot": 17
+    }
+  },
+  "top_pangenome_cga_genes": [
+    [
+      "RF1",
+      13
+    ],
+    [
+      "GSIA",
+      3
+    ],
+    [
+      "NAMZ",
+      3
+    ],
+    [
+      "CTPV",
+      2
+    ],
+    [
+      "GCST",
+      2
+    ],
+    [
+      "KAE1B",
+      2
+    ],
+    [
+      "YSNA",
+      2
+    ],
+    [
+      "BAS1B",
+      1
+    ],
+    [
+      "GTPB1",
+      1
+    ],
+    [
+      "IF1A",
+      1
+    ]
+  ]
+}

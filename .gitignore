@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+preprint/*.aux
+preprint/*.log
+preprint/*.out
+data/3JAI.cif.gz
+data/8SCB.cif.gz
+data/genomes/
+data/tardisphaera_ncbi/

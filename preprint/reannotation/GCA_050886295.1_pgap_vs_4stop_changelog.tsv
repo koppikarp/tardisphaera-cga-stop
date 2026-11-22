@@ -1,0 +1,287 @@
+locus_tag	category	contig	strand	old_start	old_end	old_aa	new_start	new_end	new_aa	delta_aa	stop_codon	product	detail
+PQ610_00015	trimmed_3prime_tail	CP117708.1	-	3265	4527	420	3313	4527	404	-16	CGA	MFS transporter	trimmed +16aa Table-11 readthrough tail
+PQ610_00020	trimmed_3prime_tail	CP117708.1	+	4612	5208	198	4612	5040	142	-56	CGA	CoA-binding protein	trimmed +56aa Table-11 readthrough tail
+PQ610_00055	trimmed_3prime_tail	CP117708.1	-	10384	11934	516	10417	11934	505	-11	CGA	NAD(P)H-hydrate dehydratase	trimmed +11aa Table-11 readthrough tail
+PQ610_00060	trimmed_3prime_tail	CP117708.1	-	11950	13263	437	11965	13263	432	-5	CGA	leucyl aminopeptidase	trimmed +5aa Table-11 readthrough tail
+PQ610_00215	trimmed_3prime_tail	CP117708.1	-	46144	46974	276	46186	46974	262	-14	CGA	extradiol dioxygenase	trimmed +14aa Table-11 readthrough tail
+PQ610_00220	trimmed_3prime_tail	CP117708.1	+	47323	47880	185	47323	47844	173	-12	CGA	hypothetical protein	trimmed +12aa Table-11 readthrough tail
+PQ610_00225	trimmed_3prime_tail	CP117708.1	-	47792	48454	220	47816	48454	212	-8	CGA	GNAT family N-acetyltransferase	trimmed +8aa Table-11 readthrough tail
+PQ610_00235	trimmed_3prime_tail	CP117708.1	+	49496	50497	333	49496	50467	323	-10	CGA	methionine synthase	trimmed +10aa Table-11 readthrough tail
+PQ610_00295	trimmed_3prime_tail	CP117708.1	+	61408	61938	176	61408	61896	162	-14	CGA	DUF998 domain-containing protein	trimmed +14aa Table-11 readthrough tail
+PQ610_00335	trimmed_3prime_tail	CP117708.1	-	69966	70661	231	70014	70661	215	-16	CGA	type I 3-dehydroquinate dehydratase	trimmed +16aa Table-11 readthrough tail
+PQ610_00340	trimmed_3prime_tail	CP117708.1	-	70622	71896	424	70646	71896	416	-8	CGA	hypothetical protein	trimmed +8aa Table-11 readthrough tail
+PQ610_00350	trimmed_3prime_tail	CP117708.1	-	72713	73897	394	72761	73897	378	-16	CGA	chorismate synthase	trimmed +16aa Table-11 readthrough tail
+PQ610_00365	trimmed_3prime_tail	CP117708.1	-	75663	76700	345	75696	76700	334	-11	CGA	3-deoxy-7-phosphoheptulonate synthase	trimmed +11aa Table-11 readthrough tail
+PQ610_00380	trimmed_3prime_tail	CP117708.1	-	78999	79454	151	79041	79454	137	-14	CGA	hypothetical protein	trimmed +14aa Table-11 readthrough tail
+PQ610_00395	trimmed_3prime_tail	CP117708.1	-	81143	81898	251	81173	81898	241	-10	CGA	hypothetical protein	trimmed +10aa Table-11 readthrough tail
+PQ610_00405	trimmed_3prime_tail	CP117708.1	-	82010	82342	110	82019	82342	107	-3	CGA	hypothetical protein	trimmed +3aa Table-11 readthrough tail
+PQ610_00420	trimmed_3prime_tail	CP117708.1	-	83688	84740	350	83703	84740	345	-5	CGA	ATP-binding cassette domain-containing protein	trimmed +5aa Table-11 readthrough tail
+PQ610_00450	trimmed_3prime_tail	CP117708.1	-	88326	89024	232	88365	89024	219	-13	CGA	fructose-6-phosphate aldolase	trimmed +13aa Table-11 readthrough tail
+PQ610_00465	trimmed_3prime_tail	CP117708.1	-	90903	91664	253	90954	91664	236	-17	CGA	glycerophosphodiester phosphodiesterase family protein	trimmed +17aa Table-11 readthrough tail
+PQ610_00485	trimmed_3prime_tail	CP117708.1	+	95186	96370	394	95186	96241	351	-43	CGA	6-phosphofructokinase	trimmed +43aa Table-11 readthrough tail
+PQ610_00495_1	split_chimeric_fusion	CP117708.1	+	97136	99814	892	97136	98491	451	-441	CGA	nickel-dependent lactate racemase	part 1/2 of fused PQ610_00495 (split at CGA@451)
+PQ610_00495_2	split_chimeric_fusion	CP117708.1	+	97136	99814	892	98567	99814	415	-477	TAG	Lactate racemase (Swiss-Prot 34.8% id)	part 2/2 of fused PQ610_00495 (split at CGA@451) | Swiss-Prot: Lactate racemase (34.8% id, 415/426 aa)
+PQ610_00510	trimmed_3prime_tail	CP117708.1	+	101958	102926	322	101958	102887	309	-13	CGA	carbohydrate kinase family protein	trimmed +13aa Table-11 readthrough tail
+PQ610_00545	trimmed_3prime_tail	CP117708.1	-	108815	110098	427	109112	110098	328	-99	CGA	hypothetical protein	trimmed +99aa Table-11 readthrough tail
+PQ610_00565	trimmed_3prime_tail	CP117708.1	-	115996	117009	337	116008	117009	333	-4	CGA	glycosyltransferase family 2 protein	trimmed +4aa Table-11 readthrough tail
+PQ610_00580	trimmed_3prime_tail	CP117708.1	-	120092	121045	317	120200	121045	281	-36	CGA	transposase	trimmed +36aa Table-11 readthrough tail
+PQ610_00615	trimmed_3prime_tail	CP117708.1	-	128896	129444	182	129106	129444	112	-70	CGA	hypothetical protein	trimmed +70aa Table-11 readthrough tail
+PQ610_00620	trimmed_3prime_tail	CP117708.1	-	129401	129805	134	129638	129805	55	-79	CGA	hypothetical protein	trimmed +79aa Table-11 readthrough tail
+PQ610_00680	trimmed_3prime_tail	CP117708.1	+	141814	143127	437	141814	143118	434	-3	CGA	ATP-binding protein	trimmed +3aa Table-11 readthrough tail
+PQ610_00705	trimmed_3prime_tail	CP117708.1	+	149324	149635	103	149324	149530	68	-35	CGA	hypothetical protein	trimmed +35aa Table-11 readthrough tail
+PQ610_00735	trimmed_3prime_tail	CP117708.1	-	153175	155271	698	153328	155271	647	-51	CGA	hypothetical protein	trimmed +51aa Table-11 readthrough tail
+PQ610_00750	trimmed_3prime_tail	CP117708.1	-	158887	160950	687	158917	160950	677	-10	CGA	ABC transporter substrate-binding protein	trimmed +10aa Table-11 readthrough tail
+PQ610_00755	trimmed_3prime_tail	CP117708.1	-	161068	162819	583	161143	162819	558	-25	CGA	hypothetical protein	trimmed +25aa Table-11 readthrough tail
+PQ610_00760	trimmed_3prime_tail	CP117708.1	-	162826	167364	1512	162835	167364	1509	-3	CGA	M28 family peptidase	trimmed +3aa Table-11 readthrough tail
+PQ610_00795	trimmed_3prime_tail	CP117708.1	+	174782	175909	375	174782	175840	352	-23	CGA	hypothetical protein	trimmed +23aa Table-11 readthrough tail
+PQ610_00835	trimmed_3prime_tail	CP117708.1	-	186373	187899	508	186487	187899	470	-38	CGA	glycoside hydrolase family 5 protein	trimmed +38aa Table-11 readthrough tail
+PQ610_00890	trimmed_3prime_tail	CP117708.1	-	199021	200175	384	199042	200175	377	-7	CGA	hypothetical protein	trimmed +7aa Table-11 readthrough tail
+PQ610_00905_1	split_chimeric_fusion	CP117708.1	-	202507	204678	723	203176	204678	500	-223	CGA	aminomethyl-transferring glycine dehydrogenase subunit GcvPB	part 1/2 of fused PQ610_00905 (split at CGA@500)
+PQ610_00905_2	split_chimeric_fusion	CP117708.1	-	202507	204678	723	202507	203106	199	-524	TGA	hypothetical protein	part 2/2 of fused PQ610_00905 (split at CGA@500)
+PQ610_00920	trimmed_3prime_tail	CP117708.1	-	206411	207514	367	206456	207514	352	-15	CGA	aldo/keto reductase	trimmed +15aa Table-11 readthrough tail
+PQ610_00945	trimmed_3prime_tail	CP117708.1	+	212152	213126	324	212152	213099	315	-9	CGA	class I SAM-dependent methyltransferase family protein	trimmed +9aa Table-11 readthrough tail
+PQ610_00990	trimmed_3prime_tail	CP117708.1	+	221169	221465	98	221169	221459	96	-2	CGA	ferritin family protein	trimmed +2aa Table-11 readthrough tail
+PQ610_01010	trimmed_3prime_tail	CP117708.1	-	224900	226042	380	224909	226042	377	-3	CGA	MFS transporter	trimmed +3aa Table-11 readthrough tail
+PQ610_01025	trimmed_3prime_tail	CP117708.1	-	228089	229330	413	228122	229330	402	-11	CGA	divalent metal cation transporter	trimmed +11aa Table-11 readthrough tail
+PQ610_01040	trimmed_3prime_tail	CP117708.1	+	231411	232718	435	231411	232655	414	-21	CGA	TrpB-like pyridoxal phosphate-dependent enzyme	trimmed +21aa Table-11 readthrough tail
+PQ610_01065	trimmed_3prime_tail	CP117708.1	+	236309	236974	221	236309	236893	194	-27	CGA	aminodeoxychorismate/anthranilate synthase component II	trimmed +27aa Table-11 readthrough tail
+PQ610_01080	trimmed_3prime_tail	CP117708.1	+	239391	240248	285	239391	240206	271	-14	CGA	biotin/lipoate A/B protein ligase family protein	trimmed +14aa Table-11 readthrough tail
+PQ610_01085	trimmed_3prime_tail	CP117708.1	+	240217	240639	140	240217	240522	101	-39	CGA	hypothetical protein	trimmed +39aa Table-11 readthrough tail
+PQ610_01110	trimmed_3prime_tail	CP117708.1	-	243440	244066	208	243494	244066	190	-18	CGA	cysteine hydrolase	trimmed +18aa Table-11 readthrough tail
+PQ610_01135	trimmed_3prime_tail	CP117708.1	-	248813	249688	291	248867	249688	273	-18	CGA	aldo/keto reductase	trimmed +18aa Table-11 readthrough tail
+PQ610_01140	trimmed_3prime_tail	CP117708.1	-	249744	250331	195	249759	250331	190	-5	CGA	class II aldolase/adducin family protein	trimmed +5aa Table-11 readthrough tail
+PQ610_01150	trimmed_3prime_tail	CP117708.1	-	250756	252600	614	250765	252600	611	-3	CGA	amylo-alpha-1%2C6-glucosidase	trimmed +3aa Table-11 readthrough tail
+PQ610_01185	trimmed_3prime_tail	CP117708.1	-	259496	260371	291	259709	260371	220	-71	CGA	glycosyltransferase family 2 protein	trimmed +71aa Table-11 readthrough tail
+PQ610_01195	trimmed_3prime_tail	CP117708.1	-	262073	263266	397	262091	263266	391	-6	CGA	MFS transporter	trimmed +6aa Table-11 readthrough tail
+PQ610_01205	trimmed_3prime_tail	CP117708.1	+	263819	264802	327	263819	264781	320	-7	CGA	DHHA1 domain-containing protein	trimmed +7aa Table-11 readthrough tail
+PQ610_01210	trimmed_3prime_tail	CP117708.1	-	264755	266092	445	264785	266092	435	-10	CGA	PEGA domain-containing protein	trimmed +10aa Table-11 readthrough tail
+PQ610_01285	trimmed_3prime_tail	CP117708.1	-	279474	280181	235	279534	280181	215	-20	CGA	hypothetical protein	trimmed +20aa Table-11 readthrough tail
+PQ610_01300	trimmed_3prime_tail	CP117708.1	+	281456	281869	137	281456	281761	101	-36	CGA	hypothetical protein	trimmed +36aa Table-11 readthrough tail
+PQ610_01315	trimmed_3prime_tail	CP117708.1	-	284162	285847	561	284186	285847	553	-8	CGA	APC family permease	trimmed +8aa Table-11 readthrough tail
+PQ610_01335	trimmed_3prime_tail	CP117708.1	+	288109	289086	325	288109	288939	276	-49	CGA	NAD-dependent epimerase/dehydratase family protein	trimmed +49aa Table-11 readthrough tail
+PQ610_01375	trimmed_3prime_tail	CP117708.1	+	296870	297991	373	296870	297982	370	-3	CGA	radical SAM protein	trimmed +3aa Table-11 readthrough tail
+PQ610_01395	trimmed_3prime_tail	CP117708.1	-	301723	302784	353	301825	302784	319	-34	CGA	sugar phosphate isomerase/epimerase	trimmed +34aa Table-11 readthrough tail
+PQ610_01400	trimmed_3prime_tail	CP117708.1	-	302813	304102	429	302816	304102	428	-1	CGA	serine--tRNA ligase	trimmed +1aa Table-11 readthrough tail
+PQ610_01405	trimmed_5prime_Nterm	CP117708.1	-	304574	304891	105	304574	304819	81	-24	TAG	hypothetical protein	trimmed 24aa N-term past CGA@4
+PQ610_01415	trimmed_5prime_Nterm	CP117708.1	-	305198	305677	159	305198	305596	132	-27	TGA	hypothetical protein	trimmed 27aa N-term past CGA@24
+PQ610_01490	trimmed_3prime_tail	CP117708.1	+	319880	320719	279	319880	320716	278	-1	CGA	TIM barrel protein	trimmed +1aa Table-11 readthrough tail
+PQ610_01600	trimmed_3prime_tail	CP117708.1	-	338772	339212	146	338781	339212	143	-3	CGA	PadR family transcriptional regulator	trimmed +3aa Table-11 readthrough tail
+PQ610_01620	trimmed_3prime_tail	CP117708.1	+	341040	341639	199	341040	341636	198	-1	CGA	SDR family oxidoreductase	trimmed +1aa Table-11 readthrough tail
+PQ610_01625	trimmed_3prime_tail	CP117708.1	+	341808	342026	72	341808	341990	60	-12	CGA	hypothetical protein	trimmed +12aa Table-11 readthrough tail
+PQ610_01640	trimmed_3prime_tail	CP117708.1	-	344874	345503	209	344880	345503	207	-2	CGA	hypothetical protein	trimmed +2aa Table-11 readthrough tail
+PQ610_01655_1	split_chimeric_fusion	CP117708.1	+	347715	349931	738	347715	349202	495	-243	CGA	cobyric acid synthase	part 1/2 of fused PQ610_01655 (split at CGA@495)
+PQ610_01655_2	split_chimeric_fusion	CP117708.1	+	347715	349931	738	349203	349931	242	-496	TAG	Adenosylcobinamide-GDP ribazoletransferase (Swiss-Prot 33.6% id)	part 2/2 of fused PQ610_01655 (split at CGA@495) | Swiss-Prot: Adenosylcobinamide-GDP ribazoletransferase (33.6% id, 242/258 aa)
+PQ610_01685	trimmed_3prime_tail	CP117708.1	-	354997	355572	191	355084	355572	162	-29	CGA	methyltransferase domain-containing protein	trimmed +29aa Table-11 readthrough tail
+PQ610_01745	trimmed_3prime_tail	CP117708.1	-	365765	366457	230	365882	366457	191	-39	CGA	CDP-alcohol phosphatidyltransferase family protein	trimmed +39aa Table-11 readthrough tail
+PQ610_01785	trimmed_3prime_tail	CP117708.1	+	370782	371600	272	370782	371543	253	-19	CGA	helix-turn-helix domain-containing protein	trimmed +19aa Table-11 readthrough tail
+PQ610_01880	trimmed_3prime_tail	CP117708.1	+	386975	387565	196	386975	387547	190	-6	CGA	hypothetical protein	trimmed +6aa Table-11 readthrough tail
+PQ610_01895	trimmed_3prime_tail	CP117708.1	-	389361	389894	177	389424	389894	156	-21	CGA	hypothetical protein	trimmed +21aa Table-11 readthrough tail
+PQ610_01915	trimmed_3prime_tail	CP117708.1	+	391480	392958	492	391480	392895	471	-21	CGA	mercury(II) reductase	trimmed +21aa Table-11 readthrough tail
+PQ610_01920	trimmed_3prime_tail	CP117708.1	+	393028	393642	204	393028	393540	170	-34	CGA	hypothetical protein	trimmed +34aa Table-11 readthrough tail
+PQ610_01925	trimmed_3prime_tail	CP117708.1	+	393648	394391	247	393648	394382	244	-3	CGA	plastocyanin/azurin family copper-binding protein	trimmed +3aa Table-11 readthrough tail
+PQ610_01930	trimmed_3prime_tail	CP117708.1	+	394388	394816	142	394388	394765	125	-17	CGA	hypothetical protein	trimmed +17aa Table-11 readthrough tail
+PQ610_01955	trimmed_3prime_tail	CP117708.1	+	398239	398643	134	398239	398634	131	-3	CGA	ferritin family protein	trimmed +3aa Table-11 readthrough tail
+PQ610_01975	trimmed_3prime_tail	CP117708.1	-	402182	402880	232	402209	402880	223	-9	CGA	hypothetical protein	trimmed +9aa Table-11 readthrough tail
+PQ610_01985	trimmed_3prime_tail	CP117708.1	+	404468	405826	452	404468	405706	412	-40	CGA	AAA family ATPase	trimmed +40aa Table-11 readthrough tail
+PQ610_02005	trimmed_3prime_tail	CP117708.1	-	407378	408901	507	407384	408901	505	-2	CGA	hypothetical protein	trimmed +2aa Table-11 readthrough tail
+PQ610_02010	trimmed_5prime_Nterm	CP117708.1	-	409057	409386	109	409057	409254	65	-44	TAA	hypothetical protein	trimmed 44aa N-term past CGA@23
+PQ610_02015_1	split_chimeric_fusion	CP117708.1	-	409610	413674	1354	410642	413674	1010	-344	CGA	helicase-related protein	part 1/2 of fused PQ610_02015 (split at CGA@1010)
+PQ610_02015_2	split_chimeric_fusion	CP117708.1	-	409610	413674	1354	409676	410626	316	-1038	CGA	hypothetical protein	part 2/2 of fused PQ610_02015 (split at CGA@1010)
+PQ610_02020	trimmed_3prime_tail	CP117708.1	-	413655	414749	364	413658	414749	363	-1	CGA	hypothetical protein	trimmed +1aa Table-11 readthrough tail
+PQ610_02025	trimmed_3prime_tail	CP117708.1	-	414742	416754	670	414754	416754	666	-4	CGA	Eco57I restriction-modification methylase domain-containing protein	trimmed +4aa Table-11 readthrough tail
+PQ610_02040	trimmed_5prime_Nterm	CP117708.1	+	421161	421535	124	421308	421535	75	-49	TAG	hypothetical protein	trimmed 49aa N-term past CGA@36
+PQ610_02055	trimmed_3prime_tail	CP117708.1	-	422154	422426	90	422214	422426	70	-20	CGA	hypothetical protein	trimmed +20aa Table-11 readthrough tail
+PQ610_02075	trimmed_3prime_tail	CP117708.1	+	424709	425476	255	424709	425428	239	-16	CGA	zinc ribbon domain-containing protein	trimmed +16aa Table-11 readthrough tail
+PQ610_02085	trimmed_3prime_tail	CP117708.1	-	426222	426914	230	426234	426914	226	-4	CGA	hypothetical protein	trimmed +4aa Table-11 readthrough tail
+PQ610_02095	trimmed_5prime_Nterm	CP117708.1	-	427399	427716	105	427399	427575	58	-47	TGA	hypothetical protein	trimmed 47aa N-term past CGA@41
+PQ610_02100	trimmed_5prime_Nterm	CP117708.1	-	427698	428105	135	427698	428000	100	-35	TGA	hypothetical protein	trimmed 35aa N-term past CGA@7
+PQ610_02150	trimmed_3prime_tail	CP117708.1	-	434375	435658	427	434402	435658	418	-9	CGA	DMT family transporter	trimmed +9aa Table-11 readthrough tail
+PQ610_02160	trimmed_3prime_tail	CP117708.1	-	436606	437763	385	436645	437763	372	-13	CGA	AsnC family protein	trimmed +13aa Table-11 readthrough tail
+PQ610_02180	trimmed_3prime_tail	CP117708.1	+	439721	440746	341	439721	440680	319	-22	CGA	aromatic ring-hydroxylating dioxygenase subunit alpha	trimmed +22aa Table-11 readthrough tail
+PQ610_02190	trimmed_3prime_tail	CP117708.1	+	442440	443672	410	442440	443663	407	-3	CGA	histidine phosphatase family protein	trimmed +3aa Table-11 readthrough tail
+PQ610_02230	trimmed_3prime_tail	CP117708.1	+	448863	449615	250	448863	449609	248	-2	CGA	MFS transporter	trimmed +2aa Table-11 readthrough tail
+PQ610_02320_1	split_chimeric_fusion	CP117708.1	-	467249	468934	561	467972	468934	320	-241	CGA	hypothetical protein	part 1/2 of fused PQ610_02320 (split at CGA@320)
+PQ610_02320_2	split_chimeric_fusion	CP117708.1	-	467249	468934	561	467249	467971	240	-321	TGA	hypothetical protein	part 2/2 of fused PQ610_02320 (split at CGA@320)
+PQ610_02325	trimmed_3prime_tail	CP117708.1	-	468870	469409	179	469005	469409	134	-45	CGA	hypothetical protein	trimmed +45aa Table-11 readthrough tail
+PQ610_02340	trimmed_3prime_tail	CP117708.1	+	470666	471184	172	470666	471139	157	-15	CGA	hypothetical protein	trimmed +15aa Table-11 readthrough tail
+PQ610_02350	trimmed_3prime_tail	CP117708.1	+	472781	473485	234	472781	473476	231	-3	CGA	hypothetical protein	trimmed +3aa Table-11 readthrough tail
+PQ610_02370	trimmed_3prime_tail	CP117708.1	+	476793	477107	104	476793	477029	78	-26	CGA	hypothetical protein	trimmed +26aa Table-11 readthrough tail
+PQ610_02380	trimmed_3prime_tail	CP117708.1	+	477462	478910	482	477462	478733	423	-59	CGA	hypothetical protein	trimmed +59aa Table-11 readthrough tail
+PQ610_02395	trimmed_3prime_tail	CP117708.1	+	480754	480999	81	480754	480984	76	-5	CGA	50S ribosomal protein L14e	trimmed +5aa Table-11 readthrough tail
+PQ610_02415	trimmed_3prime_tail	CP117708.1	-	483531	484202	223	483579	484202	207	-16	CGA	DapH/DapD/GlmU-related protein	trimmed +16aa Table-11 readthrough tail
+PQ610_02435	trimmed_3prime_tail	CP117708.1	-	486511	487140	209	486526	487140	204	-5	CGA	30S ribosomal protein S5	trimmed +5aa Table-11 readthrough tail
+PQ610_02480	trimmed_3prime_tail	CP117708.1	-	490923	491456	177	490953	491456	167	-10	CGA	50S ribosomal protein L24	trimmed +10aa Table-11 readthrough tail
+PQ610_02525	trimmed_3prime_tail	CP117708.1	-	495308	496360	350	495338	496360	340	-10	CGA	flap endonuclease-1	trimmed +10aa Table-11 readthrough tail
+PQ610_02615	trimmed_3prime_tail	CP117708.1	-	511187	511786	199	511202	511786	194	-5	CGA	hypothetical protein	trimmed +5aa Table-11 readthrough tail
+PQ610_02635	trimmed_3prime_tail	CP117708.1	-	513990	515264	424	514002	515264	420	-4	CGA	histidine--tRNA ligase	trimmed +4aa Table-11 readthrough tail
+PQ610_02640	trimmed_3prime_tail	CP117708.1	-	515306	516175	289	515318	516175	285	-4	CGA	UbiA family prenyltransferase	trimmed +4aa Table-11 readthrough tail
+PQ610_02675	trimmed_3prime_tail	CP117708.1	+	520644	521348	234	520644	521339	231	-3	CGA	deoxyribose-phosphate aldolase	trimmed +3aa Table-11 readthrough tail
+PQ610_02690	trimmed_3prime_tail	CP117708.1	-	523190	524335	381	523217	524335	372	-9	CGA	DUF460 domain-containing protein	trimmed +9aa Table-11 readthrough tail
+PQ610_02695	trimmed_3prime_tail	CP117708.1	+	524550	525125	191	524550	525005	151	-40	CGA	hypothetical protein	trimmed +40aa Table-11 readthrough tail
+PQ610_02705	trimmed_3prime_tail	CP117708.1	-	527093	527827	244	527147	527827	226	-18	CGA	D-aminoacyl-tRNA deacylase	trimmed +18aa Table-11 readthrough tail
+PQ610_02720	trimmed_3prime_tail	CP117708.1	-	529869	532508	879	529908	532508	866	-13	CGA	DNA-directed DNA polymerase I	trimmed +13aa Table-11 readthrough tail
+PQ610_02755	trimmed_3prime_tail	CP117708.1	-	539911	540876	321	539953	540876	307	-14	CGA	DHHA1 domain-containing protein	trimmed +14aa Table-11 readthrough tail
+PQ610_02765	trimmed_3prime_tail	CP117708.1	-	542834	544201	455	542843	544201	452	-3	CGA	Glu-tRNA(Gln) amidotransferase subunit GatD	trimmed +3aa Table-11 readthrough tail
+PQ610_02910	trimmed_3prime_tail	CP117708.1	-	567842	569005	387	567848	569005	385	-2	CGA	C/D box methylation guide ribonucleoprotein complex aNOP56 subunit	trimmed +2aa Table-11 readthrough tail
+PQ610_02965	trimmed_3prime_tail	CP117708.1	+	578083	578640	185	578083	578580	165	-20	CGA	gamma carbonic anhydrase family protein	trimmed +20aa Table-11 readthrough tail
+PQ610_03020	trimmed_3prime_tail	CP117708.1	+	585424	586413	329	585424	586395	323	-6	CGA	hypothetical protein	trimmed +6aa Table-11 readthrough tail
+PQ610_03025	trimmed_3prime_tail	CP117708.1	+	586746	587189	147	586746	587099	117	-30	CGA	arsenate reductase ArsC	trimmed +30aa Table-11 readthrough tail
+PQ610_03030	trimmed_3prime_tail	CP117708.1	-	587119	588087	322	587122	588087	321	-1	CGA	hypothetical protein	trimmed +1aa Table-11 readthrough tail
+PQ610_03050	trimmed_3prime_tail	CP117708.1	-	591380	593080	566	591389	593080	563	-3	CGA	DNA polymerase domain-containing protein	trimmed +3aa Table-11 readthrough tail
+PQ610_03055	trimmed_3prime_tail	CP117708.1	-	593053	593490	145	593059	593490	143	-2	CGA	hypothetical protein	trimmed +2aa Table-11 readthrough tail
+PQ610_03065	trimmed_3prime_tail	CP117708.1	-	594940	595224	94	594955	595224	89	-5	CGA	hypothetical protein	trimmed +5aa Table-11 readthrough tail
+PQ610_03075	trimmed_3prime_tail	CP117708.1	-	596478	597311	277	596508	597311	267	-10	CGA	hypothetical protein	trimmed +10aa Table-11 readthrough tail
+PQ610_03105	trimmed_3prime_tail	CP117708.1	-	602082	602849	255	602163	602849	228	-27	CGA	hypothetical protein	trimmed +27aa Table-11 readthrough tail
+PQ610_03150	trimmed_3prime_tail	CP117708.1	+	609692	610117	141	609692	610060	122	-19	CGA	iron-sulfur cluster assembly protein	trimmed +19aa Table-11 readthrough tail
+PQ610_03225	trimmed_3prime_tail	CP117708.1	-	626367	627332	321	626400	627332	310	-11	CGA	acetamidase/formamidase family protein	trimmed +11aa Table-11 readthrough tail
+PQ610_03295	trimmed_3prime_tail	CP117708.1	+	639143	640396	417	639143	640384	413	-4	CGA	glycosyltransferase family 4 protein	trimmed +4aa Table-11 readthrough tail
+PQ610_03330	trimmed_3prime_tail	CP117708.1	-	644401	644856	151	644464	644856	130	-21	CGA	RNA-binding domain-containing protein	trimmed +21aa Table-11 readthrough tail
+PQ610_03360	trimmed_3prime_tail	CP117708.1	-	646992	648227	411	647037	648227	396	-15	CGA	MFS transporter	trimmed +15aa Table-11 readthrough tail
+PQ610_03390	trimmed_3prime_tail	CP117708.1	-	652075	653211	378	652105	653211	368	-10	CGA	NAD(P)/FAD-dependent oxidoreductase	trimmed +10aa Table-11 readthrough tail
+PQ610_03440	trimmed_3prime_tail	CP117708.1	-	658125	658502	125	658143	658502	119	-6	CGA	nascent polypeptide-associated complex protein	trimmed +6aa Table-11 readthrough tail
+PQ610_03455	trimmed_3prime_tail	CP117708.1	+	660196	660768	190	660196	660741	181	-9	CGA	multiprotein bridging factor aMBF1	trimmed +9aa Table-11 readthrough tail
+PQ610_03470	trimmed_3prime_tail	CP117708.1	-	661841	662398	185	661853	662398	181	-4	CGA	tRNA (cytidine(56)-2'-O)-methyltransferase	trimmed +4aa Table-11 readthrough tail
+PQ610_03485	trimmed_3prime_tail	CP117708.1	-	664111	664524	137	664129	664524	131	-6	CGA	transposase	trimmed +6aa Table-11 readthrough tail
+PQ610_03630	trimmed_3prime_tail	CP117708.1	-	692167	693204	345	692185	693204	339	-6	CGA	iron ABC transporter permease	trimmed +6aa Table-11 readthrough tail
+PQ610_03635_1	split_chimeric_fusion	CP117708.1	-	693207	694967	586	694293	694967	224	-362	CGA	ABC transporter substrate-binding protein	part 1/2 of fused PQ610_03635 (split at CGA@224)
+PQ610_03635_2	split_chimeric_fusion	CP117708.1	-	693207	694967	586	693207	694280	357	-229	TAG	hypothetical protein	part 2/2 of fused PQ610_03635 (split at CGA@224)
+PQ610_03640	trimmed_3prime_tail	CP117708.1	-	694997	696868	623	695006	696868	620	-3	CGA	anaerobic ribonucleoside triphosphate reductase	trimmed +3aa Table-11 readthrough tail
+PQ610_03760	trimmed_3prime_tail	CP117708.1	-	718370	719578	402	718376	719578	400	-2	CGA	FAD/NAD(P)-binding oxidoreductase	trimmed +2aa Table-11 readthrough tail
+PQ610_03770	trimmed_3prime_tail	CP117708.1	-	720053	720583	176	720059	720583	174	-2	CGA	PadR family transcriptional regulator	trimmed +2aa Table-11 readthrough tail
+PQ610_03795	trimmed_3prime_tail	CP117708.1	+	725061	725570	169	725061	725528	155	-14	CGA	UPF0179 family protein	trimmed +14aa Table-11 readthrough tail
+PQ610_03805	trimmed_5prime_Nterm	CP117708.1	+	725904	727259	451	726159	727244	361	-90	CGA	hypothetical protein	trimmed 85aa N-term past CGA@34 & 5aa C-term
+PQ610_03870	trimmed_3prime_tail	CP117708.1	+	737961	739160	399	737961	739106	381	-18	CGA	hypothetical protein	trimmed +18aa Table-11 readthrough tail
+PQ610_03930	trimmed_3prime_tail	CP117708.1	-	747348	747638	96	747354	747638	94	-2	CGA	RpoL/Rpb11 RNA polymerase subunit family protein	trimmed +2aa Table-11 readthrough tail
+PQ610_03945	trimmed_3prime_tail	CP117708.1	+	749577	749732	51	749577	749630	17	-34	CGA	hypothetical protein	trimmed +34aa Table-11 readthrough tail
+PQ610_03950	trimmed_3prime_tail	CP117708.1	-	750112	750642	176	750124	750642	172	-4	CGA	50S ribosomal protein L16	trimmed +4aa Table-11 readthrough tail
+PQ610_03980	trimmed_3prime_tail	CP117708.1	+	754548	755192	214	754548	755150	200	-14	CGA	DUF655 domain-containing protein	trimmed +14aa Table-11 readthrough tail
+PQ610_04005	trimmed_3prime_tail	CP117708.1	-	757395	758291	298	757521	758291	256	-42	CGA	hypothetical protein	trimmed +42aa Table-11 readthrough tail
+PQ610_04110	trimmed_3prime_tail	CP117708.1	+	774645	777179	844	774645	777035	796	-48	CGA	vitamin B12-dependent ribonucleotide reductase	trimmed +48aa Table-11 readthrough tail
+PQ610_04125	trimmed_3prime_tail	CP117708.1	+	781266	782282	338	781266	782276	336	-2	CGA	hypothetical protein	trimmed +2aa Table-11 readthrough tail
+PQ610_04200	trimmed_3prime_tail	CP117708.1	-	792271	792756	161	792280	792756	158	-3	CGA	inorganic diphosphatase	trimmed +3aa Table-11 readthrough tail
+PQ610_04235	trimmed_3prime_tail	CP117708.1	-	797718	798380	220	797799	798380	193	-27	CGA	transposase	trimmed +27aa Table-11 readthrough tail
+PQ610_04240	trimmed_3prime_tail	CP117708.1	-	798406	798714	102	798436	798714	92	-10	CGA	helix-turn-helix domain-containing protein	trimmed +10aa Table-11 readthrough tail
+PQ610_04310_1	split_chimeric_fusion	CP117708.1	+	809246	810802	518	809246	810409	387	-131	CGA	aconitase X	part 1/2 of fused PQ610_04310 (split at CGA@387)
+PQ610_04310_2	split_chimeric_fusion	CP117708.1	+	809246	810802	518	810464	810802	112	-406	TAA	Phosphomevalonate dehydratase small subunit (Swiss-Prot 53.2% id)	part 2/2 of fused PQ610_04310 (split at CGA@387) | Swiss-Prot: Phosphomevalonate dehydratase small subunit (53.2% id, 112/130 aa)
+PQ610_04315	trimmed_3prime_tail	CP117708.1	-	810994	812247	417	811015	812247	410	-7	CGA	HD domain-containing protein	trimmed +7aa Table-11 readthrough tail
+PQ610_04345	trimmed_3prime_tail	CP117708.1	-	817026	817856	276	817050	817856	268	-8	CGA	signal recognition particle-docking protein FtsY	trimmed +8aa Table-11 readthrough tail
+PQ610_04350	trimmed_3prime_tail	CP117708.1	-	817838	818263	141	817856	818263	135	-6	CGA	prefoldin subunit alpha	trimmed +6aa Table-11 readthrough tail
+PQ610_04355	trimmed_3prime_tail	CP117708.1	-	818386	819201	271	818551	819201	216	-55	CGA	translation initiation factor IF-6	trimmed +55aa Table-11 readthrough tail
+PQ610_04395	trimmed_3prime_tail	CP117708.1	-	822878	823717	279	822977	823717	246	-33	CGA	HesA/MoeB/ThiF family protein	trimmed +33aa Table-11 readthrough tail
+PQ610_04405	trimmed_3prime_tail	CP117708.1	+	824212	824808	198	824212	824772	186	-12	CGA	NADH-quinone oxidoreductase subunit NuoB	trimmed +12aa Table-11 readthrough tail
+PQ610_04455	trimmed_3prime_tail	CP117708.1	+	834395	835117	240	834395	835084	229	-11	CGA	class I SAM-dependent methyltransferase	trimmed +11aa Table-11 readthrough tail
+PQ610_04460	trimmed_3prime_tail	CP117708.1	-	835014	835859	281	835041	835859	272	-9	CGA	sugar phosphate nucleotidyltransferase	trimmed +9aa Table-11 readthrough tail
+PQ610_04465	trimmed_3prime_tail	CP117708.1	-	835868	837337	489	836243	837337	364	-125	CGA	alkaline phosphatase family protein	trimmed +125aa Table-11 readthrough tail
+PQ610_04475	transl_except_aRF1	CP117708.1	+	838322	839497	391	838322	839497	391	0	TAG	peptide chain release factor aRF-1	transl_except=(pos:838655..838657,aa:Arg)
+PQ610_04585	trimmed_3prime_tail	CP117708.1	+	855015	855803	262	855015	855782	255	-7	CGA	diphthine synthase	trimmed +7aa Table-11 readthrough tail
+PQ610_04630	trimmed_3prime_tail	CP117708.1	+	864663	865856	397	864663	865709	348	-49	CGA	type II secretion system F family protein	trimmed +49aa Table-11 readthrough tail
+PQ610_04645	trimmed_3prime_tail	CP117708.1	+	867980	868144	54	867980	868138	52	-2	CGA	50S ribosomal protein L39e	trimmed +2aa Table-11 readthrough tail
+PQ610_04660_1	split_chimeric_fusion	CP117708.1	+	870293	872830	845	870293	871675	460	-385	CGA	Fe-S cluster assembly protein SufB	part 1/2 of fused PQ610_04660 (split at CGA@460)
+PQ610_04660_2	split_chimeric_fusion	CP117708.1	+	870293	872830	845	871751	872773	340	-505	CGA	Iron-sulfur cluster assembly SufBD family protein MT1508 (Swiss-Prot 28.1% id)	part 2/2 of fused PQ610_04660 (split at CGA@460) | Swiss-Prot: Iron-sulfur cluster assembly SufBD family protein MT1508 (28.1% id, 340/846 aa)
+PQ610_04665	trimmed_3prime_tail	CP117708.1	+	872766	874007	413	872766	874004	412	-1	CGA	cysteine desulfurase	trimmed +1aa Table-11 readthrough tail
+PQ610_04775	trimmed_3prime_tail	CP117708.1	-	894670	895020	116	894676	895020	114	-2	CGA	hypothetical protein	trimmed +2aa Table-11 readthrough tail
+PQ610_04780	trimmed_3prime_tail	CP117708.1	-	895116	895826	236	895149	895826	225	-11	CGA	HAD family hydrolase	trimmed +11aa Table-11 readthrough tail
+PQ610_04830	trimmed_3prime_tail	CP117708.1	+	904347	905762	471	904347	905747	466	-5	CGA	amidohydrolase	trimmed +5aa Table-11 readthrough tail
+PQ610_04865	trimmed_3prime_tail	CP117708.1	+	911539	913068	509	911539	913059	506	-3	CGA	ATP-binding protein	trimmed +3aa Table-11 readthrough tail
+PQ610_04920	trimmed_5prime_Nterm	CP117708.1	+	929127	929315	62	929151	929315	54	-8	TAG	hypothetical protein	trimmed 8aa N-term past CGA@3
+PQ610_04950	trimmed_3prime_tail	CP117708.1	+	937355	937660	101	937355	937627	90	-11	CGA	acylphosphatase	trimmed +11aa Table-11 readthrough tail
+PQ610_05095	trimmed_3prime_tail	CP117708.1	+	957455	957856	133	957455	957826	123	-10	CGA	hypothetical protein	trimmed +10aa Table-11 readthrough tail
+PQ610_05100	trimmed_3prime_tail	CP117708.1	-	957829	958020	63	957832	958020	62	-1	CGA	DNA-directed RNA polymerase%2C subunit E''	trimmed +1aa Table-11 readthrough tail
+PQ610_05145	trimmed_3prime_tail	CP117708.1	+	962654	963709	351	962654	963676	340	-11	CGA	RNA 3'-terminal phosphate cyclase	trimmed +11aa Table-11 readthrough tail
+PQ610_05150	trimmed_3prime_tail	CP117708.1	+	963729	964991	420	963729	964955	408	-12	CGA	adenylosuccinate synthase	trimmed +12aa Table-11 readthrough tail
+PQ610_05175	trimmed_3prime_tail	CP117708.1	+	968285	969301	338	968285	969289	334	-4	CGA	sugar phosphate nucleotidyltransferase	trimmed +4aa Table-11 readthrough tail
+PQ610_05190	trimmed_3prime_tail	CP117708.1	+	970787	971923	378	970787	971827	346	-32	CGA	hypothetical protein	trimmed +32aa Table-11 readthrough tail
+PQ610_05235	trimmed_3prime_tail	CP117708.1	+	979845	981182	445	979845	981179	444	-1	CGA	hypothetical protein	trimmed +1aa Table-11 readthrough tail
+PQ610_05250	trimmed_3prime_tail	CP117708.1	+	983353	984165	270	983353	984162	269	-1	CGA	ATP-dependent sacrificial sulfur transferase LarE	trimmed +1aa Table-11 readthrough tail
+PQ610_05280	trimmed_3prime_tail	CP117708.1	+	988381	990129	582	988381	990114	577	-5	CGA	V-type ATP synthase subunit A	trimmed +5aa Table-11 readthrough tail
+PQ610_05295	trimmed_3prime_tail	CP117708.1	+	992164	992799	211	992164	992598	144	-67	CGA	DUF371 domain-containing protein	trimmed +67aa Table-11 readthrough tail
+PQ610_05365	trimmed_3prime_tail	CP117708.1	+	1009198	1009695	165	1009198	1009629	143	-22	CGA	NusA-like transcription termination signal-binding factor	trimmed +22aa Table-11 readthrough tail
+PQ610_05370	trimmed_3prime_tail	CP117708.1	+	1009685	1010122	145	1009685	1010107	140	-5	CGA	single-stranded DNA-binding protein	trimmed +5aa Table-11 readthrough tail
+PQ610_05410	trimmed_3prime_tail	CP117708.1	+	1016899	1017786	295	1016899	1017756	285	-10	CGA	glucose ABC transporter permease GlcT	trimmed +10aa Table-11 readthrough tail
+PQ610_05440	trimmed_3prime_tail	CP117708.1	+	1023491	1024639	382	1023491	1024630	379	-3	CGA	MFS transporter	trimmed +3aa Table-11 readthrough tail
+PQ610_05445	trimmed_3prime_tail	CP117708.1	+	1024668	1026833	721	1024668	1026818	716	-5	CGA	DEAD/DEAH box helicase	trimmed +5aa Table-11 readthrough tail
+PQ610_05495	trimmed_3prime_tail	CP117708.1	-	1036659	1037879	406	1036668	1037879	403	-3	CGA	hypothetical protein	trimmed +3aa Table-11 readthrough tail
+PQ610_05515	trimmed_3prime_tail	CP117708.1	-	1044072	1044845	257	1044138	1044845	235	-22	CGA	hypothetical protein	trimmed +22aa Table-11 readthrough tail
+PQ610_05565	trimmed_3prime_tail	CP117708.1	-	1052657	1052941	94	1052687	1052941	84	-10	CGA	DNA-directed RNA polymerase subunit K	trimmed +10aa Table-11 readthrough tail
+PQ610_05575	trimmed_3prime_tail	CP117708.1	-	1054608	1054967	119	1054644	1054967	107	-12	CGA	hypothetical protein	trimmed +12aa Table-11 readthrough tail
+PQ610_05630_1	split_chimeric_fusion	CP117708.1	-	1069216	1070400	394	1069618	1070400	260	-134	CGA	thiamine pyrophosphate-dependent enzyme	part 1/2 of fused PQ610_05630 (split at CGA@260)
+PQ610_05630_2	split_chimeric_fusion	CP117708.1	-	1069216	1070400	394	1069216	1069542	108	-286	TGA	hypothetical protein	part 2/2 of fused PQ610_05630 (split at CGA@260)
+PQ610_05655	trimmed_3prime_tail	CP117708.1	-	1074630	1075145	171	1075020	1075145	41	-130	CGA	iron-sulfur cluster assembly protein	trimmed +130aa Table-11 readthrough tail
+PQ610_05690	trimmed_3prime_tail	CP117708.1	-	1079481	1080488	335	1079517	1080488	323	-12	CGA	deoxyhypusine synthase	trimmed +12aa Table-11 readthrough tail
+PQ610_05750	trimmed_3prime_tail	CP117708.1	-	1090106	1090462	118	1090157	1090462	101	-17	CGA	hypothetical protein	trimmed +17aa Table-11 readthrough tail
+PQ610_05765	trimmed_3prime_tail	CP117708.1	+	1092520	1093455	311	1092520	1093305	261	-50	CGA	DUF72 domain-containing protein	trimmed +50aa Table-11 readthrough tail
+PQ610_05790	trimmed_3prime_tail	CP117708.1	+	1099271	1100449	392	1099271	1100362	363	-29	CGA	molecular chaperone DnaJ	trimmed +29aa Table-11 readthrough tail
+PQ610_05800	trimmed_3prime_tail	CP117708.1	-	1101664	1102950	428	1101676	1102950	424	-4	CGA	metallopeptidase TldD-related protein	trimmed +4aa Table-11 readthrough tail
+PQ610_05840	trimmed_3prime_tail	CP117708.1	+	1109119	1109979	286	1109119	1109952	277	-9	CGA	hypothetical protein	trimmed +9aa Table-11 readthrough tail
+PQ610_05895	trimmed_3prime_tail	CP117708.1	+	1119871	1121298	475	1119871	1121289	472	-3	CGA	Asp-tRNA(Asn)/Glu-tRNA(Gln) amidotransferase subunit GatB	trimmed +3aa Table-11 readthrough tail
+PQ610_05925	trimmed_3prime_tail	CP117708.1	+	1129065	1129556	163	1129065	1129547	160	-3	CGA	DUF2299 family protein	trimmed +3aa Table-11 readthrough tail
+PQ610_05965	trimmed_3prime_tail	CP117708.1	+	1135471	1136739	422	1135471	1136685	404	-18	CGA	hypothetical protein	trimmed +18aa Table-11 readthrough tail
+PQ610_05985_1	split_chimeric_fusion	CP117708.1	+	1140619	1143024	801	1140619	1141821	400	-401	CGA	diaminopimelate decarboxylase	part 1/2 of fused PQ610_05985 (split at CGA@400)
+PQ610_05985_2	split_chimeric_fusion	CP117708.1	+	1140619	1143024	801	1141873	1143024	383	-418	TGA	Putative arsenical pump-driving ATPase (Swiss-Prot 36.0% id)	part 2/2 of fused PQ610_05985 (split at CGA@400) | Swiss-Prot: Putative arsenical pump-driving ATPase (36.0% id, 383/396 aa)
+PQ610_06025	trimmed_3prime_tail	CP117708.1	+	1148181	1148966	261	1148181	1148954	257	-4	CGA	alpha/beta hydrolase	trimmed +4aa Table-11 readthrough tail
+PQ610_06040	trimmed_3prime_tail	CP117708.1	+	1151206	1152825	539	1151206	1152792	528	-11	CGA	APC family permease	trimmed +11aa Table-11 readthrough tail
+PQ610_06065	trimmed_3prime_tail	CP117708.1	-	1155848	1156357	169	1155917	1156357	146	-23	CGA	GAF domain-containing protein	trimmed +23aa Table-11 readthrough tail
+PQ610_06085	trimmed_3prime_tail	CP117708.1	+	1159329	1160366	345	1159329	1160324	331	-14	CGA	M48 family metalloprotease	trimmed +14aa Table-11 readthrough tail
+PQ610_06105	trimmed_3prime_tail	CP117708.1	+	1161993	1163639	548	1161993	1163498	501	-47	CGA	helicase C-terminal domain-containing protein	trimmed +47aa Table-11 readthrough tail
+PQ610_06110	trimmed_3prime_tail	CP117708.1	+	1163567	1164334	255	1163567	1164238	223	-32	CGA	CTP-dependent riboflavin kinase	trimmed +32aa Table-11 readthrough tail
+PQ610_06120	trimmed_3prime_tail	CP117708.1	-	1164994	1165800	268	1165030	1165800	256	-12	CGA	sugar phosphate isomerase/epimerase	trimmed +12aa Table-11 readthrough tail
+PQ610_06155	trimmed_3prime_tail	CP117708.1	-	1171935	1173032	365	1172034	1173032	332	-33	CGA	hypothetical protein	trimmed +33aa Table-11 readthrough tail
+PQ610_06175	trimmed_3prime_tail	CP117708.1	+	1178019	1178966	315	1178019	1178957	312	-3	CGA	NAD(P)-dependent oxidoreductase	trimmed +3aa Table-11 readthrough tail
+PQ610_06185	trimmed_3prime_tail	CP117708.1	+	1180314	1181348	344	1180314	1181195	293	-51	CGA	translation elongation factor	trimmed +51aa Table-11 readthrough tail
+PQ610_06190	trimmed_3prime_tail	CP117708.1	-	1181771	1183024	417	1181774	1183024	416	-1	CGA	MFS transporter	trimmed +1aa Table-11 readthrough tail
+PQ610_06205	trimmed_3prime_tail	CP117708.1	+	1185024	1185845	273	1185024	1185800	258	-15	CGA	hypothetical protein	trimmed +15aa Table-11 readthrough tail
+PQ610_06230	trimmed_3prime_tail	CP117708.1	+	1192102	1194174	690	1192102	1194000	632	-58	CGA	hypothetical protein	trimmed +58aa Table-11 readthrough tail
+PQ610_06315	trimmed_3prime_tail	CP117708.1	+	1215874	1217709	611	1215874	1217694	606	-5	CGA	glutamine--fructose-6-phosphate transaminase (isomerizing)	trimmed +5aa Table-11 readthrough tail
+PQ610_06320	trimmed_3prime_tail	CP117708.1	+	1217731	1218384	217	1217731	1218348	205	-12	CGA	hypothetical protein	trimmed +12aa Table-11 readthrough tail
+PQ610_06340	trimmed_3prime_tail	CP117708.1	+	1221421	1222899	492	1221421	1222881	486	-6	CGA	cytosine permease	trimmed +6aa Table-11 readthrough tail
+PQ610_06350	trimmed_3prime_tail	CP117708.1	+	1224763	1225458	231	1224763	1225446	227	-4	CGA	hypothetical protein	trimmed +4aa Table-11 readthrough tail
+PQ610_06405	trimmed_3prime_tail	CP117708.1	-	1237222	1239666	814	1237228	1239666	812	-2	CGA	DUF5060 domain-containing protein	trimmed +2aa Table-11 readthrough tail
+PQ610_06455	trimmed_3prime_tail	CP117708.1	+	1252680	1255472	930	1252680	1255442	920	-10	CGA	glycoside hydrolase family 3 N-terminal domain-containing protein	trimmed +10aa Table-11 readthrough tail
+PQ610_06460	trimmed_3prime_tail	CP117708.1	-	1256052	1257878	608	1256055	1257878	607	-1	CGA	glycoside hydrolase family 127 protein	trimmed +1aa Table-11 readthrough tail
+PQ610_06465	trimmed_3prime_tail	CP117708.1	-	1257823	1258803	326	1257913	1258803	296	-30	CGA	CRISPR system precrRNA processing endoribonuclease RAMP protein Cas6	trimmed +30aa Table-11 readthrough tail
+PQ610_06480	trimmed_3prime_tail	CP117708.1	+	1260466	1260927	153	1260466	1260906	146	-7	CGA	chromate resistance protein	trimmed +7aa Table-11 readthrough tail
+PQ610_06510	trimmed_3prime_tail	CP117708.1	-	1264765	1265934	389	1264900	1265934	344	-45	CGA	ADP-ribosylglycohydrolase family protein	trimmed +45aa Table-11 readthrough tail
+PQ610_06515	trimmed_3prime_tail	CP117708.1	-	1265906	1266673	255	1265954	1266673	239	-16	CGA	ADP-ribosylglycohydrolase family protein	trimmed +16aa Table-11 readthrough tail
+PQ610_06525	trimmed_3prime_tail	CP117708.1	+	1267648	1268157	169	1267648	1268154	168	-1	CGA	hypothetical protein	trimmed +1aa Table-11 readthrough tail
+PQ610_06540_1	split_chimeric_fusion	CP117708.1	+	1269917	1272220	767	1269917	1271497	526	-241	CGA	cation:proton antiporter	part 1/2 of fused PQ610_06540 (split at CGA@526)
+PQ610_06540_2	split_chimeric_fusion	CP117708.1	+	1269917	1272220	767	1271522	1271989	155	-612	CGA	hypothetical protein	part 2/2 of fused PQ610_06540 (split at CGA@526)
+PQ610_06550	trimmed_5prime_Nterm	CP117708.1	+	1273183	1273593	136	1273282	1273557	91	-45	CGA	CRISPR-associated endonuclease Cas2	trimmed 33aa N-term past CGA@31 & 12aa C-term
+PQ610_06555	trimmed_3prime_tail	CP117708.1	+	1273619	1274179	186	1273619	1274176	185	-1	CGA	CRISPR-associated protein Cas4	trimmed +1aa Table-11 readthrough tail
+PQ610_06610	trimmed_3prime_tail	CP117708.1	+	1297907	1298767	286	1297907	1298749	280	-6	CGA	CRISPR-associated RAMP protein Csx7	trimmed +6aa Table-11 readthrough tail
+PQ610_06645	trimmed_3prime_tail	CP117708.1	-	1304495	1305934	479	1304525	1305934	469	-10	CGA	TM1812 family CRISPR-associated protein	trimmed +10aa Table-11 readthrough tail
+PQ610_06660	trimmed_3prime_tail	CP117708.1	+	1308008	1309297	429	1308008	1309183	391	-38	CGA	hypothetical protein	trimmed +38aa Table-11 readthrough tail
+PQ610_06700	trimmed_3prime_tail	CP117708.1	-	1318532	1318831	99	1318535	1318831	98	-1	CGA	hypothetical protein	trimmed +1aa Table-11 readthrough tail
+PQ610_06745	trimmed_3prime_tail	CP117708.1	+	1329427	1331733	768	1329427	1331670	747	-21	CGA	cellulase family glycosylhydrolase	trimmed +21aa Table-11 readthrough tail
+PQ610_06765	trimmed_3prime_tail	CP117708.1	+	1335457	1336350	297	1335457	1336347	296	-1	CGA	hypothetical protein	trimmed +1aa Table-11 readthrough tail
+PQ610_06795	trimmed_3prime_tail	CP117708.1	-	1341056	1342426	456	1341161	1342426	421	-35	CGA	GNAT family N-acetyltransferase	trimmed +35aa Table-11 readthrough tail
+PQ610_06815	trimmed_3prime_tail	CP117708.1	+	1348398	1350800	800	1348398	1350779	793	-7	CGA	ABC transporter substrate-binding protein	trimmed +7aa Table-11 readthrough tail
+PQ610_06835	trimmed_3prime_tail	CP117708.1	+	1352674	1353984	436	1352674	1353927	417	-19	CGA	GNAT family N-acetyltransferase	trimmed +19aa Table-11 readthrough tail
+PQ610_06840	trimmed_3prime_tail	CP117708.1	+	1354072	1356621	849	1354072	1356597	841	-8	CGA	family 78 glycoside hydrolase catalytic domain	trimmed +8aa Table-11 readthrough tail
+PQ610_06855	trimmed_3prime_tail	CP117708.1	+	1359487	1361997	836	1359487	1361877	796	-40	CGA	ABC transporter substrate-binding protein	trimmed +40aa Table-11 readthrough tail
+PQ610_06875	trimmed_3prime_tail	CP117708.1	+	1365744	1366385	213	1365744	1366346	200	-13	CGA	hypothetical protein	trimmed +13aa Table-11 readthrough tail
+PQ610_06885	trimmed_3prime_tail	CP117708.1	+	1367022	1368224	400	1367022	1368206	394	-6	CGA	DUF4129 domain-containing protein	trimmed +6aa Table-11 readthrough tail
+PQ610_06890	trimmed_3prime_tail	CP117708.1	+	1368196	1369467	423	1368196	1369398	400	-23	CGA	hypothetical protein	trimmed +23aa Table-11 readthrough tail
+PQ610_06915	trimmed_3prime_tail	CP117708.1	-	1374465	1375499	344	1374597	1375499	300	-44	CGA	ABC transporter ATP-binding protein	trimmed +44aa Table-11 readthrough tail
+PQ610_06960	trimmed_3prime_tail	CP117708.1	+	1383736	1384143	135	1383736	1384065	109	-26	CGA	hypothetical protein	trimmed +26aa Table-11 readthrough tail
+PQ610_06970	trimmed_3prime_tail	CP117708.1	-	1385985	1387208	407	1386018	1387208	396	-11	CGA	citrate/2-methylcitrate synthase	trimmed +11aa Table-11 readthrough tail
+PQ610_07015	trimmed_3prime_tail	CP117708.1	-	1395692	1396267	191	1395773	1396267	164	-27	CGA	HEPN domain-containing protein	trimmed +27aa Table-11 readthrough tail
+PQ610_07020	trimmed_3prime_tail	CP117708.1	+	1396319	1396783	154	1396319	1396774	151	-3	CGA	AAA family ATPase	trimmed +3aa Table-11 readthrough tail
+PQ610_07095	trimmed_5prime_Nterm	CP117708.1	-	1409766	1410176	136	1409766	1409945	59	-77	TGA	hypothetical protein	trimmed 77aa N-term past CGA@21
+PQ610_07160	trimmed_3prime_tail	CP117708.1	+	1424894	1425136	80	1424894	1425124	76	-4	CGA	hypothetical protein	trimmed +4aa Table-11 readthrough tail
+PQ610_07165	trimmed_3prime_tail	CP117708.1	-	1425086	1425847	253	1425119	1425847	242	-11	CGA	queuosine precursor transporter	trimmed +11aa Table-11 readthrough tail
+PQ610_00145	rescued_pseudogene	CP117708.1	-	29243	31201	653	29147	31201	684	31	CGA	GH116 family glycosyl hydrolase	rescued PGAP missing-C-term pseudogene (+31aa to CGA stop)
+PQ610_00285	rescued_pseudogene	CP117708.1	-	60349	60876	176	60346	60876	176	0	CGA	dCTP deaminase	rescued PGAP missing-C-term pseudogene (+0aa to CGA stop)
+PQ610_00685	rescued_pseudogene	CP117708.1	-	143173	144246	358	143080	144246	388	30	CGA	cation:proton antiporter	rescued PGAP missing-C-term pseudogene (+30aa to CGA stop)
+PQ610_00830	rescued_pseudogene	CP117708.1	+	185455	186360	302	185455	186468	337	35	CGA	glycosyl hydrolase 53 family protein	rescued PGAP missing-C-term pseudogene (+35aa to CGA stop)
+PQ610_00915	rescued_pseudogene	CP117708.1	-	205954	206346	131	205942	206346	134	3	CGA	glycine cleavage system protein GcvH	rescued PGAP missing-C-term pseudogene (+3aa to CGA stop)
+PQ610_00950	rescued_pseudogene	CP117708.1	+	213188	213469	94	213188	213604	138	44	CGA	hemerythrin domain-containing protein	rescued PGAP missing-C-term pseudogene (+44aa to CGA stop)
+PQ610_01460	rescued_pseudogene	CP117708.1	-	315322	315669	116	315208	315669	153	37	CGA	hypothetical protein	rescued PGAP missing-C-term pseudogene (+37aa to CGA stop)
+PQ610_01800	rescued_pseudogene	CP117708.1	+	373469	373642	58	373469	373720	83	25	CGA	Hsp20/alpha crystallin family protein	rescued PGAP missing-C-term pseudogene (+25aa to CGA stop)
+PQ610_03035	rescued_pseudogene	CP117708.1	+	589095	589628	178	589095	589682	195	17	CGA	hypothetical protein	rescued PGAP missing-C-term pseudogene (+17aa to CGA stop)
+PQ610_03220	rescued_pseudogene	CP117708.1	+	625475	626338	288	625475	626419	314	26	CGA	NAD(P)-dependent oxidoreductase	rescued PGAP missing-C-term pseudogene (+26aa to CGA stop)
+PQ610_03405	rescued_pseudogene	CP117708.1	+	654095	654442	116	654095	654445	116	0	CGA	peptidyl-tRNA hydrolase Pth2	rescued PGAP missing-C-term pseudogene (+0aa to CGA stop)
+PQ610_04015	rescued_pseudogene	CP117708.1	+	759183	759734	184	759183	759743	186	2	CGA	UbiX family flavin prenyltransferase	rescued PGAP missing-C-term pseudogene (+2aa to CGA stop)
+PQ610_05110	rescued_pseudogene	CP117708.1	-	958725	959240	172	958713	959240	175	3	CGA	D-lyxose/D-mannose family sugar isomerase	rescued PGAP missing-C-term pseudogene (+3aa to CGA stop)
+PQ610_05485	rescued_pseudogene	CP117708.1	+	1035603	1036544	314	1035603	1036577	324	10	CGA	replication factor C small subunit	rescued PGAP missing-C-term pseudogene (+10aa to CGA stop)
+PQ610_05635	rescued_pseudogene	CP117708.1	-	1070750	1071805	352	1070552	1071805	417	65	CGA	pyruvate synthase	rescued PGAP missing-C-term pseudogene (+65aa to CGA stop)
+PQ610_05995	rescued_pseudogene	CP117708.1	-	1143403	1144539	379	1143397	1144539	380	1	CGA	tryptophan--tRNA ligase	rescued PGAP missing-C-term pseudogene (+1aa to CGA stop)
