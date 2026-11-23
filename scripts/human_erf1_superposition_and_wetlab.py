@@ -269,11 +269,13 @@ def tryptic_cterm_pep(seq):
     for i in range(len(seq) - 1):
         if seq[i] in ("K", "R") and seq[i+1] != "P":
             cuts.append(i + 1)
-    # Return C-terminal peptide (if <6 aa, include 1 missed cleavage for MS observability)
+    # Return (peptide, missed_cleavages): if 0-mc peptide <6 aa, step back 1 mc for MS observability
     pep = seq[cuts[-1]:]
+    mc = 0
     if len(pep) < 6 and len(cuts) >= 2:
         pep = seq[cuts[-2]:]
-    return pep
+        mc = 1
+    return pep, mc
 
 def tryptic_peptides(seq):
     cuts = [0]
@@ -323,36 +325,35 @@ tpeps = tryptic_peptides(arf_seq)
 for s0, e0, pseq in tpeps:
     if s0 <= r123_idx < e0 or s0 <= r123_idx + 1 < e0:
         print(f"    Full-length tryptic peptide spanning/flanking R123 (aa {s0+1}-{e0}): {pseq}  [M+H]+ = {mh_plus(pseq):.4f} Da")
-# Truncated 1..r123_idx protein (terminated at R123 CGA, ending at Y122!)
+# Truncated 1..r123_idx protein (terminated at R123 CGA, ending at Y111 / 3AGK Y122!)
 trunc_seq = arf_seq[:r123_idx]
-trunc_cterm = tryptic_cterm_pep(trunc_seq)
-print(f"    TRUNCATED aRF1 (1-{r123_idx} aa, terminated at R123 CGA) diagnostic C-term tryptic peptide: {trunc_cterm}  [M+H]+ = {mh_plus(trunc_cterm):.4f} Da")
-# Also Glu-C (cleaves after E/D) or Asp-N / Chymotrypsin spanning YRCDSRFY intact (since trypsin cuts RIGHT AFTER R123!)
-# Check Glu-C (cuts after E) spanning R123!
+trunc_cterm, trunc_mc = tryptic_cterm_pep(trunc_seq)
+print(f"    TRUNCATED aRF1 (1-{r123_idx} aa, terminated at R123 CGA) Trypsin-only C-term ({trunc_mc} mc): {trunc_cterm}  [M+H]+ = {mh_plus(trunc_cterm):.4f} Da")
+# Separate parallel Glu-C-only digest (NH4HCO3 pH 7.8, E-only cleavage) spans YRCDSRFY intact (0 mc)
 e_cuts = [0] + [i+1 for i in range(len(arf_seq)-1) if arf_seq[i] == "E"] + [len(arf_seq)]
 for i in range(len(e_cuts)-1):
     if e_cuts[i] <= r123_idx < e_cuts[i+1]:
         ep = arf_seq[e_cuts[i]:e_cuts[i+1]]
-        print(f"    Full-length Glu-C (V8) peptide spanning R123 INTACT (aa {e_cuts[i]+1}-{e_cuts[i+1]}): {ep}  [M+H]+ = {mh_plus(ep):.4f} Da")
+        print(f"    Full-length Glu-C-only peptide spanning R112 INTACT (aa {e_cuts[i]+1}-{e_cuts[i+1]}, 0 mc): {ep}  [M+H]+ = {mh_plus(ep):.4f} Da")
         ep_tr = ep[:r123_idx - e_cuts[i]]
-        print(f"    TRUNCATED Glu-C (V8) peptide ending at Y122 (before R123 CGA): {ep_tr}  [M+H]+ = {mh_plus(ep_tr):.4f} Da")
+        print(f"    TRUNCATED Glu-C-only peptide ending at Y111 (aa {e_cuts[i]+1}-{r123_idx}, 0 mc): {ep_tr}  [M+H]+ = {mh_plus(ep_tr):.4f} Da")
 
 out_rows.append({
     "locus_tag": "PQ610_04475", "target_type": "aRF1_R123_readthrough_vs_truncation",
     "product": "peptide chain release factor aRF-1 (R112 = 3AGK R123 = CGA)",
-    "protease": "Trypsin / Glu-C (V8, NH4HCO3 pH 7.8)",
-    "diagnostic_4stop_peptide": f"Truncated C-term: {trunc_cterm} (Tryp) | Full-length R112: {ep} (Glu-C; carbamidomethyl-C +57.0215 Da)",
-    "mh_plus_4stop_Da": f"{mh_plus(trunc_cterm):.4f} / {mh_plus(ep):.4f}",
-    "table11_readthrough_or_alt_peptide": f"Full-length Tryp (cleaved at R112): {trunc_cterm}R (if missed) + CDSRFY...",
+    "protease": "Parallel single-protease digests (separate tubes): Glu-C (V8, NH4HCO3 pH 7.8, 0 mc) OR Trypsin (0 mc; K104-P105 resistant)",
+    "diagnostic_4stop_peptide": f"Glu-C only -> Full-length R112: {ep} (carbamidomethyl-C +57.0215 Da) vs. Truncated 1-111: {ep_tr} | Separate Trypsin only -> Truncated 1-111: {trunc_cterm}",
+    "mh_plus_4stop_Da": f"Glu-C: {mh_plus(ep):.4f} / {mh_plus(ep_tr):.4f} | Tryp: {mh_plus(trunc_cterm):.4f}",
+    "table11_readthrough_or_alt_peptide": f"Separate Trypsin only -> R112-cleaved readthrough: {trunc_cterm}R (0 mc)",
     "mh_plus_table11_Da": f"{mh_plus(trunc_cterm + 'R'):.4f}",
-    "experimental_signature": "Glu-C in NH4HCO3 (pH 7.8, E-only cleavage; carbamidomethyl-Cys) proves Arg112 incorporation across CGA; non-tryptic C-term ending at Y111 proves aRF1 self-termination"
+    "experimental_signature": "Do NOT mix proteases. Separate Glu-C digest (NH4HCO3 pH 7.8, E-only cleavage) detects intact R112 readthrough (3358.68 Da) vs. self-terminated 1-111 aa (1220.67 Da) with 0 mc; separate Trypsin digest independently detects self-terminated 1-111 aa (2052.11 Da) vs. R112-cleaved readthrough (2208.21 Da) with 0 mc."
 })
 
 for lt in priority_loci:
     if lt not in new_faa: continue
     hdr, seq4 = new_faa[lt]
     prod = unquote(hdr.split("[Tardisphaera")[0].split(" ", 1)[1].strip())
-    cpep4 = tryptic_cterm_pep(seq4)
+    cpep4, mc = tryptic_cterm_pep(seq4)
     # Require strictly non-tryptic C-terminus (not K/R) and MS-observable length (>=6 aa)
     if cpep4[-1] in ("K", "R") or len(cpep4) < 6:
         continue
@@ -372,7 +373,7 @@ for lt in priority_loci:
         sig = f"Rescued PGAP pseudogene: intact non-K/R C-term peptide {cpep4} directly proves CGA termination"
     out_rows.append({
         "locus_tag": lt, "target_type": ch_map.get(lt, {}).get("category", "cga_stop"),
-        "product": prod, "protease": "Trypsin",
+        "product": prod, "protease": f"Trypsin ({mc} mc)",
         "diagnostic_4stop_peptide": cpep4,
         "mh_plus_4stop_Da": f"{mh_plus(cpep4):.4f}",
         "table11_readthrough_or_alt_peptide": t11_pep,
