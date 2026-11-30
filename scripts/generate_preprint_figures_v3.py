@@ -2,8 +2,9 @@
 """Generate 5 minimalist, visual-first, publication-grade 1:1 LaTeX-calibrated (7.0 in wide)
 Helvetica vector PDF (+ 300 DPI PNG + SVG) figures for the Tardisphaera (f__UBA168) preprint.
 Design principles:
-  - Cohesive editorial palette: Terracotta (#B84A39), Deep Petrol (#264653),
-    Muted Sage Teal (#5C8D89), Warm Sand Ochre (#C99A4E), Muted Plum (#6D597A)
+  - Okabe-Ito palette: Vermillion (#A50F15), Blue (#0072B2), Bluish Green (#009E73),
+    Orange (#E69F00), Reddish Purple (#CC79A7); Menlo monospace and Computer Modern
+    math symbols to match the XeLaTeX main text
   - Minimal interior text: no prose paragraphs or multi-line boxes inside figures
   - Generous whitespace & consistent 7.0-8.5 pt Helvetica typography
 """
@@ -23,7 +24,8 @@ os.makedirs(FIG_DIR, exist_ok=True)
 plt.rcParams.update({
     "font.family": "sans-serif",
     "font.sans-serif": ["Helvetica", "Helvetica Neue", "Arial", "DejaVu Sans"],
-    "mathtext.fontset": "stixsans",
+    "font.monospace": ["Menlo", "DejaVu Sans Mono"],  # = \setmonofont{Menlo} in the .tex
+    "mathtext.fontset": "cm",  # Computer Modern math = what XeLaTeX uses for $...$ in the main text
     "pdf.fonttype": 42,
     "ps.fonttype": 42,
     "svg.fonttype": "none",
@@ -44,23 +46,27 @@ plt.rcParams.update({
     "savefig.dpi": 300,
 })
 
-# Cohesive Nature/Cell Editorial Palette
-C_TERRA     = "#B84A39"
-C_TERRA_LT  = "#FAF0ED"
-C_TERRA_MD  = "#E7C2BA"
-C_PETROL    = "#264653"
-C_PETROL_LT = "#EDF3F5"
-C_PETROL_MD = "#C4D5DC"
-C_SAGE      = "#5C8D89"
-C_SAGE_LT   = "#EEF5F4"
-C_OCHRE     = "#C99A4E"
-C_OCHRE_LT  = "#FBF6EC"
-C_PLUM      = "#6D597A"
-C_PLUM_LT   = "#F4F1F6"
+# Okabe-Ito palette (Okabe & Ito 2008). Variable names kept from the original
+# editorial palette so the drawing code is unchanged; _LT/_MD and inline tints/shades
+# keep the same white/black mixing fractions as the originals, re-based on Okabe-Ito.
+# Neutral greys (ink, muted, rules, cards) are unchanged.
+
+C_TERRA     = "#A50F15"  # deep red (UBA168 / CGA accent; user-chosen, not Okabe-Ito)
+C_TERRA_LT  = "#F8ECEC"
+C_TERRA_MD  = "#E0ADAF"
+C_PETROL    = "#0072B2"  # Okabe-Ito blue
+C_PETROL_LT = "#EDF5FA"
+C_PETROL_MD = "#C3DEED"
+C_SAGE      = "#009E73"  # Okabe-Ito bluish green
+C_SAGE_LT   = "#E7F6F2"
+C_OCHRE     = "#E69F00"  # Okabe-Ito orange
+C_OCHRE_LT  = "#FDF6E8"
+C_PLUM      = "#CC79A7"  # Okabe-Ito reddish purple
+C_PLUM_LT   = "#FBF5F8"
 C_GRAY      = "#AEB8C0"
 C_CARD      = "#F8F9FA"
 C_RULE      = "#D6DDE3"
-C_INK       = "#1C252C"
+C_INK       = "#000000"
 C_MUTED     = "#5E6C75"
 
 def despine(ax):
@@ -115,7 +121,7 @@ def draw_trna_cloverleaf(ax, cx, cy, scale=1.0, color=C_SAGE, fill=C_SAGE_LT,
     ax.plot([cx + 0.14*s, cx + 0.14*s], [cy - 0.35*s, cy + 0.22*s], color=color, lw=lw, ls=ls, alpha=alpha, zorder=4)
     ax.add_patch(Circle((cx, cy - 0.62*s), 0.30*s, fc=fill, ec=color, lw=lw, ls=ls, alpha=alpha, zorder=4))
     ax.text(cx, cy - 0.63*s, "UCG", ha="center", va="center", family="monospace",
-            fontsize=5.8, fontweight="bold", color=color, alpha=alpha, zorder=5)
+            fontsize=5.8, fontweight="bold", color=C_INK, zorder=5)
     p37_x, p37_y = cx + 0.26*s, cy - 0.45*s
     ax.add_patch(Circle((p37_x, p37_y), 0.12*s, fc=C_TERRA if mutated else C_PETROL, ec="white", lw=0.65, zorder=6))
     return p37_x, p37_y
@@ -147,22 +153,22 @@ axA.text(0.45, 7.50, "CGA reassignment (Arg $\\rightarrow$ Stop) at the trpB–t
 
 # Left card: Ancestral
 axA.add_patch(FancyBboxPatch((0.15, 0.25), 9.45, 6.45, boxstyle="round,pad=0.10",
-                             fc=C_CARD, ec=C_RULE, lw=0.8, zorder=0))
+                             fc="white", ec=C_INK, lw=0.9, zorder=0))
 axA.add_patch(FancyBboxPatch((0.15, 5.92), 9.45, 0.78, boxstyle="round,pad=0.05",
                              fc=C_PETROL_LT, ec="none", zorder=1))
 axA.text(4.87, 6.31, "Ancestral archaea (Table 11)", ha="center", va="center",
          fontsize=7.4, fontweight="bold", color=C_PETROL, zorder=2)
 
 # Ribosome left
-axA.add_patch(Ellipse((4.20, 3.60), 4.7, 2.55, fc="#E4ECEF", ec=C_PETROL_MD, lw=0.9, zorder=1))
-axA.add_patch(Ellipse((4.20, 1.78), 4.3, 1.35, fc="#EDF3F5", ec=C_PETROL_MD, lw=0.9, zorder=1))
-axA.text(2.25, 4.35, "50S", fontsize=6.4, fontweight="bold", color=C_MUTED)
-axA.text(2.25, 1.42, "30S", fontsize=6.4, fontweight="bold", color=C_MUTED)
+axA.add_patch(Ellipse((4.20, 3.60), 4.7, 2.55, fc="#E4F0F7", ec=C_PETROL_MD, lw=0.9, zorder=1))
+axA.add_patch(Ellipse((4.20, 1.78), 4.3, 1.35, fc="#EDF5FA", ec=C_PETROL_MD, lw=0.9, zorder=1))
+axA.text(2.25, 4.35, "50S", fontsize=6.4, fontweight="bold", color=C_INK)
+axA.text(2.25, 1.42, "30S", fontsize=6.4, fontweight="bold", color=C_INK)
 
 # mRNA left
 axA.plot([0.65, 9.05], [2.05, 2.05], color=C_OCHRE, lw=2.3, solid_capstyle="round", zorder=2)
-axA.text(0.52, 2.05, "5'", ha="right", va="center", fontsize=6.4, fontweight="bold", color=C_MUTED)
-axA.text(9.18, 2.05, "3'", ha="left", va="center", fontsize=6.4, fontweight="bold", color=C_MUTED)
+axA.text(0.52, 2.05, "5'", ha="right", va="center", fontsize=6.4, fontweight="bold", color=C_INK)
+axA.text(9.18, 2.05, "3'", ha="left", va="center", fontsize=6.4, fontweight="bold", color=C_INK)
 for cx_b, cod, bg, ec_b, fg in [
     (2.55, "ACG", "white", C_RULE, C_INK),
     (4.20, "CGA", C_SAGE_LT, C_SAGE, C_SAGE),
@@ -192,17 +198,17 @@ axA.text(8.12, 5.08, "WT aRF1", ha="center", va="center", fontsize=6.5, fontweig
 
 # Right card: Tardisphaera
 axA.add_patch(FancyBboxPatch((10.15, 0.25), 9.70, 6.45, boxstyle="round,pad=0.10",
-                             fc=C_TERRA_LT, ec=C_TERRA_MD, lw=0.9, zorder=0))
+                             fc=C_TERRA_LT, ec=C_INK, lw=0.9, zorder=0))
 axA.add_patch(FancyBboxPatch((10.15, 5.92), 9.70, 0.78, boxstyle="round,pad=0.05",
-                             fc="#F2DCD6", ec="none", zorder=1))
+                             fc="#EDD0D1", ec="none", zorder=1))
 axA.text(15.00, 6.31, "Tardisphaera (4-stop code)", ha="center", va="center",
          fontsize=7.4, fontweight="bold", color=C_TERRA, zorder=2)
 
 # Ribosome right
-axA.add_patch(Ellipse((13.95, 3.60), 4.65, 2.55, fc="#F5E5E0", ec=C_TERRA_MD, lw=0.9, zorder=1))
-axA.add_patch(Ellipse((13.95, 1.78), 4.25, 1.35, fc="#FAF0ED", ec=C_TERRA_MD, lw=0.9, zorder=1))
-axA.text(15.70, 4.35, "50S", fontsize=6.4, fontweight="bold", color=C_MUTED)
-axA.text(12.05, 1.42, "30S", fontsize=6.4, fontweight="bold", color=C_MUTED)
+axA.add_patch(Ellipse((13.95, 3.60), 4.65, 2.55, fc="#F2DCDD", ec=C_TERRA_MD, lw=0.9, zorder=1))
+axA.add_patch(Ellipse((13.95, 1.78), 4.25, 1.35, fc="#F8ECEC", ec=C_TERRA_MD, lw=0.9, zorder=1))
+axA.text(15.70, 4.35, "50S", fontsize=6.4, fontweight="bold", color=C_INK)
+axA.text(12.05, 1.42, "30S", fontsize=6.4, fontweight="bold", color=C_INK)
 
 # mRNA right (true 1-nt overlapping CG[A]TG junction)
 axA.plot([10.65, 17.25], [2.05, 2.05], color=C_OCHRE, lw=2.3, solid_capstyle="round", zorder=2)
@@ -229,17 +235,17 @@ axA.text(14.35, 0.72, "CGATG 1-nt overlap (trpB stop / trpA start)", ha="center"
          fontsize=6.2, fontweight="bold", color=C_TERRA)
 
 # Remodeled aRF1 docked cleanly in A-site
-arf_pts = [(13.32, 2.48), (14.38, 2.48), (14.68, 3.88), (14.36, 4.82), (13.34, 4.82), (13.02, 3.88)]
-axA.add_patch(Polygon(arf_pts, closed=True, fc=C_TERRA, ec="#7C2D22", lw=0.95, alpha=0.94, zorder=5))
+arf_pts = [(13.32, 2.48), (14.38, 2.48), (15.08, 3.85), (14.78, 4.82), (12.92, 4.82), (12.62, 3.85)]
+axA.add_patch(Polygon(arf_pts, closed=True, fc=C_TERRA, ec="#67090D", lw=0.95, alpha=0.94, zorder=5))
 axA.text(13.85, 4.10, "Remodeled\naRF1", ha="center", va="center", fontsize=6.1, fontweight="bold", color="white", zorder=6)
-axA.text(13.85, 3.06, "F34 / N60\nY129", ha="center", va="center", fontsize=5.1, fontweight="bold", color="#FDE8E4", zorder=6)
+axA.text(13.85, 3.06, "F34 / N60\nY129", ha="center", va="center", fontsize=5.1, fontweight="bold", color="#F6E8E8", zorder=6)
 axA.text(13.85, 5.04, "GGQ", ha="center", va="bottom", fontsize=6.1, fontweight="bold", color=C_TERRA)
 
 # Released TrpB peptide
 for px, py, aa in [(12.35, 5.25, "T"), (11.78, 5.42, "I"), (11.20, 5.42, "G"), (10.65, 5.25, "E")]:
     axA.add_patch(Circle((px, py), 0.24, fc=C_PETROL, ec="white", lw=0.55, zorder=5))
     axA.text(px, py, aa, ha="center", va="center", fontsize=5.7, fontweight="bold", color="white", zorder=6)
-axA.annotate("trpB release", xy=(13.22, 4.82), xytext=(11.35, 4.48),
+axA.annotate("trpB release", xy=(12.98, 4.78), xytext=(11.05, 4.45),
              fontsize=6.3, fontweight="bold", color=C_PETROL, ha="center", va="center",
              arrowprops=dict(arrowstyle="<-", color=C_PETROL, lw=0.9, ls="--"))
 
@@ -257,7 +263,7 @@ panel_label(axB, "B", x=-0.04, y=1.06)
 axB.text(0.45, 7.50, "aRF1 triple-loop pocket (U1 $\\rightarrow$ U1/C1)", fontsize=8.1, fontweight="bold", color=C_INK, va="top")
 
 axB.add_patch(FancyBboxPatch((0.10, 0.15), 9.80, 6.55, boxstyle="round,pad=0.10",
-                             fc=C_CARD, ec=C_RULE, lw=0.8, zorder=0))
+                             fc="none", ec="none", lw=0, zorder=0))
 
 # Central 3-base codon tiles
 for bx, base, fc, ec, tc in [
@@ -276,11 +282,11 @@ axB.add_patch(FancyBboxPatch((1.05, 5.05), 5.00, 1.18, boxstyle="round,pad=0.07"
 axB.text(3.55, 5.84, "TASNIKS", ha="center", va="center", fontsize=7.2, fontweight="bold", color=C_PETROL)
 axB.text(3.55, 5.36, "S60 $\\rightarrow$ N / G", ha="center", va="center", fontsize=6.7, fontweight="bold", color=C_TERRA)
 axB.annotate("", xy=(2.90, 4.08), xytext=(2.90, 5.00), arrowprops=dict(arrowstyle="<->", color=C_TERRA, lw=1.05))
-axB.text(3.25, 4.55, "2.66 Å (K63)", ha="left", va="center", fontsize=6.1, color=C_MUTED)
+axB.text(3.25, 4.55, "2.66 Å (K63)", ha="left", va="center", fontsize=6.1, color=C_INK)
 
 # Right micro-badge for human homology
 axB.text(8.05, 5.64, "Human eRF1\n48% Domain-1 id", ha="center", va="center", fontsize=6.1,
-         color=C_MUTED, linespacing=1.35)
+         color=C_INK, linespacing=1.35)
 
 # Bottom-left: GTS
 axB.add_patch(FancyBboxPatch((0.55, 0.72), 4.05, 1.32, boxstyle="round,pad=0.07",
@@ -308,15 +314,15 @@ panel_label(axC, "C", x=-0.04, y=1.06)
 axC.text(0.45, 7.50, "Proposed aRF1 negative feedback", fontsize=8.1, fontweight="bold", color=C_INK, va="top")
 
 axC.add_patch(FancyBboxPatch((0.10, 0.15), 9.80, 6.55, boxstyle="round,pad=0.10",
-                             fc=C_CARD, ec=C_RULE, lw=0.8, zorder=0))
+                             fc="none", ec="none", lw=0, zorder=0))
 
 # Single-copy aRF1 mRNA bar
-axC.text(5.0, 6.26, "aRF1 mRNA", ha="center", va="center", fontsize=6.8, fontweight="bold", color=C_MUTED)
+axC.text(5.0, 6.26, "aRF1 mRNA", ha="center", va="center", fontsize=6.8, fontweight="bold", color=C_INK)
 axC.add_patch(FancyBboxPatch((0.55, 5.18), 8.90, 0.72, boxstyle="round,pad=0.04",
                              fc="white", ec=C_PETROL, lw=0.85, zorder=2))
 axC.text(1.98, 5.54, "Domain 1", ha="center", va="center", fontsize=6.5, fontweight="bold", color=C_PETROL, zorder=3)
 axC.add_patch(FancyBboxPatch((3.55, 5.24), 2.30, 0.60, boxstyle="round,pad=0.03",
-                             fc=C_TERRA, ec="#7C2D22", lw=0.8, zorder=3))
+                             fc=C_TERRA, ec="#67090D", lw=0.8, zorder=3))
 axC.text(4.70, 5.54, "R123 [CGA]", ha="center", va="center", family="monospace",
          fontsize=6.4, fontweight="bold", color="white", zorder=4)
 axC.text(7.72, 5.54, "GGQ + C-term", ha="center", va="center", fontsize=6.5, fontweight="bold", color=C_SAGE, zorder=3)
@@ -349,7 +355,7 @@ axC.text(7.40, 1.95, "A37 tRNA readthrough\n$\\rightarrow$ $\\uparrow$ [aRF1]", 
 # Homeostasis double arrow + minimalist footer
 axC.annotate("", xy=(5.30, 2.72), xytext=(4.70, 2.72), arrowprops=dict(arrowstyle="<->", color=C_INK, lw=1.15))
 axC.text(5.00, 0.68, "Homeostatic clamp (inferred; analogous to bacterial RF2)",
-         ha="center", va="center", fontsize=6.1, style="italic", color=C_MUTED)
+         ha="center", va="center", fontsize=6.1, style="italic", color=C_INK)
 
 save_fig(fig, "fig1_conceptual_overview")
 
@@ -382,14 +388,14 @@ axA.scatter(arc_x, arc_y_j, s=9.0, color=C_PETROL, alpha=0.68, edgecolors="none"
 if tm_pt:
     axA.scatter([tm_pt[0]], [tm_pt[1]], s=50, color=C_TERRA, edgecolors=C_INK, lw=0.75, zorder=10,
                 label="Tardisphaera")
-    axA.annotate(f"T. miroshnichenkoae\nCGA: {tm_pt[1]:,.0f}×",
+    axA.annotate(f"T. miroshnichenkoae\nCGA: {tm_pt[1]:,.0f}$\\times$",
                  xy=tm_pt, xytext=(56.5, 780), fontsize=6.8, fontweight="bold", color=C_TERRA,
                  arrowprops=dict(arrowstyle="->", color=C_TERRA, lw=0.85, connectionstyle="arc3,rad=0.18"))
 
 axA.axhline(100, color=C_RULE, ls="--", lw=0.7, zorder=1)
-axA.text(22.0, 125, "87.6× max bg", fontsize=6.2, color=C_MUTED)
+axA.text(22.0, 125, "87.6$\\times$ max bg", fontsize=6.2, color=C_INK)
 axA.set_yscale("log"); axA.set_ylim(0.55, 16000); axA.set_xlim(20, 78)
-axA.set_xlabel("Genome GC (%)"); axA.set_ylabel("Peak C-term enrichment (×)")
+axA.set_xlabel("Genome GC (%)"); axA.set_ylabel("Peak C-term enrichment ($\\times$)")
 axA.set_title("Prokaryome scan (n = 2,339)")
 axA.legend(loc="upper left", markerscale=1.0, fontsize=6.4, handletextpad=0.3, borderpad=0.15)
 panel_label(axA, "A", x=-0.19, y=1.11)
@@ -411,7 +417,7 @@ axB.scatter(rng.normal(0, 0.075, size=len(sis_cga)), sis_cga, s=19, color=C_PETR
 axB.scatter(rng.normal(1, 0.075, size=len(uba_cga)), uba_cga, s=23, color=C_TERRA, alpha=0.92, edgecolors="white", lw=0.35, zorder=5)
 
 axB.plot([0, 0, 1, 1], [15.5, 20, 20, 15.5], color=C_MUTED, lw=0.75)
-axB.text(0.5, 23, f"~100×\nP = {p_mw:.1e}", ha="center", va="bottom", fontsize=6.8, fontweight="bold", color=C_INK)
+axB.text(0.5, 23, f"~100$\\times$\nP = {p_mw:.1e}", ha="center", va="bottom", fontsize=6.8, fontweight="bold", color=C_INK)
 
 axB.set_yscale("log"); axB.set_ylim(0.009, 68)
 axB.set_xticks([0, 1])
@@ -463,10 +469,10 @@ for yc, pc, r in zip(y_coords, p_cga, plot_rows):
     if pc >= 8.0:
         axC.text(pc / 2.0, yc, f"{pc:.1f}%", va="center", ha="center", color="white", fontsize=6.1, fontweight="bold")
     enr = float(r["s2stop_score"])
-    enr_txt = f"{enr:,.0f}×" if enr >= 100 else "≤1×"
+    enr_txt = f"{enr:,.0f}$\\times$" if enr >= 100 else "$\\leq$1$\\times$"
     axC.text(101.5, yc, enr_txt, va="center", ha="left", fontsize=6.2,
              fontweight="bold" if enr >= 100 else "normal",
-             color=C_TERRA if enr >= 100 else C_MUTED)
+             color=C_TERRA if enr >= 100 else C_INK)
 
 axC.axhline(len(uba_sorted) - 0.08, color=C_MUTED, ls=":", lw=0.8)
 axC.set_yticks(y_coords); axC.set_yticklabels(labels, fontsize=6.4)
@@ -474,7 +480,7 @@ for tick, r in zip(axC.get_yticklabels(), plot_rows):
     if r["ncbi_acc"] in ("GCA_050886295.1", "GCA_046635845.1"):
         tick.set_fontweight("bold"); tick.set_color(C_TERRA)
     elif r["family"] != "f__UBA168":
-        tick.set_color(C_MUTED)
+        tick.set_color(C_INK)
 
 axC.invert_yaxis(); axC.set_xlim(0, 114)
 axC.set_xlabel("Conserved C-terminal stop codon usage (%)")
@@ -500,7 +506,7 @@ axA.hist(l11, bins=bins, color=C_GRAY, alpha=0.50, edgecolor="white", lw=0.35, l
 axA.hist(lcga, bins=bins, color=C_TERRA, alpha=0.72, edgecolor="white", lw=0.35, label="+ CGA = Stop")
 axA.axvline(np.median(l11), color=C_MUTED, ls="--", lw=0.9)
 axA.axvline(np.median(lcga), color=C_TERRA, ls="--", lw=0.95)
-axA.annotate(f"−{len(l11)-len(lcga)} ORFs\n174$\\rightarrow$226 aa",
+axA.annotate(f"$-${len(l11)-len(lcga)} ORFs\n174$\\rightarrow$226 aa",
              xy=(np.median(lcga), 400), xytext=(265, 455), fontsize=6.6, fontweight="bold", color=C_TERRA,
              arrowprops=dict(arrowstyle="->", color=C_TERRA, lw=0.85))
 
@@ -516,7 +522,7 @@ for b, v in zip(bars, st_vals):
     ax_in.text(b.get_x()+b.get_width()/2, v+22, str(v), ha="center", va="bottom", fontsize=6.0, fontweight="bold")
 ax_in.set_ylim(0, max(st_vals)*1.28); ax_in.tick_params(axis="y", labelsize=5.8)
 
-axA.set_xlabel("ORF length (aa, ≥100 aa)"); axA.set_ylabel("ORFs on CP117708.1")
+axA.set_xlabel("ORF length (aa, $\\geq$100 aa)"); axA.set_ylabel("ORFs on CP117708.1")
 axA.set_title("Whole-chromosome ORF restoration")
 axA.legend(loc="upper right", fontsize=6.5, borderpad=0.1)
 panel_label(axA, "A", x=-0.18, y=1.10)
@@ -584,10 +590,8 @@ axD.set_title("Operon boundaries & stop swaps", pad=4)
 panel_label(axD, "D", x=-0.09, y=1.08)
 
 # Track 1: trpB -> trpA CGATG
-axD.add_patch(FancyBboxPatch((0.05, 5.20), 10.50, 4.55, boxstyle="round,pad=0.08",
-                             fc=C_CARD, ec=C_RULE, lw=0.75, zorder=0))
 axD.text(0.35, 9.36, "trpB–trpA junction", fontsize=6.8, fontweight="bold", color=C_INK, va="center")
-axD.text(10.25, 9.36, "CP117708.1", fontsize=6.0, family="monospace", color=C_MUTED, ha="right", va="center")
+axD.text(10.25, 9.36, "CP117708.1", fontsize=6.0, family="monospace", color=C_INK, ha="right", va="center")
 
 axD.plot([0.35, 10.25], [8.15, 8.15], color=C_RULE, lw=1.0, zorder=1)
 draw_gene_arrow(axD, 0.45, 5.28, 8.42, 0.72, fc=C_PETROL_LT, ec=C_PETROL, label="trpB", text_col=C_PETROL, fontsize=6.8, tip=0.32)
@@ -614,8 +618,6 @@ axD.text(x_nt0 + 11.9*dx_nt, 5.62, "ATG start", ha="left", va="center", fontsize
 axD.plot([5.25, x_nt0 + 11*dx_nt], [7.46, 6.98], color=C_MUTED, ls=":", lw=0.75, zorder=2)
 
 # Track 2: Ribosomal operon stop swaps
-axD.add_patch(FancyBboxPatch((0.05, 0.15), 10.50, 4.65, boxstyle="round,pad=0.08",
-                             fc=C_CARD, ec=C_RULE, lw=0.75, zorder=0))
 axD.text(0.35, 4.40, "Ribosomal operon stop swaps", fontsize=6.8, fontweight="bold", color=C_INK, va="center")
 
 y_r1 = 3.22
@@ -630,7 +632,7 @@ for gx0, gx1, gnm, stp, scol in [(2.35, 4.35, "rpl7ae", "CGA", C_TERRA), (5.20, 
 
 axD.annotate("", xy=(7.35, 2.34), xytext=(4.35, 2.34), arrowprops=dict(arrowstyle="->", color=C_TERRA, ls="--", lw=1.0), zorder=5)
 axD.text(5.85, 2.08, "+249 bp readthrough (Table 11)", ha="center", va="top", fontsize=5.7, color=C_TERRA, style="italic",
-         bbox=dict(fc=C_CARD, ec="none", pad=1.0), zorder=7)
+         bbox=dict(fc="white", ec="none", pad=1.0), zorder=7)
 
 y_r2 = 1.05
 axD.text(0.35, y_r2, "MP-3918T", ha="left", va="center", fontsize=6.1, fontweight="bold", color=C_PETROL)
@@ -693,8 +695,8 @@ axB.text(10.45, 7.35, "YxCxxxF", ha="center", fontsize=6.8, fontweight="bold", c
 axB.plot([0.10, 11.70], [6.92, 6.92], color=C_RULE, lw=0.8)
 
 rows_aln = [
-    ("Human eRF1 (3JAI)",  "GNGTSMIS", "TASNIKSR", "YLCDNKFH", C_MUTED,  [], [], []),
-    ("A. pernix (3AGK)",   "APATVLLS", "ITDNIKLK", "YRTDKRFI", C_MUTED,  [], [], []),
+    ("Human eRF1 (3JAI)",  "GNGTSMIS", "TASNIKSR", "YLCDNKFH", C_INK,  [], [], []),
+    ("A. pernix (3AGK)",   "APATVLLS", "ITDNIKLK", "YRTDKRFI", C_INK,  [], [], []),
     ("f__Marsarchaeaceae", "GRGTELIS", "TASNIKSK", "YRCDSKFV", C_PETROL, [], [], []),
     ("f__UBA168 (12/13)",  "GRGTEFVS", "TANNIKSR", "YRCDSRFY", C_TERRA,  [5,6], [2,7], [1,7]),
     ("GCA_049966815",      "GRGTEFVS", "TAGNIKSR", "YRCDSRFY", C_PLUM,   [5,6], [2,7], [1,7]),
@@ -755,8 +757,8 @@ axD.set_xlim(0, 11.8); axD.set_ylim(0, 8.2)
 axD.set_title("tRNA-Arg(UCG) attenuation (G37 $\\rightarrow$ A37)", pad=4)
 panel_label(axD, "D", x=-0.06, y=1.10)
 
-axD.text(4.65, 7.45, "D-loop (11–25)", ha="center", fontsize=6.4, fontweight="bold", color=C_MUTED)
-axD.text(9.15, 7.45, "Anticodon loop (31–40)", ha="center", fontsize=6.4, fontweight="bold", color=C_MUTED)
+axD.text(4.65, 7.45, "D-loop (11–25)", ha="center", fontsize=6.4, fontweight="bold", color=C_INK)
+axD.text(9.15, 7.45, "Anticodon loop (31–40)", ha="center", fontsize=6.4, fontweight="bold", color=C_INK)
 
 seq_rows = [
     ("Sister ECH-B-1", "CCCAGCCTGGATAGG", list("CCTTCGGAGC"), C_PETROL),
@@ -829,19 +831,19 @@ axA.set_xlim(0, 10.8); axA.set_ylim(-0.6, n_rows + 2.6)
 cols_x = [5.25, 6.32, 7.39, 8.46, 9.53]
 col_hdrs = ["Y122", "R123*", "C124", "D125", "S126"]
 axA.text(0.05, n_rows + 1.85, "Genome", fontsize=6.6, fontweight="bold", color=C_INK)
-axA.text(4.55, n_rows + 1.85, r"$p_{\mathrm{cod}}$", ha="center", fontsize=6.4, fontweight="bold", color=C_MUTED)
+axA.text(4.55, n_rows + 1.85, r"$p_{\mathrm{cod}}$", ha="center", fontsize=6.4, fontweight="bold", color=C_INK)
 for cx, ch in zip(cols_x, col_hdrs):
     axA.text(cx + 0.43, n_rows + 1.85, ch, ha="center", fontsize=6.5, fontweight="bold",
              color=C_TERRA if ch == "R123*" else C_INK)
 
 cod_colors = {
     "CGA": (C_TERRA, "white"),
-    "AGG": ("#E6ECEF", C_PETROL), "AGA": ("#F1F5F7", C_PETROL), "CGC": ("#D5E0E5", C_PETROL),
-    "TAT": (C_OCHRE_LT, "#7A5B23"), "TAC": ("#F3E6CC", "#694D1C"),
-    "TGT": (C_PETROL_LT, C_PETROL), "TGC": ("#D8E6EB", C_PETROL),
-    "GAT": (C_SAGE_LT, "#355E5B"), "GAC": ("#D7E8E6", "#2B4F4C"),
-    "AGC": (C_PLUM_LT, C_PLUM), "AGT": ("#E7E0EC", C_PLUM),
-    "TCC": ("#F2F4F6", C_MUTED), "TCT": ("#F2F4F6", C_MUTED), "TCA": ("#F2F4F6", C_MUTED), "GCT": ("#F2F4F6", C_MUTED),
+    "AGG": ("#E5F0F7", C_PETROL), "AGA": ("#F1F7FB", C_PETROL), "CGC": ("#D3E7F2", C_PETROL),
+    "TAT": (C_OCHRE_LT, "#7E5700"), "TAC": ("#F9E7BF", "#6A4900"),
+    "TGT": (C_PETROL_LT, C_PETROL), "TGC": ("#DAEBF4", C_PETROL),
+    "GAT": (C_SAGE_LT, "#006449"), "GAC": ("#C7EAE0", "#00533D"),
+    "AGC": (C_PLUM_LT, C_PLUM), "AGT": ("#F7E9F1", C_PLUM),
+    "TCC": ("#F2F4F6", C_INK), "TCT": ("#F2F4F6", C_INK), "TCA": ("#F2F4F6", C_INK), "GCT": ("#F2F4F6", C_INK),
 }
 
 for idx_r, r in enumerate(mat_rows):
@@ -853,19 +855,19 @@ for idx_r, r in enumerate(mat_rows):
     else: nm = f"{r['genus'].replace('g__','')} ({acc})"
     axA.text(0.05, yy, nm, va="center", ha="left", fontsize=5.7,
              fontweight="bold" if r["family"]=="f__UBA168" else "normal",
-             color=C_TERRA if acc in ("GCA_050886295.1", "GCA_046635845.1") else (C_INK if r["family"]=="f__UBA168" else C_MUTED))
+             color=C_TERRA if acc in ("GCA_050886295.1", "GCA_046635845.1") else (C_INK if r["family"]=="f__UBA168" else C_INK))
 
     if acc in syn_div:
         sd = syn_div[acc]["syn_pct"]
         sd_txt = "ref" if acc == "GCA_050886295.1" else f"{sd:.0f}%"
         axA.text(4.55, yy, sd_txt, va="center", ha="center", fontsize=5.6,
-                 fontweight="bold" if sd >= 40 else "normal", color=C_TERRA if sd >= 40 else C_MUTED)
+                 fontweight="bold" if sd >= 40 else "normal", color=C_TERRA if sd >= 40 else C_INK)
 
     cods = [r["arf1_y_cod"], r["arf1_r123_cod"], r["arf1_c_cod"], r["arf1_d_cod"], r["arf1_s_cod"]]
     for cx, cd in zip(cols_x, cods):
         fc, tc = cod_colors.get(cd, ("#F2F4F6", C_INK))
         axA.add_patch(FancyBboxPatch((cx, yy - 0.34), 0.86, 0.68, boxstyle="round,pad=0.02",
-                                     fc=fc, ec="#7C2D22" if cd=="CGA" else C_RULE, lw=0.8 if cd=="CGA" else 0.35))
+                                     fc=fc, ec="#67090D" if cd=="CGA" else C_RULE, lw=0.8 if cd=="CGA" else 0.35))
         axA.text(cx + 0.43, yy, cd, ha="center", va="center", family="monospace",
                  fontsize=5.8, fontweight="bold", color=tc)
 
