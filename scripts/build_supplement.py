@@ -146,10 +146,10 @@ def build_supplement_tex():
     d3 = arf["dists_3agk"]
     t3b_rows = [
         ("Apo \\textit{A.\\ pernix} aRF1 (3AGK, 2.10 \\AA)", "GTS L34 -- YxCxxxF R123 / F128 / I129", f"Min heavy: {d3['L34_R123_min']:.2f} / {d3['L34_F128_min']:.2f} / {d3['L34_I129_min']:.2f} \\AA", "Direct inter-loop hydrophobic packing"),
-        ("UGA-bound rabbit 80S--human eRF1(AAQ) (3JAI, 3.65 \\AA)", "GTS M34/I35 -- YxCxxxF L126/C127/F131", "M34--L126: 3.12 \\AA; I35--C127: 3.12 \\AA; M34--F131: 3.30 \\AA; I35--L126: 3.33 \\AA; M34--C127: 3.66 \\AA", "Homologous to \\textit{Tardisphaera} L34$\\to$F, I35$\\to$V"),
-        ("UGA-bound rabbit 80S--human eRF1(AAQ) (3JAI, 3.65 \\AA)", "YxCxxxF C127 -- mRNA G2/A3 \\& rabbit 18S A1825", "G2: 3.25 \\AA; A3: 3.31 \\AA; A1825: 2.57 \\AA", "Direct stop-codon position-2/3 readout"),
-        ("UGA-bound rabbit 80S--human eRF1(AAQ) (3JAI, 3.65 \\AA)", "YxCxxxF H132 -- Y96 / L126 / S36", "Y96 H-bond: 2.52 \\AA; L126: 3.32 \\AA; S36: 3.42 \\AA", "Homologous to \\textit{Tardisphaera} V129$\\to$Y"),
-        ("UGA-bound rabbit 80S--human eRF1(AAQ) (3JAI, 3.65 \\AA)", "TASNIKS S60 turn \\& U1 H-bond cage", "S60 N--T58 O: 2.70 \\AA; S60 C--I62 N: 3.46 \\AA; S60--L72 CD1: 3.78 \\AA; K63 NZ--U1 O4: 2.66 \\AA; I62 N--U1 O2: 2.70 \\AA; N61 ND2--U1 O4$'$: 2.63 \\AA", "Homologous to \\textit{Tardisphaera} S60$\\to$N/G"),
+        ("UGA-bound rabbit 80S--human eRF1(AAQ) (3JAI, 3.83 \\AA)", "GTS M34/I35 -- YxCxxxF L126/C127/F131", "M34--L126: 3.12 \\AA; I35--C127: 3.12 \\AA; M34--F131: 3.30 \\AA; I35--L126: 3.33 \\AA; M34--C127: 3.66 \\AA", "Homologous to \\textit{Tardisphaera} L34$\\to$F, I35$\\to$V"),
+        ("UGA-bound rabbit 80S--human eRF1(AAQ) (3JAI, 3.83 \\AA)", "YxCxxxF C127 -- mRNA G2/A3 \\& rabbit 18S A1825", "G2: 3.25 \\AA; A3: 3.31 \\AA; A1825: 2.57 \\AA", "Direct stop-codon position-2/3 readout"),
+        ("UGA-bound rabbit 80S--human eRF1(AAQ) (3JAI, 3.83 \\AA)", "YxCxxxF H132 -- Y96 / L126 / S36", "Y96 H-bond: 2.52 \\AA; L126: 3.32 \\AA; S36: 3.42 \\AA", "Homologous to \\textit{Tardisphaera} V129$\\to$Y"),
+        ("UGA-bound rabbit 80S--human eRF1(AAQ) (3JAI, 3.83 \\AA)", "TASNIKS S60 turn \\& U1 H-bond cage", "S60 N--T58 O: 2.70 \\AA; S60 C--I62 N: 3.46 \\AA; S60--L72 CD1: 3.78 \\AA; K63 NZ--U1 O4: 2.66 \\AA; I62 N--U1 O2: 2.70 \\AA; N61 ND2--U1 O4$'$: 2.63 \\AA", "Homologous to \\textit{Tardisphaera} S60$\\to$N/G"),
         ("SRI-41315 rabbit 80S--human eRF1 (8SCB, 2.50 \\AA)", "Glue back-pocket vs.\\ GTS--YxCxxxF cleft", "L37/I38/L124/Y125: 3.07--3.52 \\AA; R47: 2.94 \\AA; 6.84 \\AA\\ to L126; 7.73 \\AA\\ to I35", "Preclinical eRF1-degrader glue pocket immediately adjacent"),
     ]
     t3b_lines = "\n".join(f"{a} & {b} & {c} & {d} \\\\" for a, b, c, d in t3b_rows)
@@ -230,7 +230,7 @@ def build_supplement_tex():
         m11 = r["mh_plus_table11_Da"]
         if "Glu-C:" in m4:
             pep_tex = (
-                r"{\tiny\texttt{Glu-C (E96--E129, 1 mc @ E101--P102):} "
+                r"{\tiny\texttt{Glu-C (I97--E129, 1 mc @ E101--P102):} "
                 r"\texttt{IFVLEPPKPVPFYLYRCDSRFYLDPLLASLSDE} (full) vs.\ "
                 r"\texttt{IFVLEPPKPVPFYLY} (1--111); "
                 r"\texttt{Tryp (0 mc):} \texttt{TEIFVLEPPKPVPFYLY}}"
