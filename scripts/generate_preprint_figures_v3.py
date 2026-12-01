@@ -674,7 +674,7 @@ axA.annotate("F34: 1/215 GxGTx\nF34+N/G60: 1/463\n(f__UBA168 only)", xy=(f_idx, 
              arrowprops=dict(arrowstyle="->", color=C_TERRA, lw=0.9, connectionstyle="arc3,rad=-0.18"))
 
 axA.set_xticks(x_a); axA.set_xticklabels([f"{k}34" for k in aa_lbls], fontsize=7.2)
-axA.set_ylim(0, max(aa_vals)*1.20); axA.set_ylabel(f"Archaeal families (n = {n_gts})")
+axA.set_ylim(0, max(aa_vals)*1.20); axA.set_ylabel(f"Archaeal genomes (n = {n_gts})")
 axA.set_title("GTS loop position 34")
 panel_label(axA, "A", x=-0.20, y=1.10)
 
@@ -744,7 +744,7 @@ axC.annotate("G60 (16/452)", xy=(nk_lbls.index("G"), 32), xytext=(nk_lbls.index(
              arrowprops=dict(arrowstyle="->", color=C_PLUM, lw=0.85))
 
 axC.set_xticks(x_n); axC.set_xticklabels([f"{k}60" for k in nk_lbls], fontsize=6.3)
-axC.set_ylim(0, max(nk_vals)*1.22); axC.set_ylabel(f"Archaeal families (n = {n_nik})")
+axC.set_ylim(0, max(nk_vals)*1.22); axC.set_ylabel(f"Archaeal genomes (n = {n_nik})")
 axC.set_title("TASNIKS position 60")
 panel_label(axC, "C", x=-0.20, y=1.10)
 
