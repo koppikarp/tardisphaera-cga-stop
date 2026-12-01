@@ -53,9 +53,10 @@ Summary of Change from Standard Archaeal Code (NCBI transl_table=11):
 3. Mandatory Locus-Specific Exception (/transl_except)
 --------------------------------------------------------------------------------
 Every f__UBA168 genome (13/13) retains a single conserved internal CGA codon
-inside the single-copy peptide chain release factor gene aRF1 at the invariant
-Arg123 (3AGK numbering; Arg112 in MP-3918T PQ610_04475; L126 in human eRF1)
-position of the conserved Y-[CGA]-CDS motif (391-401 aa protein; 0/19 sister
+inside the single-copy peptide chain release factor gene aRF1 at Arg123
+(invariant Arg across o__Marsarchaeales, 32/32; 76.6% Arg across 432 archaeal
+families; 3AGK numbering; Arg112 in MP-3918T PQ610_04475; L126 in human eRF1)
+within the conserved Y-[CGA]-CDS motif (391-401 aa protein; 0/19 sister
 f__Marsarchaeaceae genomes use CGA at this site, Fisher exact P = 2.9e-9).
 
 Under this 4-stop code, aRF1 MUST be annotated with an explicit INSDC

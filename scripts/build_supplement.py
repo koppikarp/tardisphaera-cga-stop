@@ -57,7 +57,16 @@ def build_supplement_tex():
     t1_lines = []
     for rank, r in enumerate(top25, 1):
         sc = float(r["s2stop_score"])
+        m_win = re.search(r"win=(\d+)/(\d+)", r["s2stop_desc"])
+        win_str = f"{m_win.group(1)}/{m_win.group(2)}" if m_win else "--"
+        tn, tt = int(r["term_n"]), int(r["term_tot"])
+        in_, it = int(r["int_n"]), int(r["int_tot"])
+        ir = max(in_ / it, 1e-5) if it > 0 else 1e-5
+        exact_enr = (tn / tt) / ir if (tt >= 15 and tn >= 4) else 0.0
+        is_win = abs(exact_enr - sc) > 0.05
         sc_str = f"{sc:,.1f}$\\times$" if sc >= 100 else f"{sc:.2f}$\\times$"
+        if is_win:
+            sc_str += "$^{\\mathrm{w}}$"
         acc = esc(r["ncbi_acc"])
         if r["ncbi_acc"] == "GCA_050886295.1":
             acc = r"\textbf{" + acc + "}"
@@ -65,7 +74,7 @@ def build_supplement_tex():
         t1_lines.append(
             f"{rank} & {acc} & {esc(r['domain'])} & {float(r['gc']):.1f} & "
             f"{float(r['comp']):.1f} & {esc(r['codon'])} & {r['term_n']}/{r['term_tot']} & "
-            f"{r['int_n']}/{int(r['int_tot']):,} & {sc_str} & {esc(short_tax(r['taxonomy']))} \\\\"
+            f"{win_str} & {r['int_n']}/{int(r['int_tot']):,} & {sc_str} & {esc(short_tax(r['taxonomy']))} \\\\"
         )
 
     # --- Table S2: All 32 high-quality o__Marsarchaeales genomes ---
@@ -137,11 +146,11 @@ def build_supplement_tex():
     d3 = arf["dists_3agk"]
     t3b_rows = [
         ("Apo \\textit{A.\\ pernix} aRF1 (3AGK, 2.10 \\AA)", "GTS L34 -- YxCxxxF R123 / F128 / I129", f"Min heavy: {d3['L34_R123_min']:.2f} / {d3['L34_F128_min']:.2f} / {d3['L34_I129_min']:.2f} \\AA", "Direct inter-loop hydrophobic packing"),
-        ("UGA-bound human 80S--eRF1 (3JAI, 3.65 \\AA)", "GTS M34/I35 -- YxCxxxF L126/C127/F131", "M34--L126: 3.12 \\AA; I35--C127: 3.12 \\AA; M34--F131: 3.30 \\AA", "Homologous to \\textit{Tardisphaera} L34$\\to$F, I35$\\to$V"),
-        ("UGA-bound human 80S--eRF1 (3JAI, 3.65 \\AA)", "YxCxxxF C127 -- mRNA G2/A3 \\& 18S A1825", "G2: 3.25 \\AA; A3: 3.31 \\AA; A1825: 2.57 \\AA", "Direct stop-codon position-2/3 readout"),
-        ("UGA-bound human 80S--eRF1 (3JAI, 3.65 \\AA)", "YxCxxxF H132 -- Y96 / L126 / S36", "Y96 H-bond: 2.52 \\AA; L126: 3.32 \\AA; S36: 3.42 \\AA", "Homologous to \\textit{Tardisphaera} V129$\\to$Y"),
-        ("UGA-bound human 80S--eRF1 (3JAI, 3.65 \\AA)", "TASNIKS S60 turn \\& U1 H-bond cage", "S60 N--T58 O: 2.70 \\AA; S60--L72: 3.78 \\AA; K63--U1 O4: 2.66 \\AA", "Homologous to \\textit{Tardisphaera} S60$\\to$N/G"),
-        ("SRI-41315 human 80S--eRF1 (8SCB, 2.50 \\AA)", "Drug back-pocket vs.\\ GTS--YxCxxxF cleft", "L37/I38/L124/Y125: 3.07--3.52 \\AA; 6.84 \\AA\\ to L126; 7.73 \\AA\\ to I35", "Allosteric readthrough glue pocket immediately adjacent"),
+        ("UGA-bound rabbit 80S--human eRF1(AAQ) (3JAI, 3.65 \\AA)", "GTS M34/I35 -- YxCxxxF L126/C127/F131", "M34--L126: 3.12 \\AA; I35--C127: 3.12 \\AA; M34--F131: 3.30 \\AA; I35--L126: 3.33 \\AA; M34--C127: 3.66 \\AA", "Homologous to \\textit{Tardisphaera} L34$\\to$F, I35$\\to$V"),
+        ("UGA-bound rabbit 80S--human eRF1(AAQ) (3JAI, 3.65 \\AA)", "YxCxxxF C127 -- mRNA G2/A3 \\& rabbit 18S A1825", "G2: 3.25 \\AA; A3: 3.31 \\AA; A1825: 2.57 \\AA", "Direct stop-codon position-2/3 readout"),
+        ("UGA-bound rabbit 80S--human eRF1(AAQ) (3JAI, 3.65 \\AA)", "YxCxxxF H132 -- Y96 / L126 / S36", "Y96 H-bond: 2.52 \\AA; L126: 3.32 \\AA; S36: 3.42 \\AA", "Homologous to \\textit{Tardisphaera} V129$\\to$Y"),
+        ("UGA-bound rabbit 80S--human eRF1(AAQ) (3JAI, 3.65 \\AA)", "TASNIKS S60 turn \\& U1 H-bond cage", "S60 N--T58 O: 2.70 \\AA; S60 C--I62 N: 3.46 \\AA; S60--L72 CD1: 3.78 \\AA; K63 NZ--U1 O4: 2.66 \\AA; I62 N--U1 O2: 2.70 \\AA; N61 ND2--U1 O4$'$: 2.63 \\AA", "Homologous to \\textit{Tardisphaera} S60$\\to$N/G"),
+        ("SRI-41315 rabbit 80S--human eRF1 (8SCB, 2.50 \\AA)", "Glue back-pocket vs.\\ GTS--YxCxxxF cleft", "L37/I38/L124/Y125: 3.07--3.52 \\AA; R47: 2.94 \\AA; 6.84 \\AA\\ to L126; 7.73 \\AA\\ to I35", "Preclinical eRF1-degrader glue pocket immediately adjacent"),
     ]
     t3b_lines = "\n".join(f"{a} & {b} & {c} & {d} \\\\" for a, b, c, d in t3b_rows)
 
@@ -217,20 +226,30 @@ def build_supplement_tex():
         }.get(r["target_type"], r["target_type"])
         prot = "Glu-C / Tryp. (sep.)" if "Parallel" in r["protease"] else r["protease"]
         pep = r["diagnostic_4stop_peptide"]
-        if len(pep) > 46:
-            pep = pep[:43] + "..."
         m4 = r["mh_plus_4stop_Da"]
         m11 = r["mh_plus_table11_Da"]
         if "Glu-C:" in m4:
-            m4 = "Glu-C: 3358.68 / 1220.67; Tryp: 2052.11"
+            pep_tex = (
+                r"{\tiny\texttt{Glu-C (E96--E129, 1 mc @ E101--P102):} "
+                r"\texttt{IFVLEPPKPVPFYLYRCDSRFYLDPLLASLSDE} (full) vs.\ "
+                r"\texttt{IFVLEPPKPVPFYLY} (1--111); "
+                r"\texttt{Tryp (0 mc):} \texttt{TEIFVLEPPKPVPFYLY}}"
+            )
+            m4 = "Glu-C: 3960.03 / 1822.02 (minor E101: 3358.68 / 1220.67); Tryp: 2052.11"
             m11 = "Tryp R112: 2208.21"
+            t6_lines.append(
+                f"\\texttt{{{esc(r['locus_tag'])}}} & {esc(tt)} & {esc(r['product'])} & {esc(prot)} & "
+                f"{pep_tex} & {esc(m4)} & {esc(m11)} \\\\"
+            )
         else:
+            if len(pep) > 46:
+                pep = pep[:43] + "..."
             m4 = f"{float(m4):.2f}"
             m11 = f"{float(m11):.2f}"
-        t6_lines.append(
-            f"\\texttt{{{esc(r['locus_tag'])}}} & {esc(tt)} & {esc(r['product'])} & {esc(prot)} & "
-            f"\\texttt{{\\tiny {esc(pep)}}} & {esc(m4)} & {esc(m11)} \\\\"
-        )
+            t6_lines.append(
+                f"\\texttt{{{esc(r['locus_tag'])}}} & {esc(tt)} & {esc(r['product'])} & {esc(prot)} & "
+                f"\\texttt{{\\tiny {esc(pep)}}} & {esc(m4)} & {esc(m11)} \\\\"
+            )
 
     # --- Note S1: Formal genetic code specification (sections 1-3 verbatim) ---
     gc_raw = (REANN / "tardisphaera_genetic_code_table.txt").read_text()
@@ -295,7 +314,7 @@ Repository, four-stop genome re-annotations (GFF3/FAA/FFN), and source datasets:
 \begin{{itemize}}
   \item \textbf{{Supplementary Table S1:}} Top 25 prokaryotic genomes from the 2,339-genome GTDB R232 alignment-based sense-to-stop scan (\texttt{{all\_2339\_s2stop.tsv}}).
   \item \textbf{{Supplementary Table S2:}} Complete per-genome census of all 32 high-quality \texttt{{o\_\_Marsarchaeales}} genomes (13 \texttt{{f\_\_UBA168}} vs.\ 19 sister \texttt{{f\_\_Marsarchaeaceae}}; \texttt{{marsarchaeales\_32.tsv}}).
-  \item \textbf{{Supplementary Table S3:}} Archaea-wide aRF1 decoding-loop survey across 463 archaeal families (\texttt{{arf1\_archaea\_summary.json}}) and 3D atomic distances across \spname{{A.\ pernix}} \texttt{{3AGK}} and human 80S--eRF1 (\texttt{{3JAI}}, \texttt{{8SCB}}).
+  \item \textbf{{Supplementary Table S3:}} Archaea-wide aRF1 decoding-loop survey across 463 archaeal families (\texttt{{arf1\_archaea\_summary.json}}) and 3D atomic distances across \spname{{A.\ pernix}} \texttt{{3AGK}} and rabbit 80S--human eRF1 (\texttt{{3JAI}}, \texttt{{8SCB}}).
   \item \textbf{{Supplementary Table S4:}} Per-genome aRF1 240-aa core synonymous divergence ($p_{{\text{{cod}}}}$, $p_{{4D}}$, $d_{{4D}}$) versus locked R123 CGA and pangenome-wide internal CGA counts (\texttt{{autoreg\_proof.json}}).
   \item \textbf{{Supplementary Table S5:}} Complete catalog of all 17 split chimeric two-gene fusions (34 restored genes) and all 35 rescued ``missing C-terminus'' pseudogenes across both cultured \spname{{Tardisphaera}} type strains (\texttt{{reannotation\_summary.json}}; full 275- and 299-locus PGAP changelogs [286 and 305 rows] archived in \texttt{{preprint/reannotation/}}).
   \item \textbf{{Supplementary Table S6:}} Complete turnkey LC--MS/MS proteomics target catalog across all 18 prioritized loci in \spname{{T.\ miroshnichenkoae}} MP-3918$^{{\mathrm{{T}}}}$ (\texttt{{wetlab\_lcms\_targets.tsv}}).
@@ -305,16 +324,16 @@ Repository, four-stop genome re-annotations (GFF3/FAA/FFN), and source datasets:
 
 \newpage
 \section*{{Supplementary Table S1: Top 25 Hits in the 2,339-Genome GTDB R232 Sense-to-Stop Scan}}
-\noindent{{\footnotesize Ranked by peak exact C-terminal sense-codon enrichment over internal coding usage across 1,843 bacterial (1,820 orders) and 496 archaeal (494 families) high-quality genomes (CheckM completeness $\ge 85\%$, contamination $\le 5\%$; full 2,339-row table archived in \texttt{{preprint/data/all\_2339\_s2stop.tsv}}).\par}}
+\noindent{{\footnotesize\sloppy Ranked by peak C-terminal sense-codon enrichment $\max(\text{{enr}}_{{\text{{exact}}}}, \text{{enr}}_{{\text{{win}}}})$ over internal coding usage across 1,843 bacterial (1,820 orders) and 496 archaeal (494 families) high-quality genomes (GTDB R232 CheckM2 completeness $\ge 85\%$, contamination $\le 5\%$, falling back to CheckM1 where CheckM2 is unavailable; full 2,339-row table in \texttt{{preprint/data/\allowbreak all\_2339\_s2stop.tsv}}). Only internally depleted codons ($<0.4\%$ internal rate) are scored, with $\text{{enr}}_{{\text{{exact}}}} = (\text{{Exact Term.}})/\max(\text{{Internal}}, 10^{{-5}})$ requiring $\ge 4$ exact hits and $\text{{enr}}_{{\text{{win}}}} = (\text{{Win.\ Term.}})/\max(\text{{Internal}}, 10^{{-5}})$ over the 5-codon downstream window (0--+12 nt past aligned ends lacking a canonical stop) requiring $\ge 6$ hits. Superscript $^{{\mathrm{{w}}}}$ marks the 8 background rows where $\text{{enr}}_{{\text{{win}}}} > \text{{enr}}_{{\text{{exact}}}}$.\par}}
 \vspace{{3pt}}
-{{\scriptsize\setlength{{\tabcolsep}}{{3.2pt}}\renewcommand{{\arraystretch}}{{1.10}}
-\begin{{longtable}}{{@{{}}rllrrllrr>{{\raggedright\arraybackslash}}p{{4.3cm}}@{{}}}}
+{{\scriptsize\setlength{{\tabcolsep}}{{2.4pt}}\renewcommand{{\arraystretch}}{{1.10}}
+\begin{{longtable}}{{@{{}}rllrrlllrr>{{\raggedright\arraybackslash}}p{{3.9cm}}@{{}}}}
 \toprule
-\textbf{{Rank}} & \textbf{{Assembly}} & \textbf{{Domain}} & \textbf{{GC\%}} & \textbf{{Comp.}} & \textbf{{Codon}} & \textbf{{Exact Term.}} & \textbf{{Internal}} & \textbf{{Enrich.}} & \textbf{{GTDB R232 Taxonomy}} \\
+\textbf{{Rank}} & \textbf{{Assembly}} & \textbf{{Domain}} & \textbf{{GC\%}} & \textbf{{CM2\%}} & \textbf{{Codon}} & \textbf{{Exact Term.}} & \textbf{{Win.\ Term.}} & \textbf{{Internal}} & \textbf{{Peak Enrich.}} & \textbf{{GTDB R232 Taxonomy}} \\
 \midrule
 \endfirsthead
 \toprule
-\textbf{{Rank}} & \textbf{{Assembly}} & \textbf{{Domain}} & \textbf{{GC\%}} & \textbf{{Comp.}} & \textbf{{Codon}} & \textbf{{Exact Term.}} & \textbf{{Internal}} & \textbf{{Enrich.}} & \textbf{{GTDB R232 Taxonomy}} \\
+\textbf{{Rank}} & \textbf{{Assembly}} & \textbf{{Domain}} & \textbf{{GC\%}} & \textbf{{CM2\%}} & \textbf{{Codon}} & \textbf{{Exact Term.}} & \textbf{{Win.\ Term.}} & \textbf{{Internal}} & \textbf{{Peak Enrich.}} & \textbf{{GTDB R232 Taxonomy}} \\
 \midrule
 \endhead
 \bottomrule
@@ -325,16 +344,16 @@ Repository, four-stop genome re-annotations (GFF3/FAA/FFN), and source datasets:
 
 \newpage
 \section*{{Supplementary Table S2: Complete Census of All 32 High-Quality \texttt{{o\_\_Marsarchaeales}} Genomes}}
-\noindent{{\footnotesize All 13 \texttt{{f\_\_UBA168}} (\spname{{Tardisphaeraceae}}, 7 GTDB species, 7 BioProjects) and all 19 sister \texttt{{f\_\_Marsarchaeaceae}} genomes (7 GTDB species, 4 genera, 5 BioProjects; completeness $\ge 79.8\%$). C-term CGA gives conserved Swiss-Prot C-terminal usage ($\pm 2$ codons, matching main Table~1 and Fig.~2C) alongside peak exact C-terminal enrichment. Loops list \texttt{{GTS/TASNIKS/YxCxxxF}}.\par}}
+\noindent{{\footnotesize All 13 \texttt{{f\_\_UBA168}} (\spname{{Tardisphaeraceae}}, 7 GTDB species, 7 BioProjects) and all 19 sister \texttt{{f\_\_Marsarchaeaceae}} genomes (7 GTDB species, 4 genera, 5 BioProjects; GTDB R232 CheckM1 completeness $\ge 79.8\%$; note that \texttt{{GCA\_050886295.1}} is 92.1\% by CheckM1 here vs.\ 90.7\% by CheckM2 in Table~S1). C-term CGA gives conserved Swiss-Prot C-terminal usage ($\pm 2$ codons, matching main Table~1 and Fig.~2C) alongside peak C-terminal enrichment ($\le 1\times$ denotes scan score 0 / no enrichment above internal sense usage). Loops list \texttt{{GTS/TASNIKS/YxCxxxF}}.\par}}
 \vspace{{3pt}}
 {{\tiny\setlength{{\tabcolsep}}{{2.2pt}}\renewcommand{{\arraystretch}}{{1.12}}
 \begin{{longtable}}{{@{{}}llllrrrlrlll@{{}}}}
 \toprule
-\textbf{{Assembly}} & \textbf{{Family}} & \textbf{{GTDB Species / Strain}} & \textbf{{BioProject}} & \textbf{{Comp.}} & \textbf{{GC\%}} & \textbf{{Int.\ CGA}} & \textbf{{C-term CGA}} & \textbf{{Enrich.}} & \textbf{{aRF1 Loops (GTS/NIKS/YxC)}} & \textbf{{R123}} & \textbf{{tRNA37}} \\
+\textbf{{Assembly}} & \textbf{{Family}} & \textbf{{GTDB Species / Strain}} & \textbf{{BioProject}} & \textbf{{CM1\%}} & \textbf{{GC\%}} & \textbf{{Int.\ CGA}} & \textbf{{C-term CGA}} & \textbf{{Enrich.}} & \textbf{{aRF1 Loops (GTS/NIKS/YxC)}} & \textbf{{R123}} & \textbf{{tRNA37}} \\
 \midrule
 \endfirsthead
 \toprule
-\textbf{{Assembly}} & \textbf{{Family}} & \textbf{{GTDB Species / Strain}} & \textbf{{BioProject}} & \textbf{{Comp.}} & \textbf{{GC\%}} & \textbf{{Int.\ CGA}} & \textbf{{C-term CGA}} & \textbf{{Enrich.}} & \textbf{{aRF1 Loops (GTS/NIKS/YxC)}} & \textbf{{R123}} & \textbf{{tRNA37}} \\
+\textbf{{Assembly}} & \textbf{{Family}} & \textbf{{GTDB Species / Strain}} & \textbf{{BioProject}} & \textbf{{CM1\%}} & \textbf{{GC\%}} & \textbf{{Int.\ CGA}} & \textbf{{C-term CGA}} & \textbf{{Enrich.}} & \textbf{{aRF1 Loops (GTS/NIKS/YxC)}} & \textbf{{R123}} & \textbf{{tRNA37}} \\
 \midrule
 \endhead
 \bottomrule
@@ -342,6 +361,8 @@ Repository, four-stop genome re-annotations (GFF3/FAA/FFN), and source datasets:
 {chr(10).join(t2_lines)}
 \end{{longtable}}
 }}
+\vspace{{2pt}}
+\noindent{{\scriptsize\sloppy\textbf{{Reference locus coordinates and sequence motifs:}} \spname{{T.\ miroshnichenkoae}} \texttt{{CP117708.1}} (1,429,880 bp): \textit{{trpB}} (\texttt{{PQ610\_01040}}, 231,411--232,655 bp, frame $+3$, 70.9\% id to \texttt{{TRPB1\_SACS2}}, ending \texttt{{...GAG GGG ATC ACG CGA}}) overlaps \textit{{trpA}} (\texttt{{PQ610\_01045}}, 232,655--233,395 bp, frame $+2$) at position 232,655 (\texttt{{CGATG}}); \textit{{rpl7ae}}--\textit{{rps28e}}--\textit{{rpl24e}} at \texttt{{CP117708.1}}:952,763--953,570 vs.\ \texttt{{GCA\_049966815.1}} \texttt{{JBMFTX010000001.1}}:146,563--147,359 (Table-11 readthrough $+249$ bp / 83 codons, overlapping 228 bp through \textit{{rps28e}}); single-copy aRF1 (\texttt{{PQ610\_04475}}, 838,322--839,497 bp, 391 aa, DIAMOND $E = 1.1 \times 10^{{-93}}$); intact tRNA-Arg(GCG) (\texttt{{PQ610\_04495}}, 841,359--841,448 bp). Downstream $+4$ base counts after conserved CGA stops: \texttt{{CP117708.1}} A: 11, C: 8, G: 12, T: 15 (UGA: A: 35, C: 22, G: 47, T: 31); \texttt{{GCA\_049966815.1}} A: 20, C: 7, G: 32, T: 15. Conserved tRNA-Arg(UCG) motifs in \texttt{{f\_\_UBA168}}: anticodon loop \texttt{{CTTCGG}} $\to$ \texttt{{CTTCGA}} (10/11), D-loop \texttt{{GCCTGGAT}} $\to$ \texttt{{TTATGGAT}}; 74-nt \texttt{{GCA\_049966815.1}} copy carries variable loop \texttt{{TCAA}} and D-loop \texttt{{AACACGG}} (vs.\ 77 nt in other un-introned assemblies; 96-nt intronic copy in \texttt{{GCA\_049967155.1}}).\par}}
 
 \newpage
 \section*{{Supplementary Table S3: Archaea-Wide aRF1 Decoding-Loop Census and 3D Structural Distances}}
@@ -360,7 +381,7 @@ Repository, four-stop genome re-annotations (GFF3/FAA/FFN), and source datasets:
 }}
 
 \vspace{{8pt}}
-\noindent{{\footnotesize\textbf{{Table S3b.}} Exact inter-loop and decoding-cleft heavy-atom distances measured in apo \spname{{A.\ pernix}} aRF1 (PDB \texttt{{3AGK}}), UGA-bound human 80S--eRF1 (PDB \texttt{{3JAI}}), and SRI-41315-bound human 80S--eRF1 (PDB \texttt{{8SCB}}). Backbone C$\alpha$ superposition of all three loops between \texttt{{3AGK}} and \texttt{{3JAI}} agrees to 0.30--1.88 \AA; \spname{{T.\ miroshnichenkoae}} aRF1 shares 48.1\% Domain-1 identity (62/129) with human eRF1.\par}}
+\noindent{{\footnotesize\textbf{{Table S3b.}} Exact inter-loop and decoding-cleft heavy-atom distances measured in apo \spname{{A.\ pernix}} aRF1 (PDB \texttt{{3AGK}}), UGA-bound rabbit (\spname{{Oryctolagus cuniculus}}) 80S--human eRF1(AAQ) (PDB \texttt{{3JAI}}), and SRI-41315-bound rabbit 80S--human eRF1 (PDB \texttt{{8SCB}}). Backbone C$\alpha$ superposition of all three loops between \texttt{{3AGK}} and \texttt{{3JAI}} agrees to 0.30--1.88 \AA; \spname{{T.\ miroshnichenkoae}} aRF1 shares 48.1\% Domain-1 identity (62/129) with human eRF1. Residue-numbering correspondence between \texttt{{3AGK}} and \spname{{T.\ miroshnichenkoae}} \texttt{{PQ610\_04475}}: GTS 29--36 = 13--20 (F34 = F18), TASNIKS 58--65 = 42--49 (N60 = N44), YxCxxxF 122--129 = 111--118 (R123 = R112, Y129 = Y118), and catalytic GGQ = 169--171 (human 183--185).\par}}
 \vspace{{3pt}}
 {{\scriptsize\setlength{{\tabcolsep}}{{3.5pt}}\renewcommand{{\arraystretch}}{{1.15}}
 \begin{{longtable}}{{@{{}}>{{\raggedright\arraybackslash}}p{{3.8cm}}>{{\raggedright\arraybackslash}}p{{3.7cm}}>{{\raggedright\arraybackslash}}p{{4.9cm}}>{{\raggedright\arraybackslash}}p{{4.2cm}}@{{}}}}
@@ -447,7 +468,7 @@ Repository, four-stop genome re-annotations (GFF3/FAA/FFN), and source datasets:
 
 \newpage
 \section*{{Supplementary Table S6: Prioritized LC--MS/MS Proteomics Targets in \textit{{T.\ miroshnichenkoae}}}}
-\noindent{{\footnotesize Complete catalog of all 18 prioritized wet-lab proteomics loci in axenic \spname{{T.\ miroshnichenkoae}} MP-3918$^{{\mathrm{{T}}}}$ (\texttt{{preprint/reannotation/wetlab\_lcms\_targets.tsv}}): 17 strictly non-tryptic ($\ge 6$-aa, non-K/R C-terminal) CGA-terminated peptides that gain a $+156.10$ Da arginine shift (or readthrough extension) under Table 11, plus parallel single-protease Glu-C (pH 7.8) and trypsin digests discriminating full-length Arg112 (3AGK R123) readthrough from 1--111 aa self-termination in single-copy aRF1 (\texttt{{PQ610\_04475}}; carbamidomethyl-Cys $+57.02$ Da).\par}}
+\noindent{{\footnotesize Complete catalog of all 18 prioritized wet-lab proteomics loci in axenic \spname{{T.\ miroshnichenkoae}} MP-3918$^{{\mathrm{{T}}}}$ (\texttt{{preprint/reannotation/wetlab\_lcms\_targets.tsv}}): 17 strictly non-tryptic ($\ge 6$-aa, non-K/R C-terminal) CGA-terminated peptides that gain a $+156.10$ Da arginine shift (or readthrough extension) under Table 11, plus parallel single-protease Glu-C (NH$_4$HCO$_3$ pH 7.8) and trypsin digests discriminating full-length Arg112 (3AGK R123) readthrough from 1--111 aa self-termination in single-copy aRF1 (\texttt{{PQ610\_04475}}; carbamidomethyl-Cys $+57.02$ Da). Because Glu-C cleavage at the E101--P102 (Glu--Pro) bond before the tandem diproline (\texttt{{VLE|PPK}}) is strongly inhibited, the primary Glu-C products cleave upstream at E96--I97 (1 missed cleavage at E101--P102: 33-aa 3960.03 Da full-length vs.\ 15-aa 1822.02 Da truncated; minor partial E101-cleaved species: 28-aa 3358.68 Da vs.\ 10-aa 1220.67 Da), while the separate trypsin-only digest (K104--P105 resistant, 0 mc) independently resolves 1--111 aa (2052.11 Da) vs.\ R112-cleaved readthrough (2208.21 Da).\par}}
 \vspace{{3pt}}
 {{\scriptsize\setlength{{\tabcolsep}}{{2.6pt}}\renewcommand{{\arraystretch}}{{1.12}}
 \begin{{longtable}}{{@{{}}ll>{{\raggedright\arraybackslash}}p{{3.3cm}}l>{{\raggedright\arraybackslash}}p{{4.5cm}}>{{\raggedright\arraybackslash}}p{{2.0cm}}>{{\raggedright\arraybackslash}}p{{1.9cm}}@{{}}}}

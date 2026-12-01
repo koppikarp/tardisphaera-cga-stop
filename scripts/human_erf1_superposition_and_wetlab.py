@@ -231,7 +231,7 @@ with gzip.open(f"{ROOT}/data/8SCB.cif.gz", "rt") as f:
             if p[idx[0]] == "HETATM" and p[idx[2]] == "ZVM":
                 zvm_atoms.append((p[idx[1]], np.array([float(p[idx[3]]), float(p[idx[4]]), float(p[idx[5]])])))
 
-print("\n=== DISTANCE FROM HOMOLOGOUS TARDISPHAERA SITES IN HUMAN eRF1 TO CLINICAL DRUG SRI-41315 (8SCB, 2.5 A) ===")
+print("\n=== DISTANCE FROM HOMOLOGOUS TARDISPHAERA SITES IN HUMAN eRF1 TO PRECLINICAL GLUE SRI-41315 (8SCB, rabbit 80S--human eRF1, 2.5 A) ===")
 for r_hu, desc in [(34, "GTS L34->F (Hu M34)"), (35, "GTS I35->V (Hu I35)"), (60, "TASNIKS S->N/G (Hu S60)"), (65, "TASNIKS K->R (Hu R65)"), (126, "YxC R[CGA] (Hu L126)"), (131, "YxC F (Hu F131)"), (132, "YxC V->Y (Hu H132)")]:
     d, a1, a2 = min_pair(h8_atms[r_hu], zvm_atoms)
     print(f"  {desc:25s} -- SRI-41315 (ZVM): {d:.2f} A ({a1} -- {a2})")
@@ -329,24 +329,31 @@ for s0, e0, pseq in tpeps:
 trunc_seq = arf_seq[:r123_idx]
 trunc_cterm, trunc_mc = tryptic_cterm_pep(trunc_seq)
 print(f"    TRUNCATED aRF1 (1-{r123_idx} aa, terminated at R123 CGA) Trypsin-only C-term ({trunc_mc} mc): {trunc_cterm}  [M+H]+ = {mh_plus(trunc_cterm):.4f} Da")
-# Separate parallel Glu-C-only digest (NH4HCO3 pH 7.8, E-only cleavage) spans YRCDSRFY intact (0 mc)
-e_cuts = [0] + [i+1 for i in range(len(arf_seq)-1) if arf_seq[i] == "E"] + [len(arf_seq)]
-for i in range(len(e_cuts)-1):
-    if e_cuts[i] <= r123_idx < e_cuts[i+1]:
-        ep = arf_seq[e_cuts[i]:e_cuts[i+1]]
-        print(f"    Full-length Glu-C-only peptide spanning R112 INTACT (aa {e_cuts[i]+1}-{e_cuts[i+1]}, 0 mc): {ep}  [M+H]+ = {mh_plus(ep):.4f} Da")
-        ep_tr = ep[:r123_idx - e_cuts[i]]
-        print(f"    TRUNCATED Glu-C-only peptide ending at Y111 (aa {e_cuts[i]+1}-{r123_idx}, 0 mc): {ep_tr}  [M+H]+ = {mh_plus(ep_tr):.4f} Da")
+# Separate parallel Glu-C-only digest (NH4HCO3 pH 7.8, E-only cleavage; E-P bonds refractory -> primary cleavage at E96-I97, 1 mc at E101-P102)
+e_cuts_all = [0] + [i+1 for i in range(len(arf_seq)-1) if arf_seq[i] == "E"] + [len(arf_seq)]
+e_cuts_no_ep = [0] + [i+1 for i in range(len(arf_seq)-1) if arf_seq[i] == "E" and arf_seq[i+1] != "P"] + [len(arf_seq)]
+for i in range(len(e_cuts_no_ep)-1):
+    if e_cuts_no_ep[i] <= r123_idx < e_cuts_no_ep[i+1]:
+        ep = arf_seq[e_cuts_no_ep[i]:e_cuts_no_ep[i+1]]
+        ep_tr = ep[:r123_idx - e_cuts_no_ep[i]]
+        print(f"    Primary Glu-C-only full-length peptide (E-P resistant, aa {e_cuts_no_ep[i]+1}-{e_cuts_no_ep[i+1]}, 1 mc @ E101-P102): {ep}  [M+H]+ = {mh_plus(ep):.4f} Da")
+        print(f"    Primary Glu-C-only truncated peptide (aa {e_cuts_no_ep[i]+1}-{r123_idx}, 1 mc @ E101-P102): {ep_tr}  [M+H]+ = {mh_plus(ep_tr):.4f} Da")
+for i in range(len(e_cuts_all)-1):
+    if e_cuts_all[i] <= r123_idx < e_cuts_all[i+1]:
+        ep_minor = arf_seq[e_cuts_all[i]:e_cuts_all[i+1]]
+        ep_minor_tr = ep_minor[:r123_idx - e_cuts_all[i]]
+        print(f"    Minor E101-P102 cleaved full-length (aa {e_cuts_all[i]+1}-{e_cuts_all[i+1]}, 0 mc): {ep_minor}  [M+H]+ = {mh_plus(ep_minor):.4f} Da")
+        print(f"    Minor E101-P102 cleaved truncated (aa {e_cuts_all[i]+1}-{r123_idx}, 0 mc): {ep_minor_tr}  [M+H]+ = {mh_plus(ep_minor_tr):.4f} Da")
 
 out_rows.append({
     "locus_tag": "PQ610_04475", "target_type": "aRF1_R123_readthrough_vs_truncation",
     "product": "peptide chain release factor aRF-1 (R112 = 3AGK R123 = CGA)",
-    "protease": "Parallel single-protease digests (separate tubes): Glu-C (V8, NH4HCO3 pH 7.8, 0 mc) OR Trypsin (0 mc; K104-P105 resistant)",
-    "diagnostic_4stop_peptide": f"Glu-C only -> Full-length R112: {ep} (carbamidomethyl-C +57.0215 Da) vs. Truncated 1-111: {ep_tr} | Separate Trypsin only -> Truncated 1-111: {trunc_cterm}",
-    "mh_plus_4stop_Da": f"Glu-C: {mh_plus(ep):.4f} / {mh_plus(ep_tr):.4f} | Tryp: {mh_plus(trunc_cterm):.4f}",
+    "protease": "Parallel single-protease digests (separate tubes): Glu-C (V8, NH4HCO3 pH 7.8; E101-P102 resistant -> primary cleavage at E96-I97, 1 mc) OR Trypsin (0 mc; K104-P105 resistant)",
+    "diagnostic_4stop_peptide": f"Glu-C only -> Primary full-length R112 (I97-E129): {ep} (carbamidomethyl-C +57.0215 Da) vs. Primary truncated 1-111 (I97-Y111): {ep_tr} [minor E101-cleaved 0 mc: {ep_minor} / {ep_minor_tr}] | Separate Trypsin only -> Truncated 1-111: {trunc_cterm}",
+    "mh_plus_4stop_Da": f"Glu-C: {mh_plus(ep):.4f} / {mh_plus(ep_tr):.4f} (minor E101: {mh_plus(ep_minor):.4f} / {mh_plus(ep_minor_tr):.4f}) | Tryp: {mh_plus(trunc_cterm):.4f}",
     "table11_readthrough_or_alt_peptide": f"Separate Trypsin only -> R112-cleaved readthrough: {trunc_cterm}R (0 mc)",
     "mh_plus_table11_Da": f"{mh_plus(trunc_cterm + 'R'):.4f}",
-    "experimental_signature": "Do NOT mix proteases. Separate Glu-C digest (NH4HCO3 pH 7.8, E-only cleavage) detects intact R112 readthrough (3358.68 Da) vs. self-terminated 1-111 aa (1220.67 Da) with 0 mc; separate Trypsin digest independently detects self-terminated 1-111 aa (2052.11 Da) vs. R112-cleaved readthrough (2208.21 Da) with 0 mc."
+    "experimental_signature": f"Do NOT mix proteases. Separate Glu-C digest (NH4HCO3 pH 7.8, E-only cleavage) is refractory at E101-P102 (before tandem diproline VLE|PPK), so primary cleavage at E96-I97 (1 mc) resolves intact R112 readthrough (33 aa, {mh_plus(ep):.2f} Da) vs. self-terminated 1-111 aa (15 aa, {mh_plus(ep_tr):.2f} Da), with partial E101-P102 cleavage yielding minor 28-aa ({mh_plus(ep_minor):.2f} Da) / 10-aa ({mh_plus(ep_minor_tr):.2f} Da) species; separate Trypsin digest independently detects self-terminated 1-111 aa ({mh_plus(trunc_cterm):.2f} Da) vs. R112-cleaved readthrough ({mh_plus(trunc_cterm + 'R'):.2f} Da) with 0 mc."
 })
 
 for lt in priority_loci:

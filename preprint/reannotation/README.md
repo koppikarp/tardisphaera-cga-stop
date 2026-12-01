@@ -44,7 +44,7 @@ In both genomes, **`CGA` is the second most abundant stop codon** across the com
   - `PQ610_04660`: **Fe–S cluster assembly SufB + SufD** (split at `CGA@460`).
   - `PQ610_05985`: **Diaminopimelate decarboxylase + Arsenical pump-driving ATPase (ArsA)** (36.0% id, 383/396 aa).
   - `PQ610_00495`: Tandem **Lactate racemase** paralogs fused across `CGA@451` (451 aa + 415 aa).
-  - `PRZ02_02510`: **Transketolase N-terminal + C-terminal subunits** (46.6% id, 317/316 aa).
+  - `PRZ02_02510`: **Transketolase N-terminal + C-terminal subunits** (split at `CGA@297`: 297 aa + 317 aa; C-terminal subunit Swiss-Prot hit 46.6% id, 317/316 aa).
 - **Rescued "missing C-terminus" pseudogenes:**
   - Core translation/replication/housekeeping genes: **peptidyl-tRNA hydrolase `pth2`** (`PQ610_03405`, +0 aa to `CGA`), **tryptophan–tRNA ligase `trpS`** (`PQ610_05995`, +1 aa), **translation initiation factor `eIF-5A`** (`PRZ02_04275`, +0 aa), **diphthamide biosynthesis `dph2`** (`PRZ02_04265`), **replication factor C small subunit `rfcS`** (`PQ610_05485`, `PRZ02_06280`), **`gcvH`**, **`ubiX`**, **`dCTP deaminase`**, **`pyruvate synthase`**.
   - Signature saccharolytic CAZymes of *Tardisphaera*: **GH116 glycosyl hydrolase** (`PQ610_00145`), **GH53 glycosyl hydrolase** (`PQ610_00830`), **xylose isomerase** (`PRZ02_02060`), and **D-lyxose/D-mannose sugar isomerase** (`PQ610_05110`, `PRZ02_05390`).
