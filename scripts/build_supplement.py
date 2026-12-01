@@ -101,7 +101,7 @@ def build_supplement_tex():
         if r["ncbi_acc"] == "GCA_050886295.1":
             sp = r"\textit{T.\ miroshnichenkoae} MP-3918$^{\mathrm{T}}$"
         elif r["ncbi_acc"] == "GCA_046635845.1":
-            sp = r"\textit{T.\ saccharovorans} AK-3817$^{\mathrm{T}}$"
+            sp = r"\textit{T.\ saccharovorans} AK-3817$^{\mathrm{T}}$ (sp011055275)"
         else:
             sp = esc(sp)
         sc = float(r["s2stop_score"])
