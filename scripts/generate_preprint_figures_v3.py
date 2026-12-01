@@ -289,22 +289,22 @@ axB.text(8.05, 5.64, "Human eRF1\n48% Domain-1 id", ha="center", va="center", fo
          color=C_INK, linespacing=1.35)
 
 # Bottom-left: GTS
-axB.add_patch(FancyBboxPatch((0.55, 0.72), 4.05, 1.32, boxstyle="round,pad=0.07",
+axB.add_patch(FancyBboxPatch((0.35, 0.72), 3.80, 1.32, boxstyle="round,pad=0.07",
                              fc=C_TERRA_LT, ec=C_TERRA, lw=0.95, zorder=3))
-axB.text(2.58, 1.66, "GTS loop", ha="center", va="center", fontsize=7.0, fontweight="bold", color=C_TERRA)
-axB.text(2.58, 1.12, "L34 $\\rightarrow$ F,  I35 $\\rightarrow$ V", ha="center", va="center", fontsize=6.6, fontweight="bold", color=C_INK)
+axB.text(2.25, 1.66, "GTS loop", ha="center", va="center", fontsize=7.0, fontweight="bold", color=C_TERRA)
+axB.text(2.25, 1.12, "L34 $\\rightarrow$ F,  I35 $\\rightarrow$ V", ha="center", va="center", fontsize=6.6, fontweight="bold", color=C_INK)
 
 # Bottom-right: YxCxxxF
-axB.add_patch(FancyBboxPatch((5.40, 0.72), 4.05, 1.32, boxstyle="round,pad=0.07",
+axB.add_patch(FancyBboxPatch((5.85, 0.72), 3.80, 1.32, boxstyle="round,pad=0.07",
                              fc=C_SAGE_LT, ec=C_SAGE, lw=0.95, zorder=3))
-axB.text(7.42, 1.66, "YxCxxxF loop", ha="center", va="center", fontsize=7.0, fontweight="bold", color=C_SAGE)
-axB.text(7.42, 1.12, "V129 $\\rightarrow$ Y", ha="center", va="center", fontsize=6.6, fontweight="bold", color=C_INK)
+axB.text(7.75, 1.66, "YxCxxxF loop", ha="center", va="center", fontsize=7.0, fontweight="bold", color=C_SAGE)
+axB.text(7.75, 1.12, "V129 $\\rightarrow$ Y", ha="center", va="center", fontsize=6.6, fontweight="bold", color=C_INK)
 
 # Direct packing & codon contact arrows
-axB.annotate("", xy=(5.34, 1.38), xytext=(4.66, 1.38), arrowprops=dict(arrowstyle="<->", color=C_INK, lw=1.15))
+axB.annotate("", xy=(5.68, 1.38), xytext=(4.32, 1.38), arrowprops=dict(arrowstyle="<->", color=C_INK, lw=1.15, mutation_scale=10))
 axB.text(5.00, 2.38, "3.1–3.8 Å", ha="center", va="center", fontsize=6.2, fontweight="bold", color=C_INK)
-axB.annotate("", xy=(5.10, 3.04), xytext=(6.65, 2.10), arrowprops=dict(arrowstyle="->", color=C_SAGE, lw=0.9))
-axB.annotate("", xy=(7.10, 3.04), xytext=(7.40, 2.10), arrowprops=dict(arrowstyle="->", color=C_SAGE, lw=0.9))
+axB.annotate("", xy=(5.10, 3.04), xytext=(6.85, 2.10), arrowprops=dict(arrowstyle="->", color=C_SAGE, lw=0.9))
+axB.annotate("", xy=(7.10, 3.04), xytext=(7.65, 2.10), arrowprops=dict(arrowstyle="->", color=C_SAGE, lw=0.9))
 
 # --- Panel C: Minimalist Proposed aRF1 R123 Homeostatic Clamp ---
 axC = fig.add_subplot(gs[1, 1])
@@ -328,34 +328,32 @@ axC.text(4.70, 5.54, "R123 [CGA]", ha="center", va="center", family="monospace",
 axC.text(7.72, 5.54, "GGQ + C-term", ha="center", va="center", fontsize=6.5, fontweight="bold", color=C_SAGE, zorder=3)
 
 # Two clean branches
-axC.annotate("", xy=(2.60, 4.18), xytext=(4.40, 5.14),
+axC.annotate("", xy=(2.28, 4.18), xytext=(4.40, 5.14),
              arrowprops=dict(arrowstyle="->", color=C_TERRA, lw=1.3, connectionstyle="arc3,rad=0.14"))
-axC.annotate("", xy=(7.40, 4.18), xytext=(5.00, 5.14),
+axC.annotate("", xy=(7.72, 4.18), xytext=(5.00, 5.14),
              arrowprops=dict(arrowstyle="->", color=C_SAGE, lw=1.3, connectionstyle="arc3,rad=-0.14"))
 
 # High [aRF1] card
-axC.add_patch(FancyBboxPatch((0.55, 1.35), 4.10, 2.72, boxstyle="round,pad=0.08",
+axC.add_patch(FancyBboxPatch((0.35, 1.35), 3.85, 2.72, boxstyle="round,pad=0.08",
                              fc=C_TERRA_LT, ec=C_TERRA, lw=0.95, zorder=2))
-axC.text(2.60, 3.64, "High [aRF1]", ha="center", va="center", fontsize=7.2, fontweight="bold", color=C_TERRA)
-axC.add_patch(FancyBboxPatch((1.12, 2.72), 1.65, 0.42, boxstyle="round,pad=0.02", fc=C_TERRA, ec="none", zorder=3))
-axC.text(1.94, 2.93, "Truncated", ha="center", va="center", fontsize=6.0, fontweight="bold", color="white", zorder=4)
-axC.text(2.90, 2.93, "no GGQ", ha="left", va="center", fontsize=5.8, fontweight="bold", color=C_TERRA)
-axC.text(2.60, 1.95, "Self-termination\n$\\rightarrow$ $\\downarrow$ [aRF1]", ha="center", va="center",
+axC.text(2.28, 3.64, "High [aRF1]", ha="center", va="center", fontsize=7.2, fontweight="bold", color=C_TERRA)
+axC.add_patch(FancyBboxPatch((0.78, 2.72), 1.62, 0.42, boxstyle="round,pad=0.02", fc=C_TERRA, ec="none", zorder=3))
+axC.text(1.59, 2.93, "Truncated", ha="center", va="center", fontsize=6.0, fontweight="bold", color="white", zorder=4)
+axC.text(2.54, 2.93, "no GGQ", ha="left", va="center", fontsize=5.8, fontweight="bold", color=C_TERRA)
+axC.text(2.28, 1.95, "Self-termination\n$\\rightarrow$ $\\downarrow$ [aRF1]", ha="center", va="center",
          fontsize=6.6, fontweight="bold", color=C_INK, linespacing=1.35)
 
 # Low [aRF1] card
-axC.add_patch(FancyBboxPatch((5.35, 1.35), 4.10, 2.72, boxstyle="round,pad=0.08",
+axC.add_patch(FancyBboxPatch((5.80, 1.35), 3.85, 2.72, boxstyle="round,pad=0.08",
                              fc=C_SAGE_LT, ec=C_SAGE, lw=0.95, zorder=2))
-axC.text(7.40, 3.64, "Low [aRF1]", ha="center", va="center", fontsize=7.2, fontweight="bold", color=C_SAGE)
-axC.add_patch(FancyBboxPatch((5.85, 2.72), 3.10, 0.42, boxstyle="round,pad=0.02", fc=C_SAGE, ec="none", zorder=3))
-axC.text(7.40, 2.93, "Full-length (+GGQ)", ha="center", va="center", fontsize=6.0, fontweight="bold", color="white", zorder=4)
-axC.text(7.40, 1.95, "A37 tRNA readthrough\n$\\rightarrow$ $\\uparrow$ [aRF1]", ha="center", va="center",
+axC.text(7.72, 3.64, "Low [aRF1]", ha="center", va="center", fontsize=7.2, fontweight="bold", color=C_SAGE)
+axC.add_patch(FancyBboxPatch((6.18, 2.72), 3.08, 0.42, boxstyle="round,pad=0.02", fc=C_SAGE, ec="none", zorder=3))
+axC.text(7.72, 2.93, "Full-length (+GGQ)", ha="center", va="center", fontsize=6.0, fontweight="bold", color="white", zorder=4)
+axC.text(7.72, 1.95, "A37 tRNA readthrough\n$\\rightarrow$ $\\uparrow$ [aRF1]", ha="center", va="center",
          fontsize=6.6, fontweight="bold", color=C_INK, linespacing=1.35)
 
-# Homeostasis double arrow + minimalist footer
-axC.annotate("", xy=(5.30, 2.72), xytext=(4.70, 2.72), arrowprops=dict(arrowstyle="<->", color=C_INK, lw=1.15))
-axC.text(5.00, 0.68, "Homeostatic clamp (inferred; analogous to bacterial RF2)",
-         ha="center", va="center", fontsize=6.1, style="italic", color=C_INK)
+# Homeostasis double arrow
+axC.annotate("", xy=(5.62, 2.72), xytext=(4.38, 2.72), arrowprops=dict(arrowstyle="<->", color=C_INK, lw=1.15, mutation_scale=10))
 
 save_fig(fig, "fig1_conceptual_overview")
 
