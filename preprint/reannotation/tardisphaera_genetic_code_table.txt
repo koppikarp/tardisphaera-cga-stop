@@ -55,7 +55,7 @@ Summary of Change from Standard Archaeal Code (NCBI transl_table=11):
 Every f__UBA168 genome (13/13) retains a single conserved internal CGA codon
 inside the single-copy peptide chain release factor gene aRF1 at Arg123
 (invariant Arg across o__Marsarchaeales, 32/32; 76.6% Arg across 432 archaeal
-families; 3AGK numbering; Arg112 in MP-3918T PQ610_04475; L126 in human eRF1)
+genomes; 3AGK numbering; Arg112 in MP-3918T PQ610_04475; L126 in human eRF1)
 within the conserved Y-[CGA]-CDS motif (391-401 aa protein; 0/19 sister
 f__Marsarchaeaceae genomes use CGA at this site, Fisher exact P = 2.9e-9).
 
@@ -94,7 +94,7 @@ Under this 4-stop code, aRF1 MUST be annotated with an explicit INSDC
            or TAGNIKSR (S60->G in GCA_049966815.1, 33.5% CGA stops);
        (c) YxCxxxF loop (122-129): YRCDSKFV/YRCDARFV -> YRCDSRFY (V129->Y).
        The paired F34 + N60/G60 triple-loop architecture is strictly unique
-       across all 463 archaeal families screened (1/463).
+       across all 463 archaeal genomes screened (1/463).
      - Single-copy tRNA-Arg(UCG) G37->A37 substitution immediately 3' of the
        anticodon (10/11 detected f__UBA168 vs. 0/15 detected sister genomes,
        two-sided Fisher P = 2.1e-6; 4/5 vs. 0/6 species, P = 0.015; the 11th

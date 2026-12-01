@@ -133,12 +133,12 @@ def build_supplement_tex():
         return ", ".join(shown)
 
     t3a_rows = [
-        ("Archaeal families screened / aRF1 recovered", "496 / 463 (93.3\\%)", "All 496 GTDB R232 archaeal family representatives"),
+        ("Archaeal genomes screened / aRF1 recovered", "496 / 463 (93.3\\%)", "All 496 GTDB R232 archaeal genomes (494 families)"),
         ("Canonical GxGTx GTS loop pos.\\ 34 (3AGK L34)", f"n = {arf['n_gts_found']}", fmt_counts(arf["gts_pos34_counts"]) + " (F34 = f\\_\\_UBA168 only)"),
         ("All anchored GTS loops pos.\\ 34 (3AGK L34)", f"n = {arf['n_gts_all_found']}", fmt_counts(arf["gts_all_pos34_counts"]) + " (10 non-GxGTx DPANN/Asgard F34)"),
         ("TASNIKS loop pos.\\ 60 (3AGK/eRF1 S60)", f"n = {arf['n_nik_found']}", fmt_counts(arf["tasniks_pos58_counts"], 13)),
         ("YxCxxxF loop pos.\\ 129 (3AGK V129 / eRF1 H132)", f"n = {arf['n_yxc_found']}", fmt_counts(arf["yxc_pos129_counts"], 10)),
-        ("aRF1 R123 codon across archaeal families", f"n = {sum(arf['r123_codon_counts'].values())}", fmt_counts(arf["r123_codon_counts"], 10)),
+        ("aRF1 R123 codon across archaeal genomes", f"n = {sum(arf['r123_codon_counts'].values())}", fmt_counts(arf["r123_codon_counts"], 10)),
         ("Paired F34 + N60/G60 triple-loop remodeling", f"{arf['combinatorial_triple_loop_unique']} / {arf['n_arf1_found']}", r"\textbf{Strictly unique to f\_\_UBA168 (\textit{Tardisphaera})}"),
     ]
     t3a_lines = "\n".join(f"{a} & {b} & {c} \\\\" for a, b, c in t3a_rows)
@@ -314,7 +314,7 @@ Repository, four-stop genome re-annotations (GFF3/FAA/FFN), and source datasets:
 \begin{{itemize}}
   \item \textbf{{Supplementary Table S1:}} Top 25 prokaryotic genomes from the 2,339-genome GTDB R232 alignment-based sense-to-stop scan (\texttt{{all\_2339\_s2stop.tsv}}).
   \item \textbf{{Supplementary Table S2:}} Complete per-genome census of all 32 high-quality \texttt{{o\_\_Marsarchaeales}} genomes (13 \texttt{{f\_\_UBA168}} vs.\ 19 sister \texttt{{f\_\_Marsarchaeaceae}}; \texttt{{marsarchaeales\_32.tsv}}).
-  \item \textbf{{Supplementary Table S3:}} Archaea-wide aRF1 decoding-loop survey across 463 archaeal families (\texttt{{arf1\_archaea\_summary.json}}) and 3D atomic distances across \spname{{A.\ pernix}} \texttt{{3AGK}} and rabbit 80S--human eRF1 (\texttt{{3JAI}}, \texttt{{8SCB}}).
+  \item \textbf{{Supplementary Table S3:}} Archaea-wide aRF1 decoding-loop survey across 463 archaeal genomes (\texttt{{arf1\_archaea\_summary.json}}) and 3D atomic distances across \spname{{A.\ pernix}} \texttt{{3AGK}} and rabbit 80S--human eRF1 (\texttt{{3JAI}}, \texttt{{8SCB}}).
   \item \textbf{{Supplementary Table S4:}} Per-genome aRF1 240-aa core synonymous divergence ($p_{{\text{{cod}}}}$, $p_{{4D}}$, $d_{{4D}}$) versus locked R123 CGA and pangenome-wide internal CGA counts (\texttt{{autoreg\_proof.json}}).
   \item \textbf{{Supplementary Table S5:}} Complete catalog of all 17 split chimeric two-gene fusions (34 restored genes) and all 35 rescued ``missing C-terminus'' pseudogenes across both cultured \spname{{Tardisphaera}} type strains (\texttt{{reannotation\_summary.json}}; full 275- and 299-locus PGAP changelogs [286 and 305 rows] archived in \texttt{{preprint/reannotation/}}).
   \item \textbf{{Supplementary Table S6:}} Complete turnkey LC--MS/MS proteomics target catalog across all 18 prioritized loci in \spname{{T.\ miroshnichenkoae}} MP-3918$^{{\mathrm{{T}}}}$ (\texttt{{wetlab\_lcms\_targets.tsv}}).
@@ -366,12 +366,12 @@ Repository, four-stop genome re-annotations (GFF3/FAA/FFN), and source datasets:
 
 \newpage
 \section*{{Supplementary Table S3: Archaea-Wide aRF1 Decoding-Loop Census and 3D Structural Distances}}
-\noindent{{\footnotesize\textbf{{Table S3a.}} Residue and codon distributions across all 463 archaeal family aRF1 homologs recovered from 496 GTDB R232 archaeal family representatives (\texttt{{preprint/data/arf1\_archaea\_summary.json}}).\par}}
+\noindent{{\footnotesize\sloppy\textbf{{Table S3a.}} Residue and codon distributions across all 463 archaeal aRF1 homologs recovered from 496 GTDB R232 archaeal genomes (494 families; \texttt{{preprint/data/\allowbreak arf1\_archaea\_summary.json}}).\par}}
 \vspace{{3pt}}
 {{\scriptsize\setlength{{\tabcolsep}}{{4pt}}\renewcommand{{\arraystretch}}{{1.15}}
 \begin{{longtable}}{{@{{}}>{{\raggedright\arraybackslash}}p{{4.9cm}}l>{{\raggedright\arraybackslash}}p{{9.4cm}}@{{}}}}
 \toprule
-\textbf{{Feature / Loop Position}} & \textbf{{Sample}} & \textbf{{Observed Distribution Across Archaeal Families}} \\
+\textbf{{Feature / Loop Position}} & \textbf{{Sample}} & \textbf{{Observed Distribution Across Archaeal Genomes}} \\
 \midrule
 \endhead
 \bottomrule
@@ -381,7 +381,7 @@ Repository, four-stop genome re-annotations (GFF3/FAA/FFN), and source datasets:
 }}
 
 \vspace{{8pt}}
-\noindent{{\footnotesize\textbf{{Table S3b.}} Exact inter-loop and decoding-cleft heavy-atom distances measured in apo \spname{{A.\ pernix}} aRF1 (PDB \texttt{{3AGK}}), UGA-bound rabbit (\spname{{Oryctolagus cuniculus}}) 80S--human eRF1(AAQ) (PDB \texttt{{3JAI}}), and SRI-41315-bound rabbit 80S--human eRF1 (PDB \texttt{{8SCB}}). Backbone C$\alpha$ superposition of all three loops between \texttt{{3AGK}} and \texttt{{3JAI}} agrees to 0.30--1.88 \AA; \spname{{T.\ miroshnichenkoae}} aRF1 shares 48.1\% Domain-1 identity (62/129) with human eRF1. Residue-numbering correspondence between \texttt{{3AGK}} and \spname{{T.\ miroshnichenkoae}} \texttt{{PQ610\_04475}}: GTS 29--36 = 13--20 (F34 = F18), TASNIKS 58--65 = 42--49 (N60 = N44), YxCxxxF 122--129 = 111--118 (R123 = R112, Y129 = Y118), and catalytic GGQ = 169--171 (human 183--185).\par}}
+\noindent{{\footnotesize\textbf{{Table S3b.}} Exact inter-loop and decoding-cleft heavy-atom distances measured in apo \spname{{A.\ pernix}} aRF1 (PDB \texttt{{3AGK}}), UGA-bound rabbit (\spname{{Oryctolagus cuniculus}}) 80S--human eRF1(AAQ) (PDB \texttt{{3JAI}}), and SRI-41315-bound rabbit 80S--human eRF1 (PDB \texttt{{8SCB}}). Backbone C$\alpha$ superposition of all three loops between \texttt{{3AGK}} and \texttt{{3JAI}} agrees to 0.30--1.88 \AA; \spname{{T.\ miroshnichenkoae}} aRF1 shares 48.1\% Domain-1 identity (62/129) with human eRF1. Residue-numbering correspondence between \texttt{{3AGK}} and \spname{{T.\ miroshnichenkoae}} \texttt{{PQ610\_04475}}: GTS 29--36 = 13--20 (F34 = F18), TASNIKS 58--65 = 42--49 (N60 = N44), YxCxxxF 122--129 = 111--118 (R123 = R112, Y129 = Y118), and catalytic GGQ = 180--182 in \texttt{{3AGK}} (169--171 in \texttt{{PQ610\_04475}}; 183--185 in human eRF1).\par}}
 \vspace{{3pt}}
 {{\scriptsize\setlength{{\tabcolsep}}{{3.5pt}}\renewcommand{{\arraystretch}}{{1.15}}
 \begin{{longtable}}{{@{{}}>{{\raggedright\arraybackslash}}p{{3.8cm}}>{{\raggedright\arraybackslash}}p{{3.7cm}}>{{\raggedright\arraybackslash}}p{{4.9cm}}>{{\raggedright\arraybackslash}}p{{4.2cm}}@{{}}}}
