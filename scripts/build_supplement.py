@@ -302,7 +302,7 @@ def build_supplement_tex():
 
 \noindent{{\fontsize{{13.2}}{{16.5}}\selectfont\bfseries\color{{black}}\raggedright
 Supplementary Information\\[3pt]
-Reassignment of the Arginine Codon CGA to a Translation Stop Coupled to Concerted aRF1 Remodeling and Conserved Internal R123 Selection in Cultured Thermoacidophilic Archaea (\textit{{Tardisphaera}})\par}}
+Reassignment of the Arginine Codon CGA to a Translation Stop in Cultured Thermoacidophilic Archaea (\textit{{Tardisphaera}})\par}}
 \vspace{{4pt}}
 \noindent{{\small Pratik Koppikar\textsuperscript{{1,*}} \;\textbar\; \textsuperscript{{1}}University of Cambridge, Cambridge, United Kingdom \;\textbar\; \href{{mailto:psk34@cam.ac.uk}}{{psk34@cam.ac.uk}} \;\textbar\; ORCID: \href{{https://orcid.org/0000-0001-5089-5584}}{{0000-0001-5089-5584}}\\
 Repository, four-stop genome re-annotations (GFF3/FAA/FFN), and source datasets: \url{{https://github.com/koppikarp/tardisphaera-cga-stop}}\par}}

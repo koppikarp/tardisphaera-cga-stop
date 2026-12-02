@@ -1,4 +1,4 @@
-# Reassignment of the Arginine Codon `CGA` to a Translation Stop Coupled to Concerted `aRF1` Remodeling and Conserved Internal `R123` Selection in Cultured Thermoacidophilic Archaea (*Tardisphaera*)
+# Reassignment of the Arginine Codon `CGA` to a Translation Stop in Cultured Thermoacidophilic Archaea (*Tardisphaera*)
 
 **Author:** Pratik Koppikar ([ORCID: 0000-0001-5089-5584](https://orcid.org/0000-0001-5089-5584)) — University of Cambridge (`psk34@cam.ac.uk`)  
 **Preprint PDF:** [`preprint/tardisphaera_preprint.pdf`](preprint/tardisphaera_preprint.pdf) (16 pages, compiled from [`preprint/tardisphaera_preprint.tex`](preprint/tardisphaera_preprint.tex))
@@ -90,7 +90,7 @@ If you use the preprint, four-stop genome re-annotations, proposed genetic code 
 ```bibtex
 @misc{koppikar2026tardisphaera,
   author       = {Koppikar, Pratik},
-  title        = {Reassignment of the Arginine Codon CGA to a Translation Stop Coupled to Concerted aRF1 Remodeling and Conserved Internal R123 Selection in Cultured Thermoacidophilic Archaea (Tardisphaera)},
+  title        = {Reassignment of the Arginine Codon CGA to a Translation Stop in Cultured Thermoacidophilic Archaea (Tardisphaera)},
   year         = {2026},
   month        = nov,
   institution  = {University of Cambridge},
